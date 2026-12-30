@@ -3,7 +3,7 @@ import json,sys,os,re,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 D=os.environ.get('YT_CACHE','/opt/ytmaker'); story=json.load(open(sys.argv[1])); out=sys.argv[2]
 SR=24000; rng=np.random.default_rng(7)
-k=Kokoro(f'{D}/kokoro-v1.0.int8.onnx',f'{D}/voices-v1.0.bin')
+k=Kokoro(f'{D}/kokoro-v1.0.onnx',f'{D}/voices-v1.0.bin')
 def env(n,a,r):
     t=np.arange(n)/SR; return np.minimum(1,t/a)*np.exp(-t/r)
 def lp(x,c):  # FFT low-pass
@@ -40,11 +40,16 @@ def sfx(name):
     if name=='ring':
         t=T(1.6); return .16*(np.sin(2*np.pi*440*t)+np.sin(2*np.pi*480*t))*((t%.8)<.5)
     raise SystemExit(f'unknown sfx: {name}')
+def sentences(lines):
+    # lines are joined, then cut only where a sentence really ends, so commas stay inside one breath
+    return [x for x in re.split(r'(?<=[.!?…])\s+',' '.join(lines).strip()) if x]
+def pause(x):  # silence after a sentence
+    return story.get('pause',1)*(.75 if x.endswith(('…','...')) else .65 if x[-1]=='?' else .42 if len(x.split())<=2 else .55)
 clips=[];fx=[];scenes=[];words=[];now=0.
 for sc in story['scenes']:
     st=now; now+=sc.get('before',.08)
-    for line in sc.get('say',[]):
-        a,sr=k.create(line,voice=story.get('voice','am_michael'),speed=story.get('speed',1.08),lang='en-us'); assert sr==SR
+    for line in sentences(sc.get('say',[])):
+        a,sr=k.create(line,voice=story.get('voice','am_michael'),speed=story.get('speed',.96),lang='en-us'); assert sr==SR
         nz=np.flatnonzero(np.abs(a)>.01); a=a[max(0,nz[0]-400):nz[-1]+1200]
         ws=line.split(); w=[len(re.sub(r'\W','',x))+1.6+(2.5 if x[-1] in '.,!?…:;' else 0) for x in ws]
         d=len(a)/SR; c=now; tot=sum(w)
@@ -54,8 +59,8 @@ for sc in story['scenes']:
             e=c+d*y/tot; g.append([x,round(c,3),round(e,3)]); c=e
             if len(g)==3 or x[-1] in '.,!?…:;': words.append(g); g=[]
         if g: words.append(g)
-        clips.append((now,a)); now+=d+sc.get('gap',.18)
-    now+=sc.get('after',.12)
+        clips.append((now,a)); now+=d+pause(line)
+    now+=sc.get('after',0)
     now=max(now,st+sc.get('min',0))
     for s in sc.get('sfx',[]):
         fx.append((st+s.get('at',0) if s.get('at',0)>=0 else now+s['at'],sfx(s['name'])*s.get('vol',1)))
@@ -72,3 +77,5 @@ mix=v/max(.01,np.abs(v).max())*.8+e*.5+drone*story.get('drone',1)*np.minimum(1,(
 os.makedirs(out,exist_ok=True); sf.write(f'{out}/audio.wav',mix/max(1,np.abs(mix).max()/.95),SR)
 json.dump(dict(duration=n/SR,scenes=scenes,words=words),open(f'{out}/timeline.json','w'))
 print(f'{n/SR:.1f}s, {len(scenes)} scenes')
+ends=[(t+len(a)/SR,t2) for (t,a),(t2,_) in zip(clips,clips[1:])]
+print('pauses between sentences:',' '.join(f'{b-a:.2f}' for a,b in ends))
