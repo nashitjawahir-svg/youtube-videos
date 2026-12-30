@@ -1,0 +1,19 @@
+# Daily Short: how to make and post one
+The owner wants one public horror Short a day, with no approval step.
+
+1. **Guard.** Metricool `getScheduledPosts` (brand 9447378, Europe/London) for today. If a YouTube post already exists today, pending or published, stop. Also note whether yesterday's post published; report failures.
+2. `git pull`, then `bash maker/setup.sh`.
+3. **Write a new story**: `stories/YYYY-MM-DD-slug.json`. Read the titles and a few recent stories first; use a new premise, setting, character look, wall colours, voice and ending. 45-90 s, about 130-230 words, original (no copied creepypasta, no real people, no brands or copyrighted characters). Hook in the first line, twist in the last. Spooky, never gore, self-harm, sexual content or violence to children.
+4. `bash maker/make.sh stories/X.json --sheet`, then LOOK at `build/sheet.jpg` and `build/thumbnail.jpg`. Fix cut-off text, overlaps, props floating or hidden, scenes not matching the words. Repeat until good.
+5. `bash maker/make.sh stories/X.json` for `build/video.mp4`. Check it is 40-175 s with audio.
+6. Commit the story to `main`. Then `bash maker/publish.sh` puts the video and thumbnail on the throwaway `media` branch and prints two links.
+7. Metricool `createScheduledPost`: today 18:00 Europe/London (if that has passed, 10 minutes from now), youtube, type short, privacy public, category ENTERTAINMENT, madeForKids false, isAiGeneratedContent false (stylised cartoon), title, description as `text`, tags, media link, videoThumbnailUrl link. Confirm the response's media URL is on static.metricool.com.
+8. If anything fails, post nothing broken: say plainly what failed. Never post twice in a day.
+
+## Story format
+See existing stories. Scene: `say` (lines), `before/after/gap/min` seconds, `sfx` [{name, at (negative = from scene end), vol}], `view`.
+Sfx: slam knock creak sting heartbeat beep steps static whoosh ring.
+View: `set` (room by default, `outside`, `none`), `wall`, `floor`, `dark` 0-1, `red` 0-1, `cam` {zoom,x,y,shake}, `props`.
+Props are in `maker/draw.js` (`P`): door window bed desk monitor lamp poster wardrobe mirror phone panel text table stairs tree car house shadow hand person. All take x, y (floor = 1150), s, rot, alpha, from/to. Numbers can animate: `[from,to,startFrac,endFrac]`.
+Close-up: person with s 2.5, y 1660. New props for one story: `stories/X.js` with `P.name=o=>{...}`.
+Voices: am_michael am_adam am_fenrir am_puck bm_george bm_lewis af_heart af_bella af_nicole bf_emma.
