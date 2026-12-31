@@ -83,7 +83,8 @@
   },
   {
    "say": [
-    "The sign said, next stop, Mill Road.",
+    "A voice said,",
+    "[announcer] Next stop, Mill Road.",
     "That was mine."
    ],
    "view": {
@@ -140,7 +141,8 @@
   },
   {
    "say": [
-    "When I woke up, the sign had changed."
+    "Then the voice woke me up.",
+    "[badannouncer] Next stop, your street."
    ],
    "view": {
     "props": [
@@ -179,7 +181,8 @@
   {
    "say": [
     "I pressed the button.",
-    "The bus did not stop."
+    "The bus did not stop.",
+    "[badannouncer] Next stop, your house."
    ],
    "view": {
     "props": [
@@ -289,7 +292,7 @@
   },
   {
    "say": [
-    "The sign said, next stop, your stairs.",
+    "[badannouncer] Next stop, your stairs.",
     "Then the wheels went thump, thump, thump."
    ],
    "view": {
@@ -411,7 +414,7 @@
   },
   {
    "say": [
-    "Then I heard a little bell."
+    "[creepy] Then I heard a little bell."
    ],
    "view": {
     "props": [
@@ -455,7 +458,7 @@
   },
   {
    "say": [
-    "Next stop, under the bed."
+    "[monster] Next stop, under the bed."
    ],
    "view": {
     "props": [

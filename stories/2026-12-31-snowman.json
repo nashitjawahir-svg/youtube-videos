@@ -210,7 +210,7 @@
   },
   {
    "say": [
-    "And now, it had a face."
+    "[creepy] And now, it had a face."
    ],
    "view": {
     "props": [
@@ -259,6 +259,7 @@
   {
    "say": [
     "I told my dad.",
+    "[dad] It is only snow, mate.",
     "He took a shovel and knocked it down."
    ],
    "view": {
@@ -434,7 +435,7 @@
   {
    "say": [
     "Then I saw the wet footprints.",
-    "They started at the puddle."
+    "[creepy] They started at the puddle."
    ],
    "view": {
     "props": [
@@ -483,7 +484,8 @@
   },
   {
    "say": [
-    "And they went into my wardrobe."
+    "[creepy] And they went into my wardrobe.",
+    "[monster] I made my own face."
    ],
    "view": {
     "props": [

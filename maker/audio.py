@@ -46,26 +46,70 @@ def sfx(name):
     if name=='engine':
         t=T(3.); return (.35*lp(np.sign(np.sin(2*np.pi*(46+2*np.sin(t*2))*t)),260)+.5*lp(rng.normal(size=len(t)),150))*np.minimum(1,np.minimum(t/.5,(3-t)/.6))
     raise SystemExit(f'unknown sfx: {name}')
+# The cast. pitch <1 = deeper, band = small speaker, wet = echo, low = extra octave-down layer
+CAST={
+ 'hero':dict(),
+ 'creepy':dict(speed=.8,pitch=.93,wet=.16),
+ 'monster':dict(voice='am_onyx',speed=.78,pitch=.76,wet=.3,low=.4,drive=1.8,rumble=.22,color='#ff4b3e',beat=.45),
+ 'announcer':dict(voice='bf_emma',speed=.92,band=1,wet=.05,color='#ffb84d',beat=.3),
+ 'badannouncer':dict(voice='bf_emma',speed=.8,pitch=.8,band=1,wet=.2,low=.25,drive=1.5,color='#ff4b3e',beat=.4),
+ 'intercom':dict(speed=.86,band=1,wet=.04,color='#9fd0ff',beat=.35),
+ 'device':dict(voice='af_heart',speed=.95,band=1,color='#9fd0ff',beat=.35),
+ 'dad':dict(voice='bm_george',speed=.95,color='#c8f0a0',beat=.3),
+ 'mum':dict(voice='bf_isabella',speed=.95,color='#f7b8e0',beat=.3),
+}
+def speak(text,mode):
+    m=CAST[mode]; p=m.get('pitch',1)
+    a,sr=k.create(text,voice=m.get('voice',story.get('voice','am_michael')),speed=m.get('speed',story.get('speed',.96))/p,lang='en-us'); assert sr==SR
+    nz=np.flatnonzero(np.abs(a)>.01); a=a[max(0,nz[0]-400):nz[-1]+1200]; a=a/np.abs(a).max()
+    rs=lambda x,q:np.interp(np.arange(0,len(x)-1,q),np.arange(len(x)),x)
+    if p!=1: a=rs(a,p)
+    if m.get('low'):  # same words one register lower, squeezed back to the same length by overlap-add
+        b=rs(a,.7); n0=len(a); win=1200; hop=600; w=np.hanning(win); o=np.zeros(n0+win)
+        for i in range(0,n0,hop):
+            j=int(i/n0*(len(b)-win-400)); 
+            if i:  # align grains so the layer stays smooth
+                ref=o[i:i+hop]; j+=max(range(0,400,8),key=lambda d:float(np.dot(b[j+d:j+d+hop],ref)))
+            o[i:i+win]+=b[j:j+win]*w
+        a=a+m['low']*o[:n0]
+    if m.get('drive'): a=np.tanh(a*m['drive'])
+    if m.get('band'): a=lp(a,3000); a=a-lp(a,420); a=np.tanh(a*2.2)
+    d=len(a)
+    if m.get('rumble'): t=np.arange(d)/SR; a=a+m['rumble']*np.sin(2*np.pi*41*t)*np.sin(np.pi*t/t[-1])
+    if m.get('wet'):
+        n=int(.9*SR); ir=rng.normal(size=n)*np.exp(-np.arange(n)/SR*6); ir/=np.sqrt((ir**2).sum()); z=np.pad(a,(0,n)); N=len(z)+n
+        a=z+m['wet']*lp(np.fft.irfft(np.fft.rfft(z,N)*np.fft.rfft(ir,N),N)[:len(z)],2600)
+    return a/np.abs(a[:d]).max()*.9,d/SR
+def parts(lines):  # "[monster] text" switches voice; same-voice lines are joined, then cut into sentences
+    out=[]
+    for l in lines:
+        g=re.match(r'\[(\w+)\]\s*(.*)',l); mode,t=(g[1],g[2]) if g else ('hero',l)
+        if mode not in CAST: raise SystemExit(f'unknown voice: {mode}')
+        if out and out[-1][0]==mode: out[-1][1].append(t)
+        else: out.append([mode,[t]])
+    return [(m,x) for m,ts in out for x in sentences(ts)]
 def sentences(lines):
     # lines are joined, then cut only where a sentence really ends, so commas stay inside one breath
     return [x for x in re.split(r'(?<=[.!?…])\s+',' '.join(lines).strip()) if x]
 def pause(x):  # silence after a sentence
+    if x[-1] in ',:': return .12
     return story.get('pause',1)*(.75 if x.endswith(('…','...')) else .65 if x[-1]=='?' else .42 if len(x.split())<=2 else .55)
-clips=[];fx=[];scenes=[];words=[];now=0.
+marks=[];clips=[];fx=[];scenes=[];words=[];now=0.
 for sc in story['scenes']:
     st=now; now+=sc.get('before',.08)
-    for line in sentences(sc.get('say',[])):
-        a,sr=k.create(line,voice=story.get('voice','am_michael'),speed=story.get('speed',.96),lang='en-us'); assert sr==SR
-        nz=np.flatnonzero(np.abs(a)>.01); a=a[max(0,nz[0]-400):nz[-1]+1200]
+    last='hero'
+    for mode,line in parts(sc.get('say',[])):
+        if mode!=last: now+=max(CAST[mode].get('beat',.2),CAST[last].get('beat',.2))
+        last=mode; a,d=speak(line,mode); col=CAST[mode].get('color')
         ws=line.split(); w=[len(re.sub(r'\W','',x))+1.6+(2.5 if x[-1] in '.,!?…:;' else 0) for x in ws]
-        d=len(a)/SR; c=now; tot=sum(w)
+        c=now; tot=sum(w)
         # caption groups: up to 3 words, broken at punctuation
         g=[]
         for x,y in zip(ws,w):
-            e=c+d*y/tot; g.append([x,round(c,3),round(e,3)]); c=e
+            e=c+d*y/tot; g.append([x,round(c,3),round(e,3),col]); c=e
             if len(g)==3 or x[-1] in '.,!?…:;': words.append(g); g=[]
         if g: words.append(g)
-        clips.append((now,a)); now+=d+pause(line)
+        clips.append((now,a)); marks.append((now,now+d,mode)); now+=d+pause(line)
     now+=sc.get('after',0)
     now=max(now,st+sc.get('min',0))
     for s in sc.get('sfx',[]):
@@ -83,5 +127,5 @@ mix=v/max(.01,np.abs(v).max())*.8+e*.5+drone*story.get('drone',1)*np.minimum(1,(
 os.makedirs(out,exist_ok=True); sf.write(f'{out}/audio.wav',mix/max(1,np.abs(mix).max()/.95),SR)
 json.dump(dict(duration=n/SR,scenes=scenes,words=words),open(f'{out}/timeline.json','w'))
 print(f'{n/SR:.1f}s, {len(scenes)} scenes')
-ends=[(t+len(a)/SR,t2) for (t,a),(t2,_) in zip(clips,clips[1:])]
-print('pauses between sentences:',' '.join(f'{b-a:.2f}' for a,b in ends))
+print('pauses:',' '.join(f'{b[0]-a[1]:.2f}' for a,b in zip(marks,marks[1:])))
+print('voices:',' '.join(m for _,_,m in marks))
