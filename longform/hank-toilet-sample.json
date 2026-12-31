@@ -1,0 +1,359 @@
+{
+ "format": "long",
+ "title": "What If Hank Never Needed the Toilet?",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "pause": 0.85,
+ "drone": 0.15,
+ "music": 1,
+ "scenes": [
+  {
+   "say": [
+    "Breaking Bad ended because one man needed the toilet."
+   ],
+   "after": 1.0,
+   "sfx": [
+    {
+     "name": "flush",
+     "at": -1.7,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "door",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "Hank spends most of the show hunting a drug lord called Heisenberg."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "hunt",
+    "bg": "desert"
+   }
+  },
+  {
+   "say": [
+    "The whole time, it was his own brother-in-law."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "bbq",
+    "bg": "desert"
+   }
+  },
+  {
+   "say": [
+    "Then one day, he uses the toilet at Walt's house."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "sit",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "He picks up a book.",
+    "Inside, there's a note to W.W."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0,
+     "vol": 0.6
+    }
+   ],
+   "view": {
+    "pic": "book",
+    "bg": "bath"
+   }
+  },
+  {
+   "say": [
+    "And it all clicks."
+   ],
+   "after": 0.5,
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 0.2,
+     "vol": 0.45
+    }
+   ],
+   "view": {
+    "pic": "click",
+    "bg": "bath"
+   }
+  },
+  {
+   "say": [
+    "But what if Hank just held it in?"
+   ],
+   "after": 0.9,
+   "sfx": [
+    {
+     "name": "slam",
+     "at": 0,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "title",
+    "bg": "house",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "First, look at where Walt is.",
+    "He's already quit.",
+    "He has a storage unit full of cash."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "storage",
+    "bg": "desert"
+   }
+  },
+  {
+   "say": [
+    "In his head, he's won."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0,
+     "vol": 0.6
+    }
+   ],
+   "view": {
+    "pic": "win",
+    "bg": "cash"
+   }
+  },
+  {
+   "say": [
+    "So that day, nothing happens.",
+    "They finish lunch, and Hank drives home."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "drive",
+    "bg": "desert"
+   }
+  },
+  {
+   "say": [
+    "But Walt still has three big problems."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "three0",
+    "bg": "house",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "One. The book.",
+    "It's still sitting next to the toilet."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0,
+     "vol": 0.6
+    }
+   ],
+   "view": {
+    "pic": "three1",
+    "bg": "house",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "Two. Jesse.",
+    "He knows everything, and the guilt is eating him alive."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0,
+     "vol": 0.6
+    }
+   ],
+   "view": {
+    "pic": "three2",
+    "bg": "house",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "Three. The cancer.",
+    "It comes back."
+   ],
+   "after": 0.5,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0,
+     "vol": 0.6
+    },
+    {
+     "name": "heartbeat",
+     "at": -1.6,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "three3",
+    "bg": "house",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "So here's my theory.",
+    "Hank still finds out.",
+    "But by then, it's too late."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "late",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "Walt is already gone."
+   ],
+   "after": 0.3,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.1,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "grave",
+    "bg": "desert"
+   }
+  },
+  {
+   "say": [
+    "There's no shootout in the desert.",
+    "Hank gets to live."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "alive",
+    "bg": "desert"
+   }
+  },
+  {
+   "say": [
+    "Walt gets away with it, and Hank grows old."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "split",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "All because he didn't need the toilet."
+   ],
+   "after": 1.6,
+   "sfx": [
+    {
+     "name": "flush",
+     "at": -1.9,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "door2",
+    "bg": "house"
+   }
+  }
+ ],
+ "thumbnail": {
+  "pic": "sit",
+  "small": "just one",
+  "big": "flush."
+ }
+}

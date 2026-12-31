@@ -45,6 +45,11 @@ def sfx(name):
         t=T(1.4); return .3*(np.sin(2*np.pi*1318*t)+.5*np.sin(2*np.pi*2637*t))*np.exp(-t*4)
     if name=='engine':
         t=T(3.); return (.35*lp(np.sign(np.sin(2*np.pi*(46+2*np.sin(t*2))*t)),260)+.5*lp(rng.normal(size=len(t)),150))*np.minimum(1,np.minimum(t/.5,(3-t)/.6))
+    if name=='pop':
+        t=T(.16); return .4*np.sin(2*np.pi*(320*t+1500*t*t))*np.exp(-t*24)
+    if name=='flush':
+        t=T(2.6); x=lp(rng.normal(size=len(t)),1500); g=lp(rng.normal(size=len(t)),350)*(1+.6*np.sin(2*np.pi*9*t))
+        return (.35*x+1.1*g)*np.minimum(1,t/.15)*np.exp(-np.maximum(0,t-1.1)*2.2)
     raise SystemExit(f'unknown sfx: {name}')
 # The cast. pitch <1 = deeper, band = small speaker, wet = echo, low = extra octave-down layer
 CAST={
@@ -123,6 +128,13 @@ for t,a in clips: add(v,t,a)
 for t,a in fx: add(e,t,a)
 t=np.arange(n)/SR
 drone=sum(np.sin(2*np.pi*f*t+i)*(1+.5*np.sin(2*np.pi*t/(7+i*2))) for i,f in enumerate((55,55.6,82.4,110.7)))*.018+lp(rng.normal(size=n),180)*.05
+if story.get('music'):  # quiet bed for long videos: slow chords and a soft pulse, ducked under the voice
+    bar=3.2; m=np.zeros(n)
+    for b in range(int(t[-1]/bar)+1):
+        f0=[110,87.31,130.81,98][b%4]; i=int(b*bar*SR); q=t[:int(bar*1.25*SR)]; w=np.sin(np.pi*q/q[-1])**.7
+        add(m,b*bar,.05*w*sum(np.sin(2*np.pi*f0*r*q)/(1+j) for j,r in enumerate((1,1.5,2,3))))
+        for h in range(4): q2=t[:int(.3*SR)]; add(m,(b+h/4)*bar,.13*np.sin(2*np.pi*(50*q2+3*(1-np.exp(-q2*30))/1.5))*np.exp(-q2*14))
+    act=lp((np.abs(v)>.01)*1.,3); drone=drone+m*story['music']*(1-.45*np.clip(act,0,1))
 mix=v/max(.01,np.abs(v).max())*.8+e*.5+drone*story.get('drone',1)*np.minimum(1,(t[-1]-t)/1.)
 os.makedirs(out,exist_ok=True); sf.write(f'{out}/audio.wav',mix/max(1,np.abs(mix).max()/.95),SR)
 json.dump(dict(duration=n/SR,scenes=scenes,words=words),open(f'{out}/timeline.json','w'))
