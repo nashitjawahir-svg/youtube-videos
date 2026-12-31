@@ -11,8 +11,8 @@
   "shorts"
  ],
  "thumbnail": {
-  "scene": 9,
-  "at": 0.6,
+  "scene": 7,
+  "at": 0.8,
   "top": "That's not",
   "big": "ME"
  },
@@ -20,7 +20,7 @@
   {
    "say": [
     "If your doorbell ever says you are outside,",
-    "check that you are not."
+    "do not open the door."
    ],
    "sfx": [
     {
@@ -228,9 +228,8 @@
   },
   {
    "say": [
-    "It was me.",
-    "Same hair. Same stripy top.",
-    "Just standing there."
+    "Someone was standing there.",
+    "He looked just like me."
    ],
    "sfx": [
     {
@@ -240,12 +239,12 @@
    ],
    "view": {
     "set": "outside",
-    "dark": 0.55,
+    "dark": 0.5,
     "floor": "#1b2230",
     "cam": {
      "zoom": [
       1.05,
-      1.45
+      1.3
      ],
      "y": 860
     },
@@ -257,15 +256,15 @@
      {
       "type": "person",
       "x": 540,
-      "s": 1.7,
-      "hero": 1
+      "hero": 1,
+      "s": 1.7
      },
      {
       "type": "text",
       "x": 200,
       "y": 300,
       "text": "REC 03:07",
-      "size": 44,
+      "size": 40,
       "color": "#ff5a4d"
      }
     ]
@@ -273,30 +272,76 @@
   },
   {
    "say": [
-    "Then he leaned in,",
-    "and he knocked."
+    "But his eyes were white.",
+    "[creepy] That was not me."
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 0.5,
+     "vol": 0.7
+    }
+   ],
+   "view": {
+    "set": "outside",
+    "dark": 0.5,
+    "floor": "#1b2230",
+    "cam": {
+     "zoom": [
+      1,
+      1.12
+     ],
+     "y": 860
+    },
+    "props": [
+     {
+      "type": "tree",
+      "x": 130
+     },
+     {
+      "type": "person",
+      "x": 540,
+      "hero": 1,
+      "y": 1660,
+      "s": 2.6,
+      "blank": 1
+     },
+     {
+      "type": "text",
+      "x": 220,
+      "y": 330,
+      "text": "REC 03:08",
+      "size": 40,
+      "color": "#ff5a4d"
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    "Then it knocked."
    ],
    "after": 1.1,
    "sfx": [
     {
      "name": "knock",
-     "at": -1.3
+     "at": -1.5
     }
    ],
    "view": {
     "wall": "#24483f",
-    "dark": 0.6,
+    "dark": 0.55,
     "cam": {
      "zoom": [
       1.1,
-      1.35
+      1.3
      ],
      "x": 600,
      "shake": [
       0,
-      0.6,
       0.7,
-      1
+      0.6,
+      0.9
      ]
     },
     "props": [
@@ -312,129 +357,124 @@
   },
   {
    "say": [
-    "[intercom] Please.",
-    "[intercom] Don't let it hear you.",
-    "[intercom] It's in the house."
+    "[monster] Let me in."
    ],
-   "sfx": [
-    {
-     "name": "heartbeat",
-     "at": 0.5
-    }
-   ],
+   "after": 0.4,
    "view": {
     "set": "outside",
-    "dark": 0.55,
+    "dark": 0.5,
     "floor": "#1b2230",
     "cam": {
      "zoom": [
-      1.4,
-      1.6
+      1.1,
+      1.4
      ],
-     "y": 860
+     "y": 900
     },
     "props": [
      {
       "type": "tree",
-      "x": 160
+      "x": 130
      },
      {
       "type": "person",
       "x": 540,
-      "s": 1.7,
       "hero": 1,
-      "scared": 1
-     },
-     {
-      "type": "text",
-      "x": 290,
-      "y": 470,
-      "text": "REC 03:08",
-      "size": 36,
-      "color": "#ff5a4d"
-     }
-    ]
-   }
-  },
-  {
-   "say": [
-    "I looked at the hallway.",
-    "Nothing.",
-    "So who was he scared of?"
-   ],
-   "view": {
-    "wall": "#27305e",
-    "dark": 0.5,
-    "cam": {
-     "zoom": [
-      1,
-      1.12
-     ]
-    },
-    "props": [
-     {
-      "type": "door",
-      "x": 220,
-      "y": 1100,
-      "s": 1.25,
-      "open": [
-       0.35,
-       0.8
-      ],
-      "color": "#6d4630",
-      "eyes": 1
-     },
-     {
-      "type": "person",
-      "x": 640,
       "y": 1660,
-      "s": 2.5,
-      "hero": 1,
-      "look": -1,
-      "scared": [
-       0.2,
-       1
-      ]
+      "s": 2.6,
+      "blank": 1,
+      "smile": 1
      }
     ]
    }
   },
   {
    "say": [
-    "I scrolled back through the log.",
-    "Every single night, it saw me come home."
+    "I did not open the door.",
+    "I hid under my blanket."
    ],
-   "view": {
-    "set": "none",
-    "wall": "#0b1020",
-    "props": [
-     {
-      "type": "phone",
-      "x": 540,
-      "y": 760,
-      "s": 1.35,
-      "lines": "Mon You left|Mon You came home|Tue You left|Tue You came home|Wed You left",
-      "show": [
-       0,
-       5,
-       0,
-       0.8
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "say": [
-    "Except last night.",
-    "Last night, I left.",
-    "[creepy] And I never came back."
-   ],
-   "after": 0.5,
    "sfx": [
     {
      "name": "heartbeat",
-     "at": 1.2
+     "at": 0.4
+    }
+   ],
+   "view": {
+    "wall": "#27305e",
+    "dark": 0.55,
+    "props": [
+     {
+      "type": "window",
+      "x": 220,
+      "y": 560
+     },
+     {
+      "type": "bed",
+      "x": 540,
+      "s": 1.5,
+      "color": "#7a4fb0",
+      "lump": 1
+     },
+     {
+      "type": "door",
+      "x": 930,
+      "s": 1.1,
+      "color": "#6d4630"
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    "The knocking stopped.",
+    "I thought it had gone away."
+   ],
+   "view": {
+    "wall": "#27305e",
+    "dark": 0.55,
+    "cam": {
+     "zoom": [
+      1.06,
+      1.18
+     ],
+     "y": 950
+    },
+    "props": [
+     {
+      "type": "window",
+      "x": 220,
+      "y": 560
+     },
+     {
+      "type": "bed",
+      "x": 540,
+      "s": 1.5,
+      "color": "#7a4fb0",
+      "lump": 1
+     },
+     {
+      "type": "door",
+      "x": 930,
+      "s": 1.1,
+      "color": "#6d4630"
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    "Then my phone buzzed.",
+    "[device] Your front door is open."
+   ],
+   "after": 0.3,
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.2
+    },
+    {
+     "name": "creak",
+     "at": -1.6
     }
    ],
    "view": {
@@ -447,106 +487,91 @@
       "y": 760,
       "s": [
        1.35,
-       1.75
+       1.6
       ],
-      "lines": "Wed You left|Wed ...|Wed ...|3:07 You are at|the front door"
+      "lines": "3:15 AM||Your front door|is open."
      }
     ]
    }
   },
   {
    "say": [
-    "So I went to the mirror,",
-    "to check my face."
+    "[monster] I'm home."
    ],
+   "before": 0.7,
+   "after": 1.5,
    "sfx": [
     {
-     "name": "steps",
+     "name": "creak",
      "at": 0
-    }
-   ],
-   "view": {
-    "wall": "#3a2a4e",
-    "dark": 0.55,
-    "props": [
-     {
-      "type": "mirror",
-      "x": 720,
-      "y": 1040,
-      "s": 1.3
-     },
-     {
-      "type": "person",
-      "x": [
-       120,
-       480
-      ],
-      "s": 1.2,
-      "pose": "side",
-      "hero": 1,
-      "walk": 1
-     }
-    ]
-   }
-  },
-  {
-   "say": [
-    "[creepy] It took me a second,",
-    "[monster] to remember how to wear it."
-   ],
-   "after": 1.6,
-   "sfx": [
+    },
     {
      "name": "sting",
      "at": -1.9
     }
    ],
    "view": {
-    "wall": "#3a2a4e",
-    "dark": [
-     0.5,
-     0.7
-    ],
+    "wall": "#27305e",
+    "dark": 0.55,
     "red": [
      0,
-     0.3,
-     0.6,
+     0.35,
+     0.5,
      1
     ],
     "cam": {
      "zoom": [
-      1.1,
-      1.7
+      1,
+      1.55
      ],
      "x": [
       540,
-      720
+      800
      ],
      "y": [
-      800,
-      620
+      850,
+      800
      ]
     },
     "props": [
      {
-      "type": "mirror",
-      "x": 720,
-      "y": 1040,
-      "s": 1.3,
-      "shadow": [
+      "type": "window",
+      "x": 220,
+      "y": 560
+     },
+     {
+      "type": "bed",
+      "x": 540,
+      "s": 1.5,
+      "color": "#7a4fb0",
+      "lump": 1
+     },
+     {
+      "type": "door",
+      "x": 850,
+      "s": 1.35,
+      "open": [
+       0.1,
+       0.95,
        0,
-       1,
-       0.45,
-       0.8
-      ]
+       0.4
+      ],
+      "color": "#6d4630"
      },
      {
       "type": "person",
-      "x": 430,
-      "y": 1180,
-      "s": 1.3,
-      "pose": "back",
-      "hero": 1
+      "hero": 1,
+      "x": 890,
+      "y": 1145,
+      "s": 1.25,
+      "blank": 1,
+      "smile": 1,
+      "alpha": [
+       0,
+       1,
+       0.2,
+       0.4
+      ]
      }
     ]
    }

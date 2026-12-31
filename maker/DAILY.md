@@ -6,12 +6,12 @@ The owner wants 4 public horror Shorts a week (Tue, Thu, Sat, Sun), with no appr
 1. **Guard.** Metricool `getScheduledPosts` (brand 9447378, Europe/London) for today. If a YouTube post already exists today, pending or published, stop. Also note whether yesterday's post published; report failures.
 2. `git pull`, then `bash maker/setup.sh`.
 3. **Write a new story**: `stories/YYYY-MM-DD-slug.json`. Read the titles and a few recent stories first; use a new premise, setting, wall colours and ending, with the same hero and voice. 45-90 s, about 130-230 words, original (no copied creepypasta, no real people, no brands or copyrighted characters). Hook in the first line, twist in the last. Spooky, never gore, self-harm, sexual content or violence to children.
-   **Keep it easy to follow (owner's rule, younger viewers watch):**
+   **Keep it easy to follow (owner's rule). Audience: teens, 13 and up. Not aimed at young children, so keep madeForKids false; if that ever changes, ask the owner:**
    - One simple idea you can say in one sentence ("a snowman moves closer every night"). One place or two, one monster, at most two other characters.
    - Tell it in time order. No flashbacks, no "it was me all along", no secret-double or unreliable-narrator twists, no clues viewers must piece together.
    - Say plainly who is talking and what just happened, and show the same thing on screen at that moment.
    - Short everyday words, about 10 words a sentence at most.
-   - The ending is one clear scare that is both said and shown. Test: could an 8-year-old retell the story after one watch? If not, rewrite it.
+   - The ending is one clear scare that is both said and shown. Test: could someone half paying attention retell the story after one watch? If not, rewrite it.
    - Spooky fun, not disturbing: nobody is hurt, killed or taken, and no real-life dangers to copy.
 4. `bash maker/make.sh stories/X.json --sheet`, then LOOK at `build/sheet.jpg` and `build/thumbnail.jpg`. Fix cut-off text, overlaps, props floating or hidden, scenes not matching the words. Repeat until good.
 5. `bash maker/make.sh stories/X.json` for `build/video.mp4`. Check it is 40-175 s with audio.
