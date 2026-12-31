@@ -13,9 +13,10 @@ The owner wants 4 public horror Shorts a week (Tue, Thu, Sat, Sun), with no appr
    - Short everyday words, about 10 words a sentence at most.
    - The ending is one clear scare that is both said and shown. Test: could someone half paying attention retell the story after one watch? If not, rewrite it.
    - Spooky fun, not disturbing: nobody is hurt, killed or taken, and no real-life dangers to copy.
+   **Title and thumbnail:** follow `.claude/skills/yt-package/SKILL.md` to pick them.
 4. `bash maker/make.sh stories/X.json --sheet`, then LOOK at `build/sheet.jpg` and `build/thumbnail.jpg`. Fix cut-off text, overlaps, props floating or hidden, scenes not matching the words. Repeat until good.
 5. `bash maker/make.sh stories/X.json` for `build/video.mp4`. Check it is 40-175 s with audio.
-6. Commit the story to `main`. Then `bash maker/publish.sh` puts the video and thumbnail on the throwaway `media` branch and prints two links.
+6. `python3 maker/srt.py build/timeline.json transcripts/X.srt`, then commit the story and transcript to `main`. Then `bash maker/publish.sh` puts the video and thumbnail on the throwaway `media` branch and prints two links.
 7. Metricool `createScheduledPost`: today 18:00 Europe/London (if that has passed, 10 minutes from now), youtube, type short, privacy public, category ENTERTAINMENT, madeForKids false, isAiGeneratedContent false (stylised cartoon), title, description as `text`, tags, media link, videoThumbnailUrl link. Confirm the response's media URL is on static.metricool.com.
 8. If anything fails, post nothing broken: say plainly what failed. Never post twice in a day.
 
