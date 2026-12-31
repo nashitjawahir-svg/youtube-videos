@@ -2,7 +2,7 @@
 const fill=(a,b)=>{const g=c.createLinearGradient(0,0,0,720);g.addColorStop(0,a);g.addColorStop(1,b||a);c.fillStyle=g;c.fillRect(0,0,1280,720)};
 function guy(x,y,s,o){c.save();c.translate(x,y);c.scale((o.flip?-1:1)*s,s);const k=o.skin||'#e3ad86',w=o.w||150,sh1=o.shirt;
  if(!o.sit)for(const d of[-1,1]){R(d*w*.24-23,-130,46,125,8,o.legs||'#5b5346');R(d*w*.24-29,-16,58,20,8,'#2b2220')}
- else for(const d of[-1,1]){R(d*w*.3-24,-130,48,60,14,k);R(d*w*.3-22,-90,44,80,10,k);R(d*w*.3-30,-34,60,28,6,o.legs||'#5b5346');R(d*w*.3-29,-10,58,18,8,'#2b2220')}
+ else for(const d of[-1,1]){const lc=o.trousers?o.legs:k;R(d*w*.3-24,-130,48,60,14,lc);R(d*w*.3-22,-90,44,80,10,lc);R(d*w*.3-30,-34,60,28,6,o.legs||'#5b5346');R(d*w*.3-29,-10,58,18,8,'#2b2220')}
  R(-w/2,-330,w,215,34,sh1);if(o.open){R(-24,-330,48,205,8,'#e9e4d6')}else{L([[-24,-326],[0,-296],[24,-326]],8,sh(sh1,.7))}
  for(const d of[-1,1]){c.save();c.translate(d*(w/2-4),-300);c.rotate(d<0&&o.armL!=null?o.armL:d>0&&o.armR!=null?o.armR:-d*.1);R(-20,0,40,76,18,sh(sh1,.86));R(-15,66,30,60,14,k);E(0,130,20,20,k);c.restore()}
  if(o.badge){R(-w*.34,-272,34,42,8,'#e7b93a');E(-w*.34+17,-252,8,8,'#a97c12')}
