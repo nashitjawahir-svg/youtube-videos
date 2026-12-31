@@ -1,0 +1,989 @@
+{
+ "format": "long",
+ "title": "The Death That Secretly Ruined Everything",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "pause": 0.85,
+ "drone": 0.15,
+ "music": 1,
+ "photos": {
+  "jesse-1": "photos/jesse-1.jpg",
+  "jesse-upset": "photos/jesse-upset.jpg",
+  "walt": "photos/walt.jpg",
+  "heisenberg": "photos/heisenberg.jpg",
+  "combo-1": "photos/combo-1.jpg",
+  "combo-2": "photos/combo-2.jpg",
+  "combo-death": "photos/combo-death.jpg",
+  "gus": "photos/gus.jpg",
+  "jane": "photos/jane.jpg"
+ },
+ "scenes": [
+  {
+   "say": [
+    "This is Combo."
+   ],
+   "after": 0,
+   "sfx": [],
+   "view": {
+    "pic": "pCombo2",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "He's only in a few episodes of Breaking Bad."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "pCombo1",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "But his death sets off a chain reaction, and it hits almost everyone in the show."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "dom7",
+    "bg": "street",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "And when Walter White hears that Combo is dead, he asks one question."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "pWalt",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "[quote] Which one is he?"
+   ],
+   "after": 0.6,
+   "sfx": [
+    {
+     "name": "slam",
+     "at": 0.1,
+     "vol": 0.45
+    }
+   ],
+   "view": {
+    "pic": "which",
+    "bg": "street",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "This is the death that secretly ruined everything."
+   ],
+   "after": 0.8,
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 0.1,
+     "vol": 0.3
+    }
+   ],
+   "view": {
+    "pic": "title",
+    "bg": "street",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "So, who was Combo?"
+   ],
+   "after": 0.25,
+   "sfx": [
+    {
+     "name": "slam",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "ch1",
+    "bg": "street",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "His real name is Christian Ortega.",
+    "He's one of Jesse's friends, along with Badger and Skinny Pete."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "friends",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "To most people watching, he's just one of Jesse's mates in the background."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "pJesse",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "But remember the RV?",
+    "The one Walt and Jesse cook in, out in the desert?"
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "engine",
+     "at": 0.2,
+     "vol": 0.4
+    }
+   ],
+   "view": {
+    "pic": "rv",
+    "bg": "desert"
+   }
+  },
+  {
+   "say": [
+    "Jesse got it from Combo."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0,
+     "vol": 0.6
+    }
+   ],
+   "view": {
+    "pic": "rvcombo",
+    "bg": "desert"
+   }
+  },
+  {
+   "say": [
+    "And Combo took it from his own mum.",
+    "He stole it, then he sold it to Jesse."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "mum",
+    "bg": "desert"
+   }
+  },
+  {
+   "say": [
+    "So without Combo, they don't have that RV.",
+    "He's part of this story right from the start."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "start",
+    "bg": "desert"
+   }
+  },
+  {
+   "say": [
+    "So how does he end up dead?"
+   ],
+   "after": 0.25,
+   "sfx": [
+    {
+     "name": "slam",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "ch2",
+    "bg": "desert",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "In season two, Walt and Jesse need people to sell for them.",
+    "So Jesse uses his friends."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0,
+     "vol": 0.6
+    }
+   ],
+   "view": {
+    "pic": "network",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "Then a rumour goes round.",
+    "People think Jesse crushed a man's head with a cash machine."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "slam",
+     "at": 0.2,
+     "vol": 0.4
+    }
+   ],
+   "view": {
+    "pic": "atm",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "He didn't do it.",
+    "But now, everyone is scared of him."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "scared",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "Most people would hate that rumour.",
+    "Walt loves it."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 1.6,
+     "vol": 0.22
+    }
+   ],
+   "view": {
+    "pic": "pHeis",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "If everyone is scared of Jesse, they can sell in new areas.",
+    "The problem is, those areas already belong to someone else."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "map",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "And this is the part people forget.",
+    "Moving into those areas was Walt's idea."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "push",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "That's how Combo ends up on the wrong corner."
+   ],
+   "after": 0.3,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "corner",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "Now watch what happens to him."
+   ],
+   "after": 0.25,
+   "sfx": [
+    {
+     "name": "slam",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "ch3",
+    "bg": "street",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "It starts with a car.",
+    "Two dealers are sitting there, watching him."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "engine",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "car",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "Combo rings Jesse.",
+    "He says they're trying to push him off his corner."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "ring",
+     "at": 0,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "call",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "Then a kid rides up on a bike.",
+    "He's eleven years old."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.4,
+     "vol": 0.4
+    }
+   ],
+   "view": {
+    "pic": "bike",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "Combo is so busy watching the men in the car, he isn't worried about the boy."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "circle",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "That's his mistake.",
+    "It costs him his life."
+   ],
+   "after": 0.4,
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 0.1,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "pDeath",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "The boy's name is Tomás.",
+    "Remember him, because he comes back later."
+   ],
+   "after": 0.3,
+   "sfx": [],
+   "view": {
+    "pic": "empty",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "Now we get to the worst part."
+   ],
+   "after": 0.25,
+   "sfx": [
+    {
+     "name": "slam",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "ch4",
+    "bg": "street",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "Jesse is crushed.",
+    "Combo was his friend."
+   ],
+   "after": 0,
+   "sfx": [],
+   "view": {
+    "pic": "pJesseUp",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "He calls Walt and tells him that Combo is dead."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "ring",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "phones",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "And Walt says this.",
+    "[quote] Which one is he?"
+   ],
+   "after": 0.7,
+   "sfx": [
+    {
+     "name": "slam",
+     "at": 1.7,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "which",
+    "bg": "house",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "Think about that for a second.",
+    "Combo was on that corner because of Walt's plan."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "pWalt",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "And Walt can't even picture his face."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "blank",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "To Jesse, he was a friend.",
+    "To Walt, he was just someone who worked for them."
+   ],
+   "after": 0.3,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "two",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "And this is where it all starts to fall apart."
+   ],
+   "after": 0.25,
+   "sfx": [
+    {
+     "name": "slam",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "ch5",
+    "bg": "house",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "With Combo dead, nobody wants to sell for them.",
+    "Skinny Pete is out, and Badger is hiding in California."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0,
+     "vol": 0.6
+    }
+   ],
+   "view": {
+    "pic": "network2",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "So they've got all this product, and nobody to sell it."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "stock",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "That's when Saul has an idea.",
+    "Stop using Jesse's friends, and find a proper businessman."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0,
+     "vol": 0.25
+    }
+   ],
+   "view": {
+    "pic": "saul",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "And that is how they find Gus Fring."
+   ],
+   "after": 0.3,
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 0.2,
+     "vol": 0.25
+    }
+   ],
+   "view": {
+    "pic": "pGus",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "On the outside, he runs a chicken shop.",
+    "On the inside, he's one of the most dangerous people in the show."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "chicken",
+    "bg": "street"
+   }
+  },
+  {
+   "say": [
+    "So Combo's death is what pushes them towards Gus."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 0.3,
+     "vol": 0.4
+    }
+   ],
+   "view": {
+    "pic": "dom2",
+    "bg": "street",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "But that's only one side of it."
+   ],
+   "after": 0.25,
+   "sfx": [
+    {
+     "name": "slam",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "ch6",
+    "bg": "street",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "While Walt is busy with Gus, Jesse blames himself for Combo.",
+    "He goes back to using drugs to block it out."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "drip",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "pic": "jroom",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "His girlfriend Jane is in recovery.",
+    "She's trying really hard to stay clean."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "pJane",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "She could walk away.",
+    "But she stays with him, and she falls back into it too."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "vol": 0.4
+    }
+   ],
+   "view": {
+    "pic": "door",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "Then Gus finally says yes.",
+    "But Walt has to deliver straight away."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.1,
+     "vol": 0.7
+    }
+   ],
+   "view": {
+    "pic": "order",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "Walt makes the delivery.",
+    "But he misses the birth of his own daughter."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 2.2,
+     "vol": 0.4
+    }
+   ],
+   "view": {
+    "pic": "hospital",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "Then Jane finds out how much money Walt owes Jesse.",
+    "Four hundred and eighty thousand dollars."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0,
+     "vol": 0.6
+    }
+   ],
+   "view": {
+    "pic": "money",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "So she calls Walt, and tells him to pay up, or else."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "ring",
+     "at": 0,
+     "vol": 0.4
+    }
+   ],
+   "view": {
+    "pic": "blackmail",
+    "bg": "house"
+   }
+  },
+  {
+   "say": [
+    "One night, Walt goes round to Jesse's place.",
+    "Jesse and Jane are both passed out."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.1,
+     "vol": 0.4
+    }
+   ],
+   "view": {
+    "pic": "visit",
+    "bg": "night"
+   }
+  },
+  {
+   "say": [
+    "Then Jane starts to choke.",
+    "Walt could save her.",
+    "He just stands there."
+   ],
+   "after": 0.8,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 1.2,
+     "vol": 0.6
+    }
+   ],
+   "view": {
+    "pic": "stand",
+    "bg": "night"
+   }
+  },
+  {
+   "say": [
+    "So look at the chain so far.",
+    "Combo dies, Jesse breaks, and Jane gets pulled down with him."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "view": {
+    "pic": "chain",
+    "bg": "night",
+    "full": 1
+   }
+  },
+  {
+   "say": [
+    "But Jane has a dad.",
+    "And her dad is an air traffic controller."
+   ],
+   "after": 0,
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.2,
+     "vol": 0.6
+    }
+   ],
+   "view": {
+    "pic": "dad",
+    "bg": "night"
+   }
+  },
+  {
+   "say": [
+    "One kid on a bike shot one man on a corner.",
+    "And now, the next domino is about to fall out of the sky."
+   ],
+   "after": 1.8,
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 3.4,
+     "vol": 0.4
+    }
+   ],
+   "view": {
+    "pic": "sky",
+    "bg": "night"
+   }
+  }
+ ],
+ "thumbnail": {
+  "small": "nobody",
+  "big": "noticed."
+ }
+}

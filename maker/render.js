@@ -2,6 +2,7 @@
 const{chromium}=require('playwright'),fs=require('fs'),{spawn,execFileSync}=require('child_process'),path=require('path');
 const[,,sf,out,mode]=process.argv,st=JSON.parse(fs.readFileSync(sf)),tl=JSON.parse(fs.readFileSync(out+'/timeline.json')),FPS=30,N=4;
 const extra=sf.replace(/\.json$/,'.js'); // optional per-story props: P.myprop=o=>{...}
+for(const n in st.photos||{})st.photos[n]='data:image/jpeg;base64,'+fs.readFileSync(path.resolve(path.dirname(sf),st.photos[n])).toString('base64');
 (async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files']});
 const open=async()=>{const p=await b.newPage();p.on('pageerror',e=>{console.error(e);process.exit(1)});await p.goto('file://'+path.resolve(__dirname,st.format=='long'?'page-long.html':'page.html'));if(fs.existsSync(extra))await p.addScriptTag({path:extra});await p.evaluate(([s,t])=>init(s,t),[st,tl]);return p};
 const p0=await open();fs.writeFileSync(out+'/thumbnail.jpg',Buffer.from(await p0.evaluate(()=>{thumb();return grab(.9)}),'base64'));
