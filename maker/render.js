@@ -4,7 +4,7 @@ const[,,sf,out,mode]=process.argv,st=JSON.parse(fs.readFileSync(sf)),tl=JSON.par
 const extra=sf.replace(/\.json$/,'.js'); // optional per-story props: P.myprop=o=>{...}
 for(const n in st.photos||{})st.photos[n]='data:image/jpeg;base64,'+fs.readFileSync(path.resolve(path.dirname(sf),st.photos[n])).toString('base64');
 (async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files']});
-const open=async()=>{const p=await b.newPage();p.on('pageerror',e=>{console.error(e);process.exit(1)});await p.goto('file://'+path.resolve(__dirname,st.format=='long'?'page-long.html':'page.html'));if(fs.existsSync(extra))await p.addScriptTag({path:extra});await p.evaluate(([s,t])=>init(s,t),[st,tl]);return p};
+const open=async()=>{const p=await b.newPage();p.on('pageerror',e=>{console.error(e);process.exit(1)});await p.goto('file://'+path.resolve(__dirname,st.format=='long'?'page-long.html':'page.html'));for(const f of st.include||[])await p.addScriptTag({path:path.resolve(path.dirname(sf),f)});if(fs.existsSync(extra))await p.addScriptTag({path:extra});await p.evaluate(([s,t])=>init(s,t),[st,tl]);return p};
 const p0=await open();fs.writeFileSync(out+'/thumbnail.jpg',Buffer.from(await p0.evaluate(()=>{thumb();return grab(.9)}),'base64'));
 fs.rmSync(out+'/sheet',{recursive:true,force:true});fs.mkdirSync(out+'/sheet');let k=0;for(const[a,z]of tl.scenes)for(const q of[.25,.85])fs.writeFileSync(`${out}/sheet/${String(k++).padStart(3,'0')}.jpg`,Buffer.from(await p0.evaluate(t=>{frame(t);return grab(.8)},a+(z-a)*q),'base64'));
 execFileSync('ffmpeg',['-v','error','-y','-i',out+'/sheet/%03d.jpg','-vf',st.format=='long'?`scale=480:-2,tile=4x${Math.ceil(k/4)}`:`scale=240:-2,tile=8x${Math.ceil(k/8)}`,'-frames:v','1',out+'/sheet.jpg']);
