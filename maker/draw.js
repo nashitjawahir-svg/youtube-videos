@@ -56,7 +56,7 @@ function bg(v){const w=v.wall||'#2b3566',f=v.floor||'#241a2c';
  if(v.set=='none'){c.fillStyle=v.wall||'#030308';c.fillRect(-W,-H,3*W,3*H);return}
  if(v.set=='outside'){const g=c.createLinearGradient(0,0,0,FL);g.addColorStop(0,'#050817');g.addColorStop(1,v.wall||'#1b2450');c.fillStyle=g;c.fillRect(-W,-H,3*W,H+FL);for(let i=0;i<70;i++)E((i*397)%1500-200,(i*211)%820,1.5+i%3*.7,0,`rgba(255,255,255,${.3+.3*Math.sin(T*2+i)})`);E(860,230,62,62,'#e9e4c8');E(884,215,54,54,'#080c20')}
  else{c.fillStyle=w;c.fillRect(-W,-H,3*W,H+FL);for(let x=-W;x<2*W;x+=120){c.fillStyle='#ffffff0a';c.fillRect(x,-H,60,H+FL)}R(-W,FL-34,3*W,34,0,sh(w,.55))}
- c.fillStyle=f;c.fillRect(-W,FL,3*W,2*H);for(let y=FL+50,d=50;y<H+600;d*=1.35,y+=d){c.fillStyle='#00000030';c.fillRect(-W,y,3*W,5)}}
+ c.fillStyle=f;c.fillRect(-W,FL,3*W,2*H);if(v.set!='outside')for(let y=FL+50,d=50;y<H+600;d*=1.35,y+=d){c.fillStyle='#00000030';c.fillRect(-W,y,3*W,5)}}
 function frame(t,cap=true){T=t;let i=TL.scenes.findIndex(s=>t<s[1]);if(i<0)i=TL.scenes.length-1;const[a,b]=TL.scenes[i],p=cl((t-a)/(b-a)),v=ST.scenes[i].view;
  c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.fillStyle='#000';c.fillRect(0,0,W,H);
  const m=res(v.cam||{zoom:[1,1.06]},p),z=m.zoom||1,k=(m.shake||0)*14;c.save();c.translate(W/2+Math.sin(t*61)*k,800+Math.cos(t*53)*k);c.scale(z,z);c.translate(-(m.x??W/2),-(m.y??800));

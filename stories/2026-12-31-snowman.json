@@ -1,0 +1,549 @@
+{
+ "voice": "am_michael",
+ "title": "My Snowman Moved Closer Every Night ⛄",
+ "description": "I built it at the bottom of the garden. By Wednesday, it was at my window.\n\nI never gave it a face.\n\nHas your snowman ever moved? 👇\n\n#shorts #horrorstories #scarystories #animatedhorror #snowman",
+ "tags": [
+  "horror story",
+  "scary story",
+  "animated horror",
+  "snowman",
+  "winter horror",
+  "shorts"
+ ],
+ "thumbnail": {
+  "scene": 5,
+  "at": 0.8,
+  "top": "I never gave it",
+  "big": "A face"
+ },
+ "scenes": [
+  {
+   "say": [
+    "If your snowman has moved, do not go outside."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "snow",
+      "x": 540
+     },
+     {
+      "type": "house",
+      "x": 760,
+      "s": 0.7,
+      "lit": "1000",
+      "y": 1130
+     },
+     {
+      "type": "snowman",
+      "x": 300,
+      "s": 1.25,
+      "arms": 1,
+      "hat": 1,
+      "y": 1190
+     }
+    ],
+    "set": "outside",
+    "floor": "#c9d6ea",
+    "wall": "#2a3a6a",
+    "dark": 0.35
+   }
+  },
+  {
+   "say": [
+    "On Monday, I built one at the bottom of the garden."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "snow",
+      "x": 540
+     },
+     {
+      "type": "tree",
+      "x": 930
+     },
+     {
+      "type": "snowman",
+      "x": 640,
+      "s": 1.2,
+      "arms": 1,
+      "hat": 1,
+      "y": 1190
+     },
+     {
+      "type": "person",
+      "x": 300,
+      "hero": 1,
+      "s": 1.1,
+      "pose": "side",
+      "armUp": [
+       0,
+       0.4
+      ],
+      "y": 1190
+     }
+    ],
+    "set": "outside",
+    "floor": "#c9d6ea",
+    "wall": "#2a3a6a",
+    "dark": 0.35
+   }
+  },
+  {
+   "say": [
+    "I ran out of stones.",
+    "So I never gave it a face."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "snow",
+      "x": 540
+     },
+     {
+      "type": "snowman",
+      "x": 540,
+      "s": 1.9,
+      "arms": 1,
+      "hat": 1,
+      "y": 1240
+     }
+    ],
+    "set": "outside",
+    "floor": "#c9d6ea",
+    "wall": "#2a3a6a",
+    "dark": 0.35,
+    "cam": {
+     "zoom": [
+      1,
+      1.25
+     ],
+     "y": 780
+    }
+   }
+  },
+  {
+   "say": [
+    "On Tuesday, it was halfway to the house.",
+    "I thought my dad had moved it."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "window2",
+      "x": 540,
+      "s": 2.2,
+      "y": 700
+     },
+     {
+      "type": "snowman",
+      "x": 540,
+      "s": 0.62,
+      "arms": 1,
+      "hat": 1,
+      "y": 900
+     },
+     {
+      "type": "bars",
+      "x": 540,
+      "s": 2.2,
+      "y": 700
+     }
+    ],
+    "wall": "#4a3a5e",
+    "dark": 0.45,
+    "cam": {
+     "zoom": [
+      1,
+      1.25
+     ],
+     "y": 720
+    }
+   }
+  },
+  {
+   "say": [
+    "On Wednesday, it was at my window."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "window2",
+      "x": 540,
+      "s": 2.2,
+      "y": 700
+     },
+     {
+      "type": "snowman",
+      "x": 540,
+      "s": 1.35,
+      "arms": 0,
+      "hat": 1,
+      "clip": 1,
+      "y": 1105
+     },
+     {
+      "type": "bars",
+      "x": 540,
+      "s": 2.2,
+      "y": 700
+     }
+    ],
+    "wall": "#4a3a5e",
+    "dark": 0.55,
+    "cam": {
+     "zoom": [
+      1,
+      1.15
+     ],
+     "y": 720
+    }
+   },
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2
+    }
+   ],
+   "after": 0.2
+  },
+  {
+   "say": [
+    "And now, it had a face."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "window2",
+      "x": 540,
+      "s": 2.2,
+      "y": 700
+     },
+     {
+      "type": "snowman",
+      "x": 540,
+      "s": 1.35,
+      "arms": 0,
+      "hat": 1,
+      "face": 1,
+      "clip": 1,
+      "y": 1105
+     },
+     {
+      "type": "bars",
+      "x": 540,
+      "s": 2.2,
+      "y": 700
+     }
+    ],
+    "wall": "#4a3a5e",
+    "dark": 0.55,
+    "cam": {
+     "zoom": [
+      1.15,
+      1.5
+     ],
+     "y": 690
+    }
+   },
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 0.6,
+     "vol": 0.8
+    }
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    "I told my dad.",
+    "He took a shovel and knocked it down."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "snow",
+      "x": 540
+     },
+     {
+      "type": "house",
+      "x": 860,
+      "s": 0.6,
+      "lit": "0110",
+      "y": 1130
+     },
+     {
+      "type": "person",
+      "x": [
+       380,
+       440
+      ],
+      "s": 1.4,
+      "pose": "side",
+      "shirt": "#7a4a2c",
+      "hair": "#8a8078",
+      "armUp": 0.35,
+      "y": 1190
+     },
+     {
+      "type": "heap",
+      "x": 760,
+      "s": 1.3,
+      "y": 1200
+     }
+    ],
+    "set": "outside",
+    "floor": "#c9d6ea",
+    "wall": "#2a3a6a",
+    "dark": 0.35
+   },
+   "sfx": [
+    {
+     "name": "slam",
+     "at": -0.9,
+     "vol": 0.7
+    }
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    "That night, the house got very cold.",
+    "I heard dripping on the stairs."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "window",
+      "x": 220,
+      "y": 520
+     },
+     {
+      "type": "bed",
+      "x": 560,
+      "s": 1.5,
+      "color": "#2f7d6b",
+      "lump": 1
+     },
+     {
+      "type": "door",
+      "x": 930,
+      "s": 1.1,
+      "open": [
+       0.05,
+       0.25
+      ]
+     }
+    ],
+    "wall": "#2f3f66",
+    "dark": 0.6
+   },
+   "sfx": [
+    {
+     "name": "drip",
+     "at": -1.5
+    },
+    {
+     "name": "drip",
+     "at": -1.0
+    },
+    {
+     "name": "drip",
+     "at": -0.5
+    }
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    "I opened my door.",
+    "There was just a puddle, and a hat."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "door",
+      "x": 760,
+      "s": 1.3,
+      "open": 0.9
+     },
+     {
+      "type": "puddle",
+      "x": 500,
+      "s": 1.3,
+      "y": 1230
+     },
+     {
+      "type": "hatonly",
+      "x": 500,
+      "s": 1.4,
+      "y": 1215
+     }
+    ],
+    "wall": "#2f3f66",
+    "dark": 0.5,
+    "cam": {
+     "zoom": [
+      1,
+      1.35
+     ],
+     "x": [
+      540,
+      520
+     ],
+     "y": [
+      800,
+      1000
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "I laughed.",
+    "It had only melted."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "window",
+      "x": 200,
+      "y": 480
+     },
+     {
+      "type": "person",
+      "x": 560,
+      "hero": 1,
+      "s": 2.5,
+      "smile": 1,
+      "y": 1660
+     }
+    ],
+    "wall": "#2f3f66",
+    "dark": 0.4
+   }
+  },
+  {
+   "say": [
+    "Then I saw the wet footprints.",
+    "They started at the puddle."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "door",
+      "x": 900,
+      "s": 1.2,
+      "open": 0.9
+     },
+     {
+      "type": "puddle",
+      "x": 880,
+      "s": 1.2,
+      "y": 1260
+     },
+     {
+      "type": "prints",
+      "x": 700,
+      "n": [
+       0,
+       6
+      ],
+      "y": 1225
+     }
+    ],
+    "wall": "#2f3f66",
+    "dark": 0.55,
+    "cam": {
+     "zoom": [
+      1.05,
+      1.25
+     ],
+     "y": 1000
+    }
+   },
+   "sfx": [
+    {
+     "name": "drip",
+     "at": 0.4
+    },
+    {
+     "name": "heartbeat",
+     "at": 1
+    }
+   ]
+  },
+  {
+   "say": [
+    "And they went into my wardrobe."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "prints",
+      "x": 900,
+      "n": 6,
+      "y": 1225
+     },
+     {
+      "type": "wardrobe",
+      "x": 380,
+      "s": 1.45,
+      "open": [
+       0,
+       1
+      ],
+      "eyes": 1
+     },
+     {
+      "type": "grin",
+      "x": 380,
+      "s": 1.45,
+      "alpha": [
+       0,
+       1,
+       0.5,
+       0.8
+      ],
+      "y": 1150
+     }
+    ],
+    "wall": "#2f3f66",
+    "dark": 0.65,
+    "cam": {
+     "zoom": [
+      1,
+      1.6
+     ],
+     "x": [
+      540,
+      380
+     ],
+     "y": [
+      850,
+      620
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.3
+    },
+    {
+     "name": "sting",
+     "at": -1.7
+    }
+   ],
+   "after": 1.6
+  }
+ ]
+}

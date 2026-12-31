@@ -39,6 +39,12 @@ def sfx(name):
         t=T(.8); return .7*lp(rng.normal(size=len(t)),700)*np.sin(np.pi*t/.8)**2
     if name=='ring':
         t=T(1.6); return .16*(np.sin(2*np.pi*440*t)+np.sin(2*np.pi*480*t))*((t%.8)<.5)
+    if name=='drip':
+        t=T(.35); return .55*np.sin(2*np.pi*(700*t+900*t*t))*np.exp(-t*16)
+    if name=='bell':
+        t=T(1.4); return .3*(np.sin(2*np.pi*1318*t)+.5*np.sin(2*np.pi*2637*t))*np.exp(-t*4)
+    if name=='engine':
+        t=T(3.); return (.35*lp(np.sign(np.sin(2*np.pi*(46+2*np.sin(t*2))*t)),260)+.5*lp(rng.normal(size=len(t)),150))*np.minimum(1,np.minimum(t/.5,(3-t)/.6))
     raise SystemExit(f'unknown sfx: {name}')
 def sentences(lines):
     # lines are joined, then cut only where a sentence really ends, so commas stay inside one breath

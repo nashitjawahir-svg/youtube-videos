@@ -1,0 +1,497 @@
+{
+ "voice": "am_michael",
+ "title": "Who Is Player Two? 🎮",
+ "description": "I found an old console in the attic. It only has one controller.\n\nSo why did player two join?\n\nWould you keep playing? 👇\n\n#shorts #horrorstories #scarystories #animatedhorror #gaminghorror",
+ "tags": [
+  "horror story",
+  "scary story",
+  "animated horror",
+  "gaming horror",
+  "retro game",
+  "shorts"
+ ],
+ "thumbnail": {
+  "scene": 12,
+  "at": 0.75,
+  "top": "I was",
+  "big": "Home alone"
+ },
+ "scenes": [
+  {
+   "say": [
+    "My old console has one controller.",
+    "So who is player two?"
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "poster",
+      "x": 850,
+      "y": 430
+     },
+     {
+      "type": "tvset",
+      "x": 540,
+      "s": 1.5
+     },
+     {
+      "type": "person",
+      "x": 540,
+      "hero": 1,
+      "s": 1.5,
+      "pose": "back",
+      "y": 1400
+     }
+    ],
+    "wall": "#4a2f4f",
+    "dark": 0.45
+   }
+  },
+  {
+   "say": [
+    "I found it in the attic.",
+    "There was one game inside, with no name on it."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "boxes",
+      "x": 760
+     },
+     {
+      "type": "console",
+      "x": 400,
+      "s": 1.5,
+      "y": 1110
+     },
+     {
+      "type": "table",
+      "x": 400,
+      "s": 1.3
+     }
+    ],
+    "wall": "#4b3a2a",
+    "dark": 0.5,
+    "cam": {
+     "zoom": [
+      1,
+      1.25
+     ],
+     "x": [
+      540,
+      430
+     ],
+     "y": 900
+    }
+   }
+  },
+  {
+   "say": [
+    "I pressed start."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "crt",
+      "x": 540,
+      "a": "PLAYER 1",
+      "b": "READY",
+      "y": 760
+     }
+    ],
+    "set": "none",
+    "wall": "#0a0812"
+   },
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.5
+    }
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    "Then player two pressed start."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "crt",
+      "x": 540,
+      "a": "PLAYER 2",
+      "b": "READY",
+      "color": "#ff5a4d",
+      "y": 760
+     }
+    ],
+    "set": "none",
+    "wall": "#0a0812",
+    "cam": {
+     "zoom": [
+      1,
+      1.2
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "name": "beep",
+     "at": -0.8
+    },
+    {
+     "name": "static",
+     "at": -0.6
+    }
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    "I was home alone."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "window",
+      "x": 190,
+      "rain": 1,
+      "y": 470
+     },
+     {
+      "type": "person",
+      "x": 560,
+      "hero": 1,
+      "s": 2.5,
+      "look": [
+       0,
+       -1
+      ],
+      "scared": [
+       0,
+       0.7
+      ],
+      "y": 1660
+     }
+    ],
+    "wall": "#4a2f4f",
+    "dark": 0.45
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2
+    }
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    "He was better than me.",
+    "He never missed a jump."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "game",
+      "x": 540,
+      "s": 1,
+      "y": 760
+     }
+    ],
+    "set": "none",
+    "wall": "#0a0812"
+   }
+  },
+  {
+   "say": [
+    "So I typed, who are you?"
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "crt",
+      "x": 540,
+      "a": "WHO ARE",
+      "b": "YOU?",
+      "y": 760
+     }
+    ],
+    "set": "none",
+    "wall": "#0a0812"
+   },
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": [
+    "He typed back, follow the wire."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "crt",
+      "x": 540,
+      "a": "FOLLOW",
+      "b": "THE WIRE",
+      "color": "#ff5a4d",
+      "y": 760
+     }
+    ],
+    "set": "none",
+    "wall": "#0a0812",
+    "cam": {
+     "zoom": [
+      1,
+      1.25
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "name": "static",
+     "at": 0.2
+    }
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    "There was a second wire in the console.",
+    "It ran under my door and up the stairs."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "stairs",
+      "x": 760,
+      "s": 1.15
+     },
+     {
+      "type": "wire",
+      "x": 540,
+      "y": 1150
+     },
+     {
+      "type": "person",
+      "x": [
+       100,
+       330
+      ],
+      "hero": 1,
+      "s": 1.2,
+      "pose": "side",
+      "walk": 1
+     }
+    ],
+    "wall": "#3a2f55",
+    "dark": 0.5
+   },
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": [
+    "It went all the way to the attic.",
+    "At the end was a controller."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "boxes",
+      "x": 830
+     },
+     {
+      "type": "wire2",
+      "x": 540,
+      "y": 1240
+     },
+     {
+      "type": "pad",
+      "x": 560,
+      "s": 1.6,
+      "y": 1200
+     }
+    ],
+    "wall": "#4b3a2a",
+    "dark": 0.65,
+    "cam": {
+     "zoom": [
+      1,
+      1.4
+     ],
+     "y": [
+      850,
+      1050
+     ]
+    }
+   }
+  },
+  {
+   "say": [
+    "Nobody was holding it.",
+    "But it was still warm."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "boxes",
+      "x": 830
+     },
+     {
+      "type": "pad",
+      "x": 560,
+      "s": 1.6,
+      "y": 1200
+     },
+     {
+      "type": "person",
+      "x": 250,
+      "hero": 1,
+      "s": 1.25,
+      "pose": "side",
+      "scared": 1
+     },
+     {
+      "type": "eyes",
+      "x": 850,
+      "alpha": [
+       0,
+       1,
+       0.6,
+       0.8
+      ],
+      "y": 725
+     }
+    ],
+    "wall": "#4b3a2a",
+    "dark": 0.6
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.3
+    }
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    "I ran back to my room.",
+    "There was a new message on the screen."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "door",
+      "x": 160,
+      "s": 1.2,
+      "open": 0.8
+     },
+     {
+      "type": "tvset",
+      "x": 760,
+      "s": 1.3
+     },
+     {
+      "type": "person",
+      "x": [
+       200,
+       500
+      ],
+      "hero": 1,
+      "s": 1.2,
+      "pose": "side",
+      "walk": 1
+     }
+    ],
+    "wall": "#4a2f4f",
+    "dark": 0.45
+   },
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "You found my hiding place.",
+    "Now it is your turn to hide."
+   ],
+   "view": {
+    "props": [
+     {
+      "type": "door",
+      "x": 220,
+      "s": 1.3,
+      "open": [
+       0.5,
+       1
+      ],
+      "y": 1100
+     },
+     {
+      "type": "shadow",
+      "x": 235,
+      "s": 0.95,
+      "alpha": [
+       0,
+       1,
+       0.45,
+       0.7
+      ],
+      "smile": 1,
+      "y": 1120
+     },
+     {
+      "type": "person",
+      "x": 660,
+      "hero": 1,
+      "s": 2.5,
+      "look": -1,
+      "scared": [
+       0.3,
+       1
+      ],
+      "y": 1660
+     }
+    ],
+    "wall": "#4a2f4f",
+    "dark": 0.55,
+    "red": [
+     0,
+     0.3,
+     0.5,
+     1
+    ],
+    "cam": {
+     "zoom": [
+      1,
+      1.12
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "name": "static",
+     "at": 0
+    },
+    {
+     "name": "sting",
+     "at": -1.8
+    }
+   ],
+   "after": 1.6
+  }
+ ]
+}

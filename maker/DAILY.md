@@ -14,7 +14,7 @@ The owner wants 4 public horror Shorts a week (Tue, Thu, Sat, Sun), with no appr
 
 ## Story format
 See existing stories. Scene: `say` (lines), `before/after/min` seconds, `sfx` [{name, at (negative = from scene end), vol}], `view`.
-Sfx: slam knock creak sting heartbeat beep steps static whoosh ring.
+Sfx: slam knock creak sting heartbeat beep steps static whoosh ring drip bell engine.
 View: `set` (room by default, `outside`, `none`), `wall`, `floor`, `dark` 0-1, `red` 0-1, `cam` {zoom,x,y,shake}, `props`.
 Props are in `maker/draw.js` (`P`): door window bed desk monitor lamp poster wardrobe mirror phone panel text table stairs tree car house shadow hand person. All take x, y (floor = 1150), s, rot, alpha, from/to. Numbers can animate: `[from,to,startFrac,endFrac]`.
 Close-up: person with s 2.5, y 1660. New props for one story: `stories/X.js` with `P.name=o=>{...}`.
