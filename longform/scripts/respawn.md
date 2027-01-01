@@ -88,6 +88,20 @@
 
 ## 4. The museum
 
+**NARRATOR:** At eight, it's the swimming gala. You dive in beautifully. You win by a mile. You climb out, and you hold up your arms, and nobody's clapping. The race hasn't started yet.
+
+**JAZ:** FALSE START!
+
+**NARRATOR:** Jaz has jumped in as well. He's not in the race. He's still got his coat on.
+
+**NARRATOR:** At nine, you get a new teacher, and you say good morning to her coat for a week.
+
+**MILO:** Morning, Miss.
+
+**NARRATOR:** It's on a hook.
+
+**JAZ:** MORNING, MISS! Lovely hat.
+
 **NARRATOR:** You're ten. And this is when it gets bad. Because when you turn ten, your brain opens a museum.
 
 *Night. Your bed is in the middle of a huge dark hall. Spotlights switch on, one by one.*
@@ -118,7 +132,15 @@
 
 **NARRATOR:** Every night, there's a new room. So you start being careful. You stop putting your hand up. You stop dancing. You used to sing in the kitchen, and your mum used to turn the radio off so she could hear you. And one day she notices that the radio's been on for weeks. She doesn't say anything. She just turns it down a bit, in case.
 
-**NARRATOR:** By the time you're twelve, the safest thing you can be is quiet.
+**NARRATOR:** At eleven, you need the toilet in a maths test, and you're too embarrassed to ask. So you wait. For two hours. You finish the test in nine minutes. It's the best mark you've ever had.
+
+**NARRATOR:** By the time you're twelve, the safest thing you can be is quiet. You're so quiet that your teacher marks you absent.
+
+**MILO:** I'm here, Miss.
+
+**MR BELL:** I'm Mr Bell.
+
+**MUSEUM GUIDE:** Ooh. We'll take that one.
 
 **NARRATOR:** Jaz still does everything louder. But he can't do it louder if you don't do anything at all.
 
@@ -288,7 +310,9 @@
 
 **NARRATOR:** You wait a bit more.
 
-**NARRATOR:** Nothing comes. It happened. It's just a thing that happened now. By break, everyone knows. By lunch, somebody's made a song. It's quite good.
+**NARRATOR:** Nothing comes. It happened. It's just a thing that happened now. By break, everyone knows. By lunch, somebody's made a song. By the afternoon, there's a dance. Your own mum's humming it.
+
+**MUM:** What? It's catchy.
 
 **MUSEUM GUIDE:** We're back, everybody! Get the marble! Get the big marble!
 
@@ -310,6 +334,12 @@
 
 **JAZ:** Don't do it.
 
+**MILO:** You don't even know what I'm going to say.
+
+**JAZ:** You're going to say, I can't lose, Jaz. And then you're going to point at yourself with a fork.
+
+**NARRATOR:** You put the fork down.
+
 **MILO:** I can't mess up, Jaz.
 
 **JAZ:** I know. Just don't do that one. Please. Do you want chips? Let's get chips. Don't get the soup, though, you'll only spill it again.
@@ -321,6 +351,8 @@
 **JAZ:** Get chips.
 
 **MILO:** You said again.
+
+**JAZ:** No, I said, a hen. You'll spill it, a hen. It's French.
 
 **NARRATOR:** You did spill the soup. In a go that never happened. You're the only person in the world who remembers it.
 
@@ -349,6 +381,8 @@
 **JAZ:** They're just headphones.
 
 **MILO:** What are you listening to?
+
+**JAZ:** Jazz.
 
 **NARRATOR:** He doesn't answer. You lean in. There's no music. There's never been any music.
 
@@ -472,7 +506,7 @@
 
 **NARRATOR:** You text him one thing. Don't come. So obviously, he's in the third row.
 
-**NARRATOR:** Everyone's here. Your mum. Ruby. The waiter, for some reason. Gary. Dennis, who's brought his own chair. Mr Bell walks up to the microphone.
+**NARRATOR:** Everyone's here. Your mum. Ruby. The waiter, for some reason. Gary. Keith. Dennis, who's brought his own chair. Mr Bell walks up to the microphone.
 
 **MR BELL:** Ladies and gentlemen, please welcome Milo. Bye. Love you.
 
@@ -492,7 +526,7 @@
 
 **NARRATOR:** One more click, and this never happened. But he's already lost the cheese, and the goose. You know who's next.
 
-**NARRATOR:** Five. Six.
+**NARRATOR:** Five. At the back, Keith opens a packet of crisps. Six.
 
 **MILO:** JAZ! DON'T!
 
@@ -542,7 +576,7 @@
 
 *Sunshine. A garden. Balloons. A paddling pool.*
 
-**NARRATOR:** You're forty-one now. So is Jaz. Again. The other time went the moment he took the headphones off. He's got a house, and bad knees, and he works with boats.
+**NARRATOR:** You're forty-one now. So is Jaz. Again. The other time went the moment he took the headphones off. He's got a house, and bad knees, and it was boats. He sells boats.
 
 **NARRATOR:** It's a birthday party. She's seven. She laughs like a goose falling down the stairs. You're getting the spare chairs out of the loft, and she's helping, which means she's opening every box.
 
@@ -578,7 +612,7 @@
 
 **NARRATOR:** So you went back and saved him. Then you took the headphones off, and you forgot you'd ever done it.
 
-*The headphones go in a box. Years fly past. Grown-up Jaz opens the box.*
+*The headphones go in a box. Years fly past. Grown-up Jaz opens the box. He tries on the sheep costume first. It doesn't fit. He keeps it on.*
 
 **NARRATOR:** Then Jaz found them. And he went back and saved you.
 
