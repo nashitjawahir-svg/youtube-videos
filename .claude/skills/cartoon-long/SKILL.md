@@ -58,3 +58,15 @@ Backups of the clips are in `longform/voices/respawn/` (sound plus letter timing
 - No separate narrator plus a named hero. The hero is "you", with no name, and the narrator's voice also says everything "you" say out loud.
 - Other people (mum, dad, best mate, police) keep their own voices and talk to "you".
 - Start inside a normal day in a world with one silly rule, then let it snowball.
+
+## What a hit story of this kind does (studied 1 Jan 2027; learn the shape, never copy story, lines or objects)
+1. Open on the PROOF, not the set-up: a scene where the secret or rule already causes something amazing. Say the big idea in one plain sentence by about 0:35.
+2. Two to four minutes of fast wins, each bigger than the last (home, school, town, country, world), about 20 seconds each, with exact odd numbers.
+3. Hide one open question early and don't answer it until the last quarter.
+4. Plant small ordinary things in the fun part (a habit, a mark, an object) and make every one matter later. Nothing is there only for decoration.
+5. Around a third in, somebody is clearly hiding something. Halfway, the truth comes out and it HURTS: it changes what the fun part meant.
+6. "You" make a bad choice and become someone you don't like. A small scene at home shows what it cost.
+7. The ending is won with the planted thing, not luck, and "you" choose people over the prize.
+8. After the climax, quickly pay off every side character, then end on a tiny joke that repeats an early moment. Last line asks the viewer: would you want this?
+9. Short concrete sentences. Show feelings through what people do, never "you feel sad".
+Ours stays funnier: keep a joke every few lines, but give it one real hurt. That is the "soul".
