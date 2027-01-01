@@ -214,7 +214,11 @@
 
 **JAZ:** Sixty pence. Look at that. Beautiful.
 
-**NARRATOR:** He falls asleep at nine. He tells a Year Seven to enjoy his knees while he's got them. And every morning he writes the same name on his hand, in blue pen. Milly.
+**NARRATOR:** At the school disco, he asks the DJ if there's anywhere to sit. In maths, he tells the whole class about mortgages. Two people cry. And on non-uniform day, he comes in a tie.
+
+**JAZ:** What? It's casual Friday.
+
+**NARRATOR:** And every morning he writes the same name on his hand, in blue pen. Milly.
 
 **MILO:** Who's Milly?
 
@@ -254,15 +258,19 @@
 
 **NARRATOR:** You wait for the click. But your face isn't red. You didn't get anything wrong. There's nothing to go back and fix.
 
-**NARRATOR:** On the way home, Jaz is quiet. Then he stops, in the middle of the pavement.
+**NARRATOR:** And Jaz has started losing words. It's only little ones.
 
-**JAZ:** Milo. Which way's my house?
+**JAZ:** Can you pass me the, um. The yellow bread.
 
-**MILO:** You've lived there since you were born.
+**MILO:** Cheese?
 
-**JAZ:** Yeah. I know. I'm joking.
+**JAZ:** That's the fella.
 
-**NARRATOR:** He isn't joking. You point left. He says thanks, and he writes that on his hand too.
+**NARRATOR:** On the way home, he waves goodbye, walks into a house, sits down at the table, and starts eating dinner. It's not his house.
+
+**KEITH:** I only came in for my tea.
+
+**NARRATOR:** It's Keith.
 
 ## 8. The day it broke
 
@@ -282,7 +290,7 @@
 
 **NARRATOR:** Nothing comes. It happened. It's just a thing that happened now. By break, everyone knows. By lunch, somebody's made a song. It's quite good.
 
-**MUSEUM GUIDE:** We're back, everybody! Get the marble!
+**MUSEUM GUIDE:** We're back, everybody! Get the marble! Get the big marble!
 
 **NARRATOR:** And then on Wednesday, Dennis gets his head stuck in a chair, and nobody ever mentions it again.
 
@@ -354,7 +362,15 @@
 
 **JAZ:** Forty-one.
 
-**NARRATOR:** And all at once it makes sense. The knees. The chocolate. The cake he forgot about.
+**MILO:** Forty-one what?
+
+**JAZ:** Years, Milo.
+
+**NARRATOR:** And all at once it makes sense. The knees. The mortgages. The tie.
+
+**MILO:** You've done Year Eight twice?
+
+**JAZ:** I failed French twice.
 
 **JAZ:** I found them in my mum's loft, in a box with a sheep costume. I put them on, and I thought about the worst thing I ever did. And they clicked. And I was at your party. I was thirteen again.
 
@@ -368,7 +384,7 @@
 
 *Rain.*
 
-**JAZ:** You stopped coming out. Then you changed schools. And you never talked to me again. Twenty-eight years, Milo.
+**JAZ:** You got so embarrassed, you moved to a different school. And we never spoke again. For twenty-eight years. I had to do it louder on my own. It's just shouting, on your own.
 
 **JAZ:** So now, every time your face goes red, I fix it. I can't watch it happen again.
 
@@ -378,11 +394,13 @@
 
 **MILO:** And who's Milly?
 
-**NARRATOR:** He looks at his hand. The rain's got to it. He grabs the pen and goes over the letters, fast, like it matters more than anything.
+**JAZ:** These things run on memories. Every click, I lose one. First it was phone numbers. Then it was yellow bread.
 
-**JAZ:** They take something. Every time I click, I lose a bit of what I remember. First it was phone numbers. Then my house. I can't tell you what my job was. I think there were boats.
+**MILO:** Cheese.
 
-**JAZ:** Milly's my daughter. She's seven. I've got her name, and I've got her laugh. That's what's left.
+**JAZ:** See? Gone. I can't tell you what my job was. I think there were boats.
+
+**JAZ:** Milly's my daughter. She's seven. That's why I write it down. I can lose the cheese. I'm not losing her.
 
 **MILO:** Milly.
 
@@ -394,37 +412,55 @@
 
 **MILO:** What does it sound like? Her laugh.
 
-**NARRATOR:** And he tries to do it for you. And it's the worst impression you've ever heard. And he's so happy.
+**NARRATOR:** And he does it for you. It sounds like a goose falling down the stairs. An old lady across the road closes her window. You laugh so much that you miss the bus.
 
 ## 11. The quiet way
 
 **NARRATOR:** So you make a plan. If you're never embarrassed, he never has to click.
 
-**NARRATOR:** You stop singing in the corridor. You stop putting your hand up. At lunch, you sit in the library, facing the wall. But it turns out you can be embarrassed in a library. You sneeze, and something comes out.
+**NARRATOR:** Plan one. The library. Nobody's ever been embarrassed in a library. You sit down. And the chair makes a noise. It was the chair. Nobody believes it was the chair.
 
 *Click.*
 
 **MILO:** Jaz! I said don't!
 
-**JAZ:** Sorry. Sorry. It's a habit.
+**JAZ:** Sorry! It's a habit.
 
-**MILO:** Do the laugh.
+**NARRATOR:** Plan two. You stop talking. You write everything on cards. Yes. No. Thank you. It works all morning. Then the dinner lady asks if you want gravy, and you hold up the wrong card.
 
-**JAZ:** What laugh?
+*The card says: I LOVE YOU, NAN.*
+
+*Click.*
+
+**NARRATOR:** Plan three. You go to school in a cardboard box. With two holes for the eyes. Nobody can see your ears go red if nobody can see your ears.
+
+**DENNIS:** Nice box.
+
+**NARRATOR:** That's Dennis. He's got a bin on his head. He didn't do it on purpose.
+
+**NARRATOR:** And then you walk into the wrong room. In a box. In the middle of assembly.
+
+*Click.*
+
+**MILO:** Jaz. Do the goose laugh.
+
+**JAZ:** What goose?
 
 *Silence.*
 
-**NARRATOR:** You don't go to school the next day. Or the day after that. Jaz rings the bell, and you don't answer. You're keeping him safe. He texts. You don't text back. You close the curtains.
+**NARRATOR:** So, plan four. You don't leave your bedroom.
 
 **NARRATOR:** On the sixth night, the museum opens. But there's nothing new in it. There's only one thing, in the middle of the floor, under a sheet.
 
-**MUSEUM GUIDE:** This is our last piece. It's called The Boy Who Never Messed Up Again.
+**MUSEUM GUIDE:** This is our last piece. We're very proud of it. It's called The Boy Who Never Messed Up Again.
 
-*He pulls off the sheet. It's your bedroom. Curtains closed. Phone buzzing.*
+*He pulls off the sheet. It's you, in bed, in a box.*
 
-**NARRATOR:** You stopped coming out. You stopped talking to him.
+**MILO:** That's just me in a box.
 
-**NARRATOR:** It's exactly what happened the first time. He's spent everything he had to stop this. And you've just done it anyway, by being careful.
+**MUSEUM GUIDE:** Yes, sir. It's the worst one we've got.
+
+**NARRATOR:** He's right. Jaz came back from forty-one to stop you hiding. And you're hiding. In a box.
 
 **NARRATOR:** You look at the clock. It's Friday. The talent show's in forty minutes.
 
@@ -452,9 +488,9 @@
 
 **NARRATOR:** One second. Two seconds. Somebody giggles. There's that hot thing, in your ears.
 
-**NARRATOR:** Three. Four. In the third row, Jaz is crying. And his hand is going up.
+**NARRATOR:** Three. Four. In the third row, Jaz has gone white. And his hand is going up.
 
-**NARRATOR:** One more click, and this never happened. One more click, and he'll look at his hand and wonder who Milly is.
+**NARRATOR:** One more click, and this never happened. But he's already lost the cheese, and the goose. You know who's next.
 
 **NARRATOR:** Five. Six.
 
@@ -478,7 +514,7 @@
 
 **JAZ:** I'M JAZ! I DO IT LOUDER!
 
-**NARRATOR:** And he dances like somebody's dad.
+**NARRATOR:** And he dances like somebody's dad. Which he is.
 
 **NARRATOR:** Eleven. That's where it stopped, the first time. This time, somebody else gets up.
 
@@ -508,7 +544,7 @@
 
 **NARRATOR:** You're forty-one now. So is Jaz. Again. The other time went the moment he took the headphones off. He's got a house, and bad knees, and he works with boats.
 
-**NARRATOR:** It's a birthday party. She's seven. She laughs exactly like his terrible impression. You're getting the spare chairs out of the loft, and she's helping, which means she's opening every box.
+**NARRATOR:** It's a birthday party. She's seven. She laughs like a goose falling down the stairs. You're getting the spare chairs out of the loft, and she's helping, which means she's opening every box.
 
 **MILLY:** Uncle Milo? Why is there a sheep?
 
@@ -534,9 +570,9 @@
 
 *Little Milo in the gold headphones, hugging little Jaz.*
 
-**NARRATOR:** Because the first time round, nobody shouted left. And Jaz fell.
+**NARRATOR:** Because the first time round, nobody shouted left. And Jaz fell through the stage, and into a tuba. It took six firemen. He was still in there for Christmas.
 
-*The school play. The stage falls in.*
+*The school play. The stage falls in. Two sheep legs sticking out of a tuba.*
 
 **LITTLE MILO:** LEFT!
 
@@ -576,13 +612,11 @@
 
 **NARRATOR:** And you hug him so hard that he goes purple.
 
-**LITTLE JAZ:** Milo? Why are you crying?
+**LITTLE JAZ:** Milo? What are you doing?
 
-**LITTLE MILO:** No reason, mate.
+**LITTLE MILO:** Nothing. Listen. This is really important. Do you know anyone with a tuba?
 
-**NARRATOR:** He thinks about it. Then he starts crying as well. Louder.
-
-**NARRATOR:** And you remember that your back really hurts.
+**NARRATOR:** And your back really hurts.
 
 *A camera flash. The photo from the fridge.*
 
