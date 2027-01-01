@@ -17,6 +17,7 @@ Everything is in `blocky/`. Read `blocky/GUIDE.md` first for story shapes, editi
 2. `acted.py` directs each line: its own height, tune, speed and pause. It makes the guide voice.
 3. `pocket.py <guide.mp3> <name> <lines.json>` records several takes. Put 2-3 sentences in each group: one at a time brings the same tune back. Avoid starting a group with a weak word ("You") or using "...".
 4. `pick.py <name>` keeps takes where every word is heard right, then picks the most varied mix.
+5. `blend.py <takes> <k,k,k,k> <kokoro voice> <speed> <pitch> <out>` (owner: liked the earlier clear voices better, but the new delivery better): our clear voice follows the natural take's tune and timing, with a real gap after every sentence so none run together. Options sent: Mix-2 am_puck, Mix-3 am_fenrir, Mix-5 af_heart. Run jobs with different out names. If the owner still isn't happy, move to ElevenLabs.
 Never use heavy squashing or a vocoder (buzz). Never guide it with a real person's voice without their OK. Put "Narration voice: Kyutai Pocket TTS (CC BY 4.0)" in the description. Voice not picked yet: the options are Natural-guy and Natural-woman.
 
 **Talking speed:** the owner found the first clip a little too fast. Everyone now speaks 7% slower (the `*.93` line in `snip_sound.py`); keep that line in every copy. Pauses stay tight. Count about 17 words per 10 seconds.
