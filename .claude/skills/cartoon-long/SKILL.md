@@ -99,3 +99,13 @@ Owner: cartoony 3D, not too much, NOT like the Blender horror video. Reference: 
 - Close-ups: blurry background. Wide shots: a blurry head in front for depth. Smug half-closed eyes are funnier than wide eyes all the time.
 - Files in `longform/toon/`: `kit.js` (cut-out characters, 3D numbers, textures), `sets.js` (rooms and shots), `render.cjs` (`node render.cjs <outdir> <part> <parts> 0-18 90.4-110.7`), `three.bundle.js` (three.js 0.170).
 - About 1.2 s a frame for each worker. No ElevenLabs credits used.
+
+## Building a whole film in the "just a little 3D" look (longform/toon)
+- `tl.json` = [start, end] of every spoken line. Each shot is one line: `at(startSeconds,(t,k)=>{room('kitchen');who(...);thing(...);look(...)})`. Shots last until the next `at`.
+- `rooms.js` has the toolbox: `defroom`, `who` (character), `thing` (prop), `numb` (floating number), poses (`AR`, `pnt`, `wave`, `walkP`), `sp(t,line)` for lips, `POST` for flat words on top. `s1.js`-`s4.js` are worked examples of every kind of scene.
+- Rooms with `night:1` get real night: moon in the window, blue light, tinted characters. Never fake night by darkening the whole picture; it goes gloomy.
+- Keep signs and banners well above head height or the floating numbers land on them. Leave air above the tallest hat in close-ups.
+- Jokes about things that do not exist (the microwave) go in a thought bubble, never in the room.
+- Check with a contact sheet of one still per shot (about 45 stills a minute) BEFORE rendering. Read the script line beside every still.
+- Render 4 workers in the background, `node render.cjs <out> <part> 4 <from>-<to>`; about 380 frames a minute, so a 17 minute film takes a bit over an hour. It skips frames already made, so delete only the changed seconds and run again.
+
