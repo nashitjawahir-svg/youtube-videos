@@ -15,12 +15,13 @@ description: Ideas for the long cartoon videos, how to invent more, and how one 
 - The narrator IS you. No named hero. The same voice says what "you" say out loud. Everyone else has their own voice.
 - Start in the middle of a normal day with a problem already happening, then explain the rule fast.
 - Short lines. A joke every few lines. The narrator stays calm and serious while everything around you gets sillier.
+- One rule only. No extra exceptions: the owner cut "being early is illegal too" because it was confusing. Check the clock times add up.
 - Family keeps butting in. Each fix makes a bigger problem. One cheeky subscribe joke inside the story.
 - One or two small soft moments, each followed by a joke. Then a twist, and a last joke.
 - Not lively all the time and never stupid. The feeling fits the moment.
 
 ## Example opening (ours)
-YOU: It's 8:59. School starts at nine. And you're still in bed.
+YOU: It's 8:57. School starts at nine. And you're still in bed.
 YOU: In any other town, that's a telling off. In this town, it's a crime.
 MUM: Are you up?
 YOU: "Yes!" You're not up. You're wearing one sock, and it isn't yours.
@@ -37,7 +38,7 @@ Second list, 1 Jan 2027:
 - What If You Could PAUSE Time, but Only for 10 Seconds? Then somebody else moves while it's paused.
 - What If Your TEACHER Moved In Next Door? You try to get him out, then find out why he came.
 - What If You Got £1 Every Time Someone Said Your NAME? Then everyone agrees to call you "him".
-- In This Town, Being LATE Is Illegal. You wake up at 8:59. (favourite)
+- In This Town, Being LATE Is Illegal. You wake up at 8:57. (PICKED 1 Jan 2027, script in longform/scripts/late.md)
 - What If You Could Swap Lives by HIGH-FIVING? Then someone walks off with your body.
 - What If You Were the Only Person Who Remembered YESTERDAY? You make your best friend like you again every morning.
 
