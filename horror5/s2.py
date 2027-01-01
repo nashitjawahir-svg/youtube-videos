@@ -20,7 +20,7 @@ def ward():
         R['body'].append([lying(sd*2.3,y,.645,sh,i,rot=r)]);R['empty'].append([lying(sd*2.3,y,.645,sh,i+20,body=0,rot=r)] if i in(1,4) else []);R['sit'].append([seated(sd*2.45,y,.6,sh,i+5,rot=math.atan2(-sd*2.45,(y-1.2)) ,h=.95,lean=.25)])
         e=box((sd*3.5-.04,y-.05,1.95),(sd*3.5+.04,y+.05,2.05),mat((1,.06,.03),.3,emit=25));l=light('POINT',(sd*3.3,y,2.0),26,(1,.08,.04),size=.05);R['call'].append([e,l])
     for y in(4.4,8):
-        for k in range(1):box((3.44,y-.6,1.1),(3.49,y+.6,2.5),mat((.25,.4,.65),.3,emit=.5));box((3.42,y-.02,1.1),(3.5,y+.02,2.5),mat((.5,.5,.48)));box((3.42,y-.6,1.78),(3.5,y+.6,1.82),mat((.5,.5,.48)));R.setdefault('win',[]).append(light('AREA',(3.3,y,1.8),38,(.42,.6,1),to=(-2,y,.3),size=1.2,sy=1.4))
+        for k in range(1):box((3.44,y-.6,1.1),(3.49,y+.6,2.5),mat((.25,.4,.65),.3,emit=.5));box((3.42,y-.02,1.1),(3.5,y+.02,2.5),mat((.5,.5,.48)));box((3.42,y-.6,1.78),(3.5,y+.6,1.82),mat((.5,.5,.48)));R.setdefault('win',[]).append(light('AREA',(3.3,y,1.8),75,(.42,.6,1),to=(-2,y,.3),size=1.2,sy=1.4))
     model('wheelchair_01',(-.5,7.8,0),.7);model('standing_picture_frame_01',(3.15,8.95,.62),-math.pi/2+.3);model('wooden_crate_01',(-3.0,11.8,0),.2)
     R['t']=light('SPOT',(.2,.5,1.35),170,(1,.9,.74),to=(0,8,.7),size=1,ang=52,blend=.9);hide(*[x for k in('call','body','sit') for g in R[k] for x in g]);return s,R
 V=('b3','b4','b5','b6','b7','b8a','b8b','b10','b11','b12','b13','b14','b14b')
@@ -31,9 +31,9 @@ if want(*V):
     show(*R['call'][0]);cam((.9,9.2,1.5),(-2.6,2.6,1.1),28);t.location=(.9,9.2,1.3);aim(t,(-2.2,3,.6));take('b7');show(*N('call'));cam((0,.25,1.9),(0,9,1.0),20,roll=-4);t.data.energy=0;take('b8a');cam((0,11.9,1.1),(0,2,1.2),18,roll=7);take('b8b')
     hide(*N('call'),*N('empty'));show(*N('body'));t.location=(.2,.5,1.35);t.data.energy=170;aim(t,(0,8,.7));cam((0,.25,1.55),(0,9,.9),22);take('b10');cam((1.2,4.9,1.05),(2.5,6.3,.78),35,f=4);t.location=(.8,4.6,1.4);aim(t,(2.3,6.2,.7));t.data.energy=45;take('b11')
     cam((-.5,8.6,.95),(3.0,9.8,.72),35,f=3);t.location=(-.5,8.3,1.3);aim(t,(2.6,9.8,.7));take('b12');cam((.1,3.4,1.5),(-2.3,9.8,.8),28);t.data.energy=0;take('b13')
-    hide(*N('body'));show(*N('sit'));t.location=(.1,.4,1.5);aim(t,(0,7,1));t.data.energy=330;cam((0,.5,1.45),(0,8,1.0),21);take('b14');cam((.2,4.3,1.35),(2.45,6.2,1.25),32);t.location=(.3,4.4,1.4);aim(t,(2.45,6.2,1.2));t.data.energy=110;take('b14b')
+    hide(*N('body'));show(*N('sit'));t.location=(.1,.4,1.5);aim(t,(0,7,1));t.data.energy=330;cam((0,.5,1.45),(0,8,1.0),21);take('b14');cam((.2,4.3,1.35),(2.45,6.2,1.25),32);t.location=(-.6,3.9,.5);aim(t,(2.45,6.2,1.35));t.data.energy=120;take('b14b')
 if want('b16','b18'):
-    s=start();room(-3,3,0,6,3,tex('painted_plaster_wall',2.2,tint=(.9,.9,.8)),tex('old_linoleum_flooring_01',2));light('AREA',(.4,-.2,2.4),170,(1,.97,.9),to=(0,4,1),size=.5);world((.5,.5,.5),.2);fr=model('old_bed_frame',(-2,5,0),0);dup(fr,(2,5,0),0)
+    s=start();room(-3,3,0,6,3,skip='S',wall=tex('painted_plaster_wall',2.2,tint=(.9,.9,.8)),floor=tex('old_linoleum_flooring_01',2));light('AREA',(.4,-.2,2.4),170,(1,.97,.9),to=(0,4,1),size=.5);world((.5,.5,.5),.2);fr=model('old_bed_frame',(-2,5,0),0);dup(fr,(2,5,0),0)
     ms=lambda c:cloth(c);old=dict(age='old');gz=[(.6,.55,.6),(.35,.4,.5),(.55,.5,.4),(.4,.42,.42),(.5,.38,.4)];P=[(-1.35,3.2,'female'),(-.72,3.35,'male'),(.72,3.3,'male'),(1.35,3.2,'female'),(-.25,4.0,'male')]
     model('wheelchair_01',(0,2.9,0),0);human('old','female',pose={**SIT,'upperarm01.L':(-20,40,0),'upperarm01.R':(-20,-40,0)},loc=(0,3.05,.05),skin=skin((.6,.42,.34)),top=cloth((.62,.55,.6)),legs=cloth((.62,.55,.6)),hair=('short',(.6,.6,.58)),height=1.55,face=dict(smile=1.2))
     for i,(x,y,sx) in enumerate(P):human('old',sx,pose={**STAND,'head':(2,0,(-5,3,6,-3,2)[i])},loc=(x,y,0),skin=skin((.58,.41,.33)),top=ms(gz[i]),legs=ms(gz[i]) if sx=='male' else ms(gz[i]),skirt=ms(gz[i]) if sx=='female' else None,hair=('short',(.5,.5,.48)),height=(1.56,1.68,1.72,1.52,1.76)[i],face=dict(smile=.5))

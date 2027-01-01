@@ -18,7 +18,7 @@ def reset(res=(1920,1080),spp=64):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     try:bpy.ops.preferences.addon_enable(module='io_scene_gltf2')
     except Exception as e:print(e)
-    s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=spp;s.cycles.use_denoising=True;s.cycles.adaptive_threshold=.03
+    s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=spp;s.cycles.use_denoising=True;s.cycles.adaptive_threshold=.05
     s.cycles.max_bounces=6;s.cycles.sample_clamp_indirect=4;s.render.resolution_x,s.render.resolution_y=res;s.view_settings.view_transform='AgX';s.view_settings.look='AgX - Medium High Contrast';s.render.use_persistent_data=True
     w=bpy.data.worlds.new('w');s.world=w;w.use_nodes=True;w.node_tree.nodes['Background'].inputs[0].default_value=(0,0,0,1);return s
 def world(col,k):
@@ -98,7 +98,7 @@ def _target(V,n,k=1):
     for l in open(T+n+'.target'):
         q=l.split()
         if len(q)==4 and q[0][0]!='#':V[int(q[0])]+=k*np.array([float(x) for x in q[1:]])
-def human(age='young',sex='male',pose={},loc=(0,0,0),rot=0,height=None,skin=None,top=None,legs=None,hair=None,skirt=None,body='averagemuscle-averageweight',stretch={},puff=1,bald=False,tweak=None,eyes=(.9,.9,.88),face=None,lids=1):
+def human(age='young',sex='male',pose={},loc=(0,0,0),rot=0,height=None,skin=None,top=None,legs=None,hair=None,skirt=None,body='averagemuscle-averageweight',stretch={},puff=1,bald=False,tweak=None,eyes=(.9,.9,.88),iris=(.03,.017,.01),face=None,lids=1):
     """Posed person. pose: {bone:(x,y,z) degrees, applied about the world axes of the unrotated body}. stretch: {bone: length factor}. Faces -Y, feet on z=0. Materials None = leave that part out."""
     V,F,sk,W=_base();V=V.copy();face=dict(face or {});_target(V,f'caucasian-{sex}-{age}');_target(V,f'universal-{sex}-{age}-{body}')
     J={k:V[v].mean(0) for k,v in sk['joints'].items()};cv=lambda p:np.stack([p[...,0],-p[...,2],p[...,1]],-1)
@@ -132,6 +132,7 @@ def human(age='young',sex='male',pose={},loc=(0,0,0),rot=0,height=None,skin=None
         ids=sorted({i for f in fs for i in f});mp={v:i for i,v in enumerate(ids)};me=bpy.data.meshes.new(name);P=Y[ids]
         me.from_pydata([tuple(p) for p in P],[],[[mp[i] for i in f] for f in fs]);me.update();o=bpy.data.objects.new(name,me);bpy.context.collection.objects.link(o);o.parent=R;me.materials.append(m)
         for p in me.polygons:p.use_smooth=True
+        if name=='helper-tights' or name=='helper-skirt':q=o.modifiers.new('sm','SMOOTH');q.factor=.5;q.iterations=14 if name=='helper-tights' else 6
         if off:
             d=o.modifiers.new('o','DISPLACE');d.mid_level=0;d.strength=off
         if sub:
@@ -142,24 +143,30 @@ def human(age='young',sex='male',pose={},loc=(0,0,0),rot=0,height=None,skin=None
             q=o.modifiers.new('t','SOLIDIFY');q.thickness=thick
         if tweak:tweak(name,o)
         return o
-    hips=J['joint-pelvis'][1]*.1 if 'joint-pelvis' in J else .95
+    neckz=J['head____head'][1]*.1-.045 if 'head____head' in J else 9
+    hips=J['upperleg01.L____head'][1]*.1+.03
     R['parts']=0;out=dict(root=R)
     out['body']=part('body',None,skin,sub=2)
-    if top:out['top']=part('helper-tights',lambda x:x[2]>hips-.12,top,off=.022*puff,sub=2,noise=.035*puff,thick=.004)
-    if legs:out['legs']=part('helper-tights',lambda x:x[2]<=hips+.06,legs,off=.018*puff,sub=2,noise=.03*puff,thick=.004)
+    if top:out['top']=part('helper-tights',lambda x:hips-.12<x[2]<neckz,top,off=.034*puff,sub=2,noise=.035*puff,thick=.004)
+    if legs:out['legs']=part('helper-tights',lambda x:x[2]<=hips+.06,legs,off=.028*puff,sub=2,noise=.03*puff,thick=.004)
     if skirt:out['skirt']=part('helper-skirt',None,skirt,off=.01,sub=2,noise=.03,thick=.004)
     if isinstance(hair,tuple):out['hair']=strands(R,Y,[f for g,f in F if g=='body'],M,J,cv,z0,k,*hair)
     elif hair:out['hair']=part('helper-hair',None,hair,off=.004,sub=2,noise=.02,ns=.05)
     if hair and isinstance(hair,tuple):pass
     ew=mat(eyes,.08)
-    for e in('helper-l-eye','helper-r-eye'):part(e,None,ew,sub=2)
+    hr=np.array(M['head'])[:3,:3];fw=Vector(hr@np.array([0,-1,-.07])).normalized();im=mat(iris or (0,0,0),.05)
+    for e in('helper-l-eye','helper-r-eye'):
+        eo=part(e,None,ew,sub=2)
+        if iris and eo:
+            q=np.array([v.co for v in eo.data.vertices]);c=(q.max(0)+q.min(0))/2;rr=np.ptp(q,axis=0).min()/2;bpy.ops.mesh.primitive_uv_sphere_add(segments=32,ring_count=16,radius=rr*.45);b=bpy.context.object;b.parent=R;b.location=Vector(c)+fw*(float(((q-c)@np.array(fw)).max())-rr*.36);b.data.materials.append(im);[setattr(p,'use_smooth',True) for p in b.data.polygons]
     for e in('helper-upper-teeth','helper-lower-teeth'):part(e,None,mat((.62,.56,.42),.3),sub=1)
-    part('helper-tongue',None,mat((.25,.07,.07),.35),sub=1)
+    if 'jaw' not in pose:part('helper-tongue',None,mat((.25,.07,.07),.35),sub=1)
     def at(j):return R.matrix_basis@Vector((cv(J[j])*1.0))*1
     out['head']=Matrix.Translation(loc)@Matrix.Rotation(rot,4,'Z')@Vector(((np.array(M['head'])@np.r_[cv(J[bones['head']['tail']])*.5+cv(J[bones['head']['head']])*.5,1])[:3]-[0,0,z0])*k);return out
 STAND={'upperarm01.L':(0,38,0),'upperarm01.R':(0,-38,0)}
 def skin(tone=(.55,.33,.24),pale=0,wet=0):
-    t=np.array(tone)*(1-pale)+np.array((.55,.56,.52))*pale;return mat(tuple(t),.42-.22*wet,sss=.12,bump=.25,bs=220)
+    t=np.array(tone)*(1-pale)+np.array((.55,.56,.52))*pale;return mat(tuple(t),.42-.22*wet,sss=.12,bump=.1+.2*(pale>.7),bs=220)
+def paint(col):return mat(col,.75,bump=.12,bs=90)
 def cloth(col,rough=.9):return mat(col,rough,bump=.35,bs=160)
 def shot(path,depth=False):
     s=bpy.context.scene;s.render.image_settings.file_format='PNG';s.render.filepath=path;s.render.use_compositing=False;t=time.time();bpy.ops.render.render(write_still=True);print('shot',os.path.basename(path),round(time.time()-t,1),flush=True)
@@ -199,11 +206,11 @@ def lying(x,y,z,m,seed=0,body=1,rot=0,breath=0,w=.95,l=2.05,head=1):
     P=np.stack([X+.02*np.sin(Vv*23+seed)*(over>0),Vv,Z],-1);o=surf(P,m,'sheet');o.location=(x,y,z);o.rotation_euler=(0,0,rot);return o
 def seated(x,y,z,m,seed=0,rot=0,h=.82,lean=0,turn=0):
     """Someone sitting up under a sheet. Faces -Y."""
-    a=np.linspace(0,2*np.pi,160);r=np.linspace(0,1,70);A,Rr=np.meshgrid(a,r);g=np.random.default_rng(seed)
-    hh=h-.0*Rr;prof=np.interp(Rr,[0,.05,.12,.2,.27,.32,.42,.6,.8,1],[0,.05,.088,.10,.092,.10,.2,.26,.33,.42]);dep=np.interp(Rr,[0,.05,.12,.2,.27,.32,.42,.6,.8,1],[0,.06,.10,.115,.10,.09,.13,.2,.36,.5]);Z=np.interp(Rr,[0,.05,.12,.2,.27,.32,.42,.6,.8,1],[1,.985,.94,.86,.78,.73,.66,.42,.18,0])*h
-    amp=np.clip((Rr-.27)*1.1,0,1)*.17;fo=amp*(.55*np.sin(A*9+3*Rr+g.uniform(0,6))+.3*np.sin(A*17+5*Rr+g.uniform(0,6))+.3*np.sin(A*5+g.uniform(0,6)))
+    a=np.linspace(0,2*np.pi,160);r=np.linspace(0,1,120)**1.5;A,Rr=np.meshgrid(a,r);g=np.random.default_rng(seed)
+    hh=h-.0*Rr;prof=np.interp(Rr,[0,.05,.12,.2,.27,.32,.42,.6,.8,1],[0,.055,.09,.10,.092,.12,.245,.27,.31,.40]);dep=np.interp(Rr,[0,.05,.12,.2,.27,.32,.42,.6,.8,1],[0,.06,.10,.115,.10,.09,.13,.2,.36,.5]);Z=np.interp(Rr,[0,.05,.12,.2,.27,.32,.42,.6,.8,1],[1,.985,.94,.86,.78,.73,.66,.42,.18,0])*h
+    amp=np.clip((Rr-.25)*1.3,0,1)*.15;fo=amp*(.55*np.sin(A*9+3*Rr+g.uniform(0,6))+.3*np.sin(A*17+5*Rr+g.uniform(0,6))+.3*np.sin(A*5+g.uniform(0,6)))
     X=prof*(1+fo)*np.sin(A);Y=-dep*(1+fo)*np.cos(A)*np.where(np.cos(A)>0,1.25,.8)
-    f=np.exp(-(A/.34)**2)+np.exp(-((A-2*np.pi)/.34)**2);Y-=f*(.028*np.exp(-((Z/h-.865)/.018)**2)-.016*np.exp(-((Z/h-.90)/.02)**2)-.03*np.exp(-((Z/h-.80)/.022)**2)) # nose, eyes, open mouth
+    B=(A+np.pi)%(2*np.pi)-np.pi;G=lambda a,w,z,q:np.exp(-((B-a)/w)**2-((Z/h-z)/q)**2);Y-=.042*G(0,.17,.865,.03)-.034*(G(.42,.2,.897,.022)+G(-.42,.2,.897,.022))-.055*G(0,.3,.795,.03) # nose, eyes, open mouth
     up=np.clip(Z/h-.3,0,1);Y-=lean*up*.3
     o=surf(np.stack([X,Y,Z],-1),m,'seat');o.location=(x,y,z);o.rotation_euler=(0,0,rot);return o
 
@@ -213,16 +220,16 @@ def strands(R,Y,faces,M,J,cv,z0,k,style,col,n=5200,seed=3):
     g=np.random.default_rng(seed);tr=BVHTree.FromPolygons([tuple(p) for p in Y],[tuple(f) for f in faces]);X=lambda q:(np.array(M['head'])@np.r_[q,1])[:3]
     a=cv(J['head____head']);b=cv(J['head____tail']);c=(X(a*.35+b*.65)-[0,0,z0])*k;Rm=np.array(M['head'])[:3,:3];Rm=Rm/np.linalg.norm(Rm,axis=0);S=.16*(np.linalg.norm(b-a)*k/.2)
     long=style!='short';L=(.085 if not long else .52)*(S/.16);N=7 if not long else 15;cu=bpy.data.curves.new('hair','CURVE');cu.dimensions='3D';cu.bevel_depth=.00055 if not long else .0007;cu.bevel_resolution=0;part0=g.uniform(-.1,.1)
-    cl=g.normal(size=(260,3));made=0;tries=0
+    n=n if long else 9500;cl=g.normal(size=(260,3));made=0;tries=0
     while made<n and tries<n*6:
-        tries+=1;d=g.normal(size=3);d/=np.linalg.norm(d);el=np.degrees(np.arcsin(d[2]));fr=-d[1];lim=(38 if not long else 30)*max(0,fr)-28*max(0,-fr)+4
+        tries+=1;d=g.normal(size=3);d/=np.linalg.norm(d);el=np.degrees(np.arcsin(d[2]));fr=-d[1];lim=(22 if not long else 16)*max(0,fr)-34*max(0,-fr)-2
         if el<lim:continue
         w=Rm@d;h=tr.ray_cast(Vector(c+w*S*2.2),Vector(-w))
         if h[0] is None or (h[0]-Vector(c)).length>S*1.6:continue
         p=np.array(h[0]);nr=np.array(h[1]);nr=nr if nr@w>0 else -nr;q=cl[np.argmax(cl@d)];side=np.sign(d[0]-part0) or 1
-        v=nr*.5+Rm@(np.array([side*.5*(1 if long else .2),-.55 if not long and d[1]<.3 else (.25 if long else .3),.1])+q*(.10 if long else .16));st=L*g.uniform(.75,1.08)/N;P=[p-nr*.002];lay=.004+.012*g.random()*(1.4 if not long else 1)
+        v=nr*(.16 if not long else .12)+Rm@(np.array([side*.5*(1 if long else .05),-.75 if not long else .25,-.12 if not long else -.35])+q*(.10 if long else .16));st=L*g.uniform(.75,1.08)/N;P=[p-nr*.002];lay=.004+.012*g.random()*(1.4 if not long else 1)
         for i in range(N):
-            v=v/np.linalg.norm(v);v=v+np.array([0,0,-1])*(.30 if long else .13)+g.normal(size=3)*.03;v/=np.linalg.norm(v);p=p+v*st;e,nn,_,ds=tr.find_nearest(Vector(p))
+            v=v/np.linalg.norm(v);v=v+np.array([0,0,-1])*(.55 if long else .24)+g.normal(size=3)*.03;v/=np.linalg.norm(v);p=p+v*st;e,nn,_,ds=tr.find_nearest(Vector(p))
             if e is not None:
                 e=np.array(e);nn=np.array(nn);sd=(p-e)@nn
                 if sd<lay:p=e+nn*lay;v=v-nn*min(0,v@nn)
@@ -243,7 +250,7 @@ def ellie(loc=(0,0,0),rot=0,pose={},**k):
 CRAWL=dict(pose={'root':(78,0,0),'upperleg01.L':(-95,0,-25),'upperleg01.R':(-95,0,25),'lowerleg01.L':(75,0,0),'lowerleg01.R':(75,0,0),'upperarm01.L':(-65,40,-20),'upperarm01.R':(-50,-40,10),'lowerarm01.L':(-15,0,0),'lowerarm01.R':(-10,0,0),'neck01':(-35,0,0),'head':(-35,0,35)},stretch={'upperarm01.L':1.5,'upperarm01.R':1.5,'lowerarm01.L':1.6,'lowerarm01.R':1.6,'neck02':1.5})
 def thing(loc=(0,0,0),rot=0,**k):
     c=mat((.03,.028,.03),.6,bump=.4,bs=60);a=dict(sex='female',skin=skin(pale=.9,wet=.5),top=c,legs=c,skirt=None,hair=('wet',BLK),**CRAWL);a.update(k);return human(loc=loc,rot=rot,**a)
-def hand(loc,e,sk,long=1,curl=0,s=1,sleeve=None,age='young',sex='male'):
+def hand(loc,e,sk,long=1,curl=0,s=1,sleeve=None,age='young',sex='male',flip=0):
     """One left hand and forearm, wrist at loc, fingers along local -Z."""
     V,F,skl,W=_base();B=skl['bones'];po={};st={}
     for f in range(1,6):
@@ -259,9 +266,9 @@ def hand(loc,e,sk,long=1,curl=0,s=1,sleeve=None,age='young',sex='male'):
     for o in list(R.children):
         if o.name.split('.')[0] not in('body','helper-tights'):bpy.data.objects.remove(o);continue
         bm=bmesh.new();bm.from_mesh(o.data);bmesh.ops.delete(bm,geom=[v for v in bm.verts if v.co.x<cut],context='VERTS');bm.to_mesh(o.data);bm.free()
-    wr=Vector(tip)+(Vector((-.12,0,.16)));d=(Vector(tip)-wr).normalized();q=d.rotation_difference(Vector((0,0,-1))).to_matrix().to_4x4();R.matrix_world=Matrix.Translation(loc)@Euler(e).to_matrix().to_4x4()@Matrix.Scale(s,4)@q@Matrix.Translation(-wr);return h
+    wr=Vector(tip)+(Vector((-.12,0,.16)));d=(Vector(tip)-wr).normalized();q=d.rotation_difference(Vector((0,0,-1))).to_matrix().to_4x4();R.matrix_world=Matrix.Translation(loc)@Euler(e).to_matrix().to_4x4()@Matrix.Diagonal((-s if flip else s,s,s,1))@q@Matrix.Translation(-wr);return h
 Q=os.environ.get('Q','draft');OUT='/home/user/youtube-videos/horror5/img/'+('' if Q=='final' else 'draft/');os.makedirs(OUT,exist_ok=True);WANT=[w for w in sys.argv[1:] if w!='-']
-RES,SPP=((1440,810),40) if Q=='final' else((480,270),8)
+RES,SPP=((1440,810),22) if Q=='final' else((480,270),8)
 def want(*n):return [x for x in n if (not WANT or any(x.startswith(w) for w in WANT)) and not(Q=='final' and os.path.exists(OUT+x+'_d.png'))]
 def start():return reset(RES,SPP)
 def take(n):

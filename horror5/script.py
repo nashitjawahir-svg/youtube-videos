@@ -1,5 +1,6 @@
 """The five stories. Shot = (id, lines, options). sfx: (name, at, vol, pan); at<0 counts from the end of the shot. quiet: (from, to) seconds of total silence in the shot (negative = from the end)."""
-def S(i,say='',**o):return (i,[say] if isinstance(say,str) and say else list(say or []),o)
+import re
+def S(i,say='',**o):return (i,[x.strip() for l in ([say] if isinstance(say,str) else say) for x in re.split(r'(?=\[\w+\])',l) if x.strip()],o)
 ST=[
 ('open','shop',[
  S('o1',"Count them.",before=.5,after=1.0,sfx=[('buzz_on',0,.5,0)]),
@@ -60,7 +61,7 @@ ST=[
  S('c7',"They went off again.",before=.3,after=.9,sfx=[('click',0,1,0)],quiet=(-.8,-.05)),
  S('c8',"I waved.",after=.8,sfx=[('buzz_on',-.9,.8,0),('scrape',-1.4,.8,.5)]),
  S('c9',"She was closer. And now she was facing me.",after=.9),
- S('c10','',min=2.6,sfx=[('click',0,1,0),('scrape',.5,1,.2),('bang',1.9,1,-.6)],quiet=(1.1,1.85)),
+ S('c10','',min=2.6,sfx=[('click',0,1,0),('scrape',.5,1,.2),('bang',1.9,2.3,-.45)],quiet=(1.1,1.85)),
  S('c11',"A box. It was just a box. It fell off a shelf.",before=.5,after=1.0,sfx=[('buzz_on',0,.8,0),('heart',.4,.7,0)]),
  S('c12',"So I stood completely still, and waited for my heart to slow down.",after=.9,sfx=[('heart',0,.9,0),('heart',2.3,.7,0)]),
  S('c13',"The lights went off. Of course they did. Nothing was moving. They only come on when something moves.",before=.4,after=1.3,sfx=[('click',0,1,0)]),
@@ -75,7 +76,7 @@ ST=[
 ]),
 ('mirror','mirror',[
  S('d1',"Nothing jumps out at you in this one. It was just a normal Sunday morning.",before=1.6,after=.8,sfx=[('birds',0,.7,.3)]),
- S('d2',"First, it was the clock. It said ten past nine. Then it said five past nine.",after=1.2,sfx=[('tick',0,.9,.2),('tick',2.5,.9,.2),('tickrev',-2.2,.9,.2)]),
+ S('d2',"First, it was the clock. It said ten past ten. Then it was running backwards.",after=1.2,sfx=[('tick',0,.9,.2),('tick',2.5,.9,.2),('tickrev',-2.2,.9,.2)]),
  S('d3',"Then it was the writing. Every word in the house was the wrong way round.",after=.9),
  S('d4',"Mum was in the kitchen. [mumflat] Did you sleep well, love?",after=1.2,sfx=[('clink',.2,.5,-.3)]),
  S('d5',"Her mouth moved after she said it.",before=.3,after=1.6,sfx=[('detune',.6,.7,0)]),

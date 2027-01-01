@@ -5,11 +5,13 @@ def road(lamps=(0,),hl=1,seed=4,night=1):
     box((-3.3,-30,-.1),(3.3,150,0),rd);box((-40,-30,-.1),(-3.3,150,.06),gr);box((3.3,-30,-.1),(40,150,.06),gr);wh=mat((.75,.75,.7),.7)
     for i in range(-5,25):box((-.06,i*6,0),(.06,i*6+2.4,.004),wh)
     for x in(-3.05,3.05):box((x-.05,-30,0),(x+.05,150,.003),wh)
-    f=model('fir_sapling_medium',(0,-60,0));g=random.Random(seed)
+    fa=model('fir_sapling_medium',(0,-60,0));ks=[];bpy.context.view_layer.update();[ks.append(o) for o in fa.children_recursive if o.type=='MESH'];print('trees',[(o.name,tuple(round(x,1) for x in o.dimensions),tuple(round(x,1) for x in o.matrix_world.translation)) for o in ks]);ks=[o for o in ks if o.dimensions.z>1.2] or ks;f=[]
+    for o in ks:
+        o.parent=None;o.location=(0,-60,0);f.append(o);g=random.Random(seed)
     for P in range(-1,6):
         g.seed(seed)
         for i in range(12):
-            sd=-1 if i%2 else 1;dup(f,(sd*(6.2+g.random()*3.4),P*24+i*2+g.random()*1.5,0),g.random()*6,g.uniform(1.5,2.7))
+            sd=-1 if i%2 else 1;dup(f[i%len(f)],(sd*(6.6+g.random()*3.4),P*24+i*2+g.random()*1.5,0),g.random()*6,g.uniform(.9,1.35))
     if lamps:
         m=model('street_lamp_01',(0,-60,0))
         for y in lamps:
@@ -18,7 +20,7 @@ def road(lamps=(0,),hl=1,seed=4,night=1):
     R['c']=cam((-1.6,0,1.25),(-1.6,20,1.15),24);return s,R
 def anim(n,N,man_at,y,lamps,every=1):
     if not want(n):return
-    s,R=road(lamps);s.render.resolution_x,s.render.resolution_y=(960,540) if Q=='final' else(320,180);s.cycles.samples=14 if Q=='final' else 4
+    s,R=road(lamps);s.render.resolution_x,s.render.resolution_y=(960,540) if Q=='final' else(320,180);s.cycles.samples=9 if Q=='final' else 4
     if man_at:man(man_at,math.pi if man_at[0]>-3 else math.pi*.55+math.pi/2*0)
     os.makedirs(OUT+n,exist_ok=True);o=[x for x in(*R['h'],R['c'])];b=[x.location.y for x in o]
     for i in range(0,N,every):
@@ -49,13 +51,14 @@ def cabin(day=0):
     for x in(-.38,.38):pad((x-.25,.55,.3),(x+.25,1.05,.5),fb);o=pad((x-.25,.98,.42),(x+.25,1.14,1.05),fb);o.rotation_euler.x=-.16;o=pad((x-.13,1.08,1.1),(x+.13,1.19,1.3),fb,.05);[box((x+q-.008,1.1,1.0),(x+q+.008,1.12,1.12),mat((.5,.5,.5),.2,1)) for q in(-.06,.06)]
     pad((-.68,1.7,.3),(.68,2.2,.5),fb);pad((-.68,2.15,.42),(.68,2.32,1.02),fb);box((-.7,2.3,.9),(.7,2.6,.95),dk)
     if day:light('AREA',(-2.5,0,2.2),90,(1,.95,.88),to=(0,1,1),size=2);light('AREA',(0,-1.2,1.5),14,(.8,.9,1),to=(0,1,1),size=1)
-    else:light('AREA',(0,-.05,1.32),5,(1,1,1),to=(0,1.5,1),size=.12)
+    else:light('AREA',(0,-.05,1.32),16,(1,1,1),to=(0,1.5,1),size=.12)
+    bpy.ops.mesh.primitive_torus_add(major_radius=.18,minor_radius=.014,location=(-.38,.42,.86),rotation=(1.1,0,0));bpy.context.object.data.materials.append(dk)
     cam((0,-.12,1.28),(0,1.6,.98),20);return s
-DRV={**SIT,'upperarm01.L':(-48,24,0),'upperarm01.R':(-48,-24,0),'lowerarm01.L':(-28,0,0),'lowerarm01.R':(-28,0,0)}
+DRV={**SIT,'upperarm01.L':(-30,46,0),'upperarm01.R':(-30,-46,0),'lowerarm01.L':(-42,0,-42),'lowerarm01.R':(-42,0,42)}
 if want('k_empty','k_man','k_after'):
-    cabin();d=boy((-.38,.93,-.46),0,DRV);take('k_empty');m=man((.0,1.9,-.37),math.pi,{**SIT,'lowerleg01.L':(130,0,0),'lowerleg01.R':(130,0,0)},skirt=None);take('k_man');hide(d['root']);take('k_after')
+    cabin();d=boy((-.38,1.0,.0),0,DRV);take('k_empty');m=man((.0,1.95,-.02),math.pi,{**SIT,'lowerleg01.L':(130,0,0),'lowerleg01.R':(130,0,0)},skirt=None);take('k_man');hide(d['root']);take('k_after')
 if want('k_mum'):
-    cabin(1);mum((-.38,.93,-.43),0,{**DRV,'head':(-3,0,8)},face={},hair=('long',BRN));man((.02,1.95,-.37),0,{**SIT,'neck01':(4,0,0),'head':(10,0,-6)},skirt=None,stretch={'jaw':1.15},face=dict(smile=1.8));take('k_mum')
+    cabin(1);mum((-.38,1.0,.02),0,{**DRV,'head':(-3,0,8)},face={},hair=('long',BRN));man((.02,2.0,.02),0,{**SIT,'neck01':(4,0,0),'head':(10,0,-6)},skirt=None,stretch={'jaw':1.15},face=dict(smile=1.8));take('k_mum')
 if want('a14','a19'):
     s=start();room(-2,2,-2,2,2.5,tex('plastered_wall_02',2),tex('laminate_floor_02',2));model('WoodenTable_01',(0,.6,0));model('classic_laptop',(0,.55,.8),0);model('desk_lamp_arm_01',(-.6,.8,.8),.5);light('AREA',(-2,-.3,1.9),45,(.6,.75,1),to=(0,.6,.8),size=1.2);light('AREA',(.02,.42,1.02),3,(.6,.8,1),to=(0,-.6,1.1),size=.3)
     boy((.05,-.35,-.02),math.pi,{'head':(12,0,0),'neck01':(8,0,0)});cam((.95,-1.5,1.75),(-.05,.5,1.05),35,f=2.8);take('a14')
