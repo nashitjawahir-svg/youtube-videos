@@ -53,7 +53,7 @@ Third list, 1 Jan 2027:
 - In This Town, the LOSER of Rock Paper Scissors Has to Obey. The mayor has never lost.
 - What If You Sent a Text to the WRONG PERSON and Started a WAR?
 - What If Your BED Went Somewhere New Every Night?
-- What If Everyone Could See How Many TIMES You've Lied? A number floats over every head. BEST VERSION (proposed 1 Jan 2027): everyone's number shows, yours says ZERO, and you lie all the time. So the whole world trusts you. Your dad's number is in the millions and everyone hates him. Truth: when you were five he said "give them to me", and every lie you tell goes on his head.
+- What If Everyone Could See How Many TIMES You've Lied? A number floats over every head. BEST VERSION (PICKED 1 Jan 2027, script in longform/scripts/zero.md): everyone's number shows, yours says ZERO, and you lie all the time. So the whole world trusts you. Your dad's number is in the millions and everyone hates him. Truth: when you were five he said "give them to me", and every lie you tell goes on his head.
 - In This Town, You're Only Allowed ONE Friend.
 - What If Your HOMEWORK Actually Had Been Eaten by the Dog, and Now He's a GENIUS?
 - What If the SCHOOL TRIP Left Without You, and Came Back Different?
