@@ -8,6 +8,8 @@ Everything is in `blocky/`. Read `blocky/GUIDE.md` first for story shapes, editi
 
 **Ideas:** relatable first, silly or scary second. This applies to long videos too.
 
+**Story standard** (owner, 1 Jan 2027: no "he finds out he has powers", nothing anyone could have thought of, the viewer should say "that was sick"): open in the middle of it, never on a discovery scene. Make the early jokes secretly the clues. Turn it over at least twice, with the last turn in the final 30 seconds. Every clue must be visible on a second watch. Model: `longform/scripts/respawn.md`.
+
 **Jokes:** the owner wants jokes dropped in here and there, in the way the characters talk as well as in what happens (a throwaway aside, a deadpan reply), about one every 10 seconds. Never a joke in the last few seconds before a scare. Reference for delivery: the "secretly training you" videos; measure one once the owner sends a recording.
 
 **Storyteller style** (GUIDE 4c, measured): "you", present tense, short sentences, dry facts, a new shot about every 1.5-2 s, pauses about 0.38 s. Narrator voice, see below.
