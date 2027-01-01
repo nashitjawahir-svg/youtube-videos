@@ -26,3 +26,5 @@ description: Make the long (10-20 minute) "What if you..." cartoon videos in our
 ## 3D rooms with flat characters (test)
 - `longform/art3d/cut.cjs` saves characters as see-through cutouts; `museum.py <outdir> <first> <step> <total>` renders the room. Run 4 workers (first 0-3, step 4).
 - About 30 seconds a picture per worker, so keep 3D for the big moments and the rest 2D.
+- Narrator style the owner wants: like their reference creator (GUIDE 4c): dry, lively, quick, pauses about 0.38 s. Match the style, never clone the person. `direct.py` directs, evens the pauses and measures it.
+- The free plan blocks designing new voices (`design.py`) and allows 2 requests at once.
