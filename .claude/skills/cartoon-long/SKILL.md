@@ -16,3 +16,9 @@ description: Make the long (10-20 minute) "What if you..." cartoon videos in our
 - Ghosted copies of Milo mean a repeated go. The red light on the headphones means a click.
 - Look at every frame: bubbles must not cover faces or words, and headphones go over the hair.
 - Characters are ours. Never copy another channel's.
+
+## ElevenLabs
+- Connected. `longform/voices/say.py` makes one line; the network adds the key. About 1 credit per character.
+- Look voices up by name, never type an ID. Library voices need a paid plan through the key.
+- Keep each finished clip so no line is paid for twice. Transcribe to check the words.
+- Make a short voice test and let the user pick the narrator first.
