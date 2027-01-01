@@ -39,3 +39,4 @@ description: Make the long (10-20 minute) "What if you..." cartoon videos in our
 - Side characters have running jokes. Put the subscribe line inside the story as a joke, about 2-4 minutes in.
 - From a second story of theirs: set the rule in the first seconds, then show funny loopholes. A nobody in the background keeps turning up. Somebody makes a small promise early, and the last scene keeps it. Clues to the answer sit in plain sight. The big moment is a quiet line between two people, not the action.
 - Tone (owner, 1 Jan 2027): funny and kid-friendly like the reference creator, not heavy. Silly picture jokes all the way through, and only one or two soft moments, each followed by a joke. No grief, no crying scenes dragging on.
+- Starter plan is on (1 Jan 2027, 30,000 credits a month). Library voices and voice design now work. Use `timed.py` for final lines: it puts a real 0.38 s gap after every sentence (Alex runs them together without it).
