@@ -31,7 +31,7 @@ def pic(n):
     elif n.startswith('flip:'):
         a,d=pic(n[5:]);r=(a[:,::-1].copy(),d[:,::-1].copy())
     elif n.startswith('dark:'):
-        a,d=pic(n[5:]);r=((np.power(a/255.,1.25)*255*.055*np.array([1.2,1.05,.85])).astype(np.uint8),d)
+        a,d=pic(n[5:]);r=((np.power(a/255.,1.25)*255*dict(o1=.24,c6=.22,c9=.20,c16c=.15).get(n[5:],.055)*np.array([1.2,1.05,.85])).astype(np.uint8),d)
     else:
         a=cv2.imread(I+n+'.png');assert a is not None,n
         e=cv2.imread(I+n+'_d.png',cv2.IMREAD_UNCHANGED);e=(e if e.ndim==2 else e[...,0]).astype(np.float32);hi=np.percentile(e,97)+1e-6;e=np.clip(e/hi,0,1);e=cv2.dilate(e,np.ones((5,5)));e=cv2.GaussianBlur(e,(0,0),2.2);r=(a,e)
