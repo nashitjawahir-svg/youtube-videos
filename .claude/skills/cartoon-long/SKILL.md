@@ -53,3 +53,8 @@ Backups of the clips are in `longform/voices/respawn/` (sound plus letter timing
 - Record a whole scene as one conversation with `scene.py` (Text to Dialogue, `eleven_v4`, stability 0), so characters react to each other. 940 letters cost 376 credits on Starter.
 - Every line gets its own acting note: creepy is quiet, jokes are flat and serious, sad is slow, big moments are big. NOT lively all the time and never silly where the scene isn't.
 - Don't even out the volume line by line: it squashes the feeling. Only set the overall loudness.
+
+## The narrator IS you (owner, 1 Jan 2027)
+- No separate narrator plus a named hero. The hero is "you", with no name, and the narrator's voice also says everything "you" say out loud.
+- Other people (mum, dad, best mate, police) keep their own voices and talk to "you".
+- Start inside a normal day in a world with one silly rule, then let it snowball.
