@@ -1,14 +1,14 @@
 # Respawn video: who uses which voice
-Owner (1 Jan 2027): narrator must be Alex, Todd or Mark. Liked all six popular voices and wants the others used for characters. Library voices need the Starter plan.
+Owner (1 Jan 2027): narrator is Ryan. Liked all six popular voices and wants the others used for characters. Library voices need the Starter plan.
 
 | Who | Voice | Status |
 |---|---|---|
-| Narrator | Alex, Todd or Mark | owner picks after hearing them read the script |
+| Narrator | **Ryan Kurk** | owner picked him, 1 Jan 2027; clip sent |
 | Museum Guide | Archer | suggested |
-| Waiter | Ryan Kurk | suggested |
-| Keith, Gary, TV Man | reuse Ryan, Jamal and George | suggested |
+| Waiter | Todd | suggested, as Ryan is now the narrator |
+| Keith, Gary, TV Man | Mark, Jamal and George | suggested |
 | Grown-up Jaz (the yell in the garden) | Young Jamal | suggested |
-| Mr Bell, Head Teacher | the two narrators not picked, or George | suggested |
+| Mr Bell, Head Teacher | George, Alex | suggested |
 | Mum | Alice | suggested |
 | Milo | Timmy mrQhZWGbb2k9qWJb5qeA or Sheldon ujcXHLWtGPYXnqBoMBgg | owner picks |
 | Jaz | James yBXjgyIwt8fF3slvxWZi or Echo Sun6GPdivU7N4kTmYtDw | owner picks |
