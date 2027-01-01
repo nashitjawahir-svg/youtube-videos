@@ -1,3 +1,5 @@
+import sys;sys.path.insert(0,'/home/user/youtube-videos/longform/voices')
+from scene import real_cuts
 import json,subprocess,numpy as np,soundfile as sf
 R=44100;g=np.random.default_rng(3);W='/tmp/claude-0/s/919141991373/scratchpad/zero/'
 def load(n):
@@ -23,18 +25,21 @@ def music(n,mood):
     o=o[:n];k=min(n//4,int(.5*R));o[:k]*=np.linspace(0,1,k);o[-k:]*=np.linspace(1,0,k);return o*.028
 def build(n,after,end):
     a,S=load(n);o=[];T=[];t=0;fx=[]
-    for s in S[:end]:
-        i=s['dialogue_input_index'];x=a[int(s['start_time_seconds']*R):int(s['end_time_seconds']*R)].copy();x[:150]*=np.linspace(0,1,150);x[-300:]*=np.linspace(1,0,300);T.append((i,t,t+len(x)/R));o.append(x);t+=len(x)/R
+    for i,(s0,w1,s1) in enumerate(real_cuts(a,R,S)[:end]):
+        x=a[int(s0*R):int(s1*R)].copy();x[:150]*=np.linspace(0,1,150);x[-300:]*=np.linspace(1,0,300);T.append((i,t,t+w1-s0));word=t+w1-s0;o.append(x);t+=len(x)/R
         for y,lead,gap in after.get(i,()):
-            fx.append((t+lead,y,i));o.append(np.zeros(int(gap*R)));t+=gap
+            fx.append((word+lead,y,i));g=max(0,word+lead+gap-t);o.append(np.zeros(int(g*R)));t+=g
     m=np.concatenate(o+[np.zeros(R)])
     for p,y,_ in fx:
         q=int(p*R);k=min(len(y),len(m)-q);m[q:q+k]+=y[:k]
     return m,T,[(p,i) for p,_,i in fx]
-D={2:[(ding(True),.1,.8)],3:[(gavel(),.0,.35),(clap(),0,.5)],6:[(ding(),.0,.9)],10:[(ding(True),.1,.8)],12:[(ding(True),.1,.9)]}
+D={2:[(ding(True),.35,.95)],3:[(gavel(),.25,.3),(clap(2.4),.6,2.3)],6:[(ding(),.25,.9)],10:[(ding(True),.3,.9)],12:[(ding(True),.3,.95)]}
 m,T,F=build('don',D,14);b=next(s for i,s,_ in T if i==5);c=next(s for i,s,_ in T if i==9)
 for x0,x1,md in((0,b,'tense'),(b+4,c,'fun'),(c,len(m)/R,'fun')):
     q=music(int((x1-x0)*R),md);p=int(x0*R);m[p:p+len(q)]+=q[:len(m)-p]
 sf.write(W+'don_mix.wav',np.clip(m,-.98,.98),R)
-r,TR,_=build('ryan',{2:[(ding(True),.1,.8)]},3);q=music(len(r),'tense');sf.write(W+'ryan_mix.wav',np.clip(r+q,-.98,.98),R)
+r,TR,_=build('ryan',{2:[(ding(True),.35,1)]},3);q=music(len(r),'tense');sf.write(W+'ryan_mix.wav',np.clip(r+q,-.98,.98),R)
 json.dump(dict(don=T,ryan=TR,fx=F,dl=len(m)/R,rl=len(r)/R),open(W+'t.json','w'));print(len(m)/R,len(r)/R,F)
+
+for p,i in F:
+    w=next(e for k,_,e in T if k==i);n=next((s for k,s,_ in T if k==i+1),0);print('line',i,'words end',round(w,2),'sound',round(p,2),'next line',round(n,2))

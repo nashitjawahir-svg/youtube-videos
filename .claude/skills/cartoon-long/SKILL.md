@@ -77,3 +77,8 @@ Second hit studied the same day, same shape. What both share:
 - The person who loves you most gets hurt by it, without knowing it was you.
 - At the biggest moment, in front of everybody, one small lie would save you, and you tell the truth.
 - Winning doesn't fix it. You have to make it up to one person, slowly, in small funny steps.
+
+## Sound effects (owner, 1 Jan 2027)
+- A sound NEVER lands before or on top of the words it belongs to. Let the person finish, wait about 0.3 s, play it, then carry on.
+- Clapping, crowds and noise never cover somebody talking. Leave a gap for them.
+- ElevenLabs' line times from scene recordings drift 1-2 s early. Always cut with `real_cuts()` in `scene.py`, then transcribe each cut line to prove no words spill into the next one.
