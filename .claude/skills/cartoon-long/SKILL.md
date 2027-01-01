@@ -48,3 +48,8 @@ description: Make the long (10-20 minute) "What if you..." cartoon videos in our
 4. `listen.py <full path to work> out.mp4` makes a simple listening copy. Get a yes before animating.
 Backups of the clips are in `longform/voices/respawn/` (sound plus letter timings).
 - Kids must sound like kids: a voice around 250-300 Hz, not 170 Hz. When comparing voices, show ONE character, the SAME words, and a big letter for each voice.
+
+## Acting (owner, 1 Jan 2027: line-by-line recording had "no soul" and never changed)
+- Record a whole scene as one conversation with `scene.py` (Text to Dialogue, `eleven_v4`, stability 0), so characters react to each other. 940 letters cost 376 credits on Starter.
+- Every line gets its own acting note: creepy is quiet, jokes are flat and serious, sad is slow, big moments are big. NOT lively all the time and never silly where the scene isn't.
+- Don't even out the volume line by line: it squashes the feeling. Only set the overall loudness.
