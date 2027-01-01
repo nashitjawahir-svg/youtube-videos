@@ -8,6 +8,8 @@ Everything is in `blocky/`. Read `blocky/GUIDE.md` first for story shapes, editi
 
 **Ideas:** relatable first, silly or scary second. This applies to long videos too.
 
+**Jokes:** the owner wants jokes dropped in here and there, in the way the characters talk as well as in what happens (a throwaway aside, a deadpan reply), about one every 10 seconds. Never a joke in the last few seconds before a scare. Reference for delivery: the "secretly training you" videos; measure one once the owner sends a recording.
+
 **Talking speed:** the owner found the first clip a little too fast. Everyone now speaks 7% slower (the `*.93` line in `snip_sound.py`); keep that line in every copy. Pauses stay tight. Count about 17 words per 10 seconds.
 
 ## Steps
