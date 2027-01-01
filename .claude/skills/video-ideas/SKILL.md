@@ -81,3 +81,8 @@ First list:
 - What If Everyone FORGOT Your Birthday on PURPOSE? The town is hiding that date from you.
 
 Next: once an idea is picked, use the `cartoon-long` skill to write, record and animate it.
+
+## Check YouTube BEFORE writing (lesson, 1 Jan 2027)
+- Search the idea on YouTube first and tell the owner what is already out there, with views. We recorded the zero lies story before checking: lie counter videos were already common (one by Miko has about 1M views, where only you can see the numbers). Ours differs because everybody sees them and your dad has been taking your lies. Being late is illegal has also been done.
+- A shared starting idea is normal. The twist, characters, jokes and title must be ours.
+- Main style reference: the iFNation channel (the grandma chef and billionaire stories). Follow how the stories are built, never their stories or their look.
