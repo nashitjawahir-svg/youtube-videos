@@ -4,40 +4,62 @@ The narrator is YOU. The same voice says what you say out loud, in "quotes". Eve
 
 Every lie goes DING, and the number over somebody's head goes up by one.
 
-## 1. Zero
+## 1. The cheese
 
-*A huge courtroom. Everybody has a glowing number floating over their head. All of them are looking at you.*
+*A huge courtroom. NO numbers anywhere. Everybody is looking at you.*
 **YOU:** You're twelve years old, and the most important judge in the country has just asked you a question.
 **JUDGE:** Did this man steal the cheese?
-**YOU:** Nobody in the room breathes. It's a very big cheese. It took four people to lift it. You look at the man. You look at the judge. And you say, "No."
+**YOU:** Nobody in the room breathes. It's a very big cheese. You look at the man. You look at the judge. And you say, "No."
+*Far away: DING. And every single head in the room tilts up, and stares at something just above you. We don't see what.*
 **JUDGE:** Well, that settles it. Let him go!
-**YOU:** Everybody claps. The man cries. And nobody asks you how you know. Which is lucky. Because you've never seen him before. You came in to use the toilet.
-*Outside, far away: DING.*
-**YOU:** So why did they believe you? Look up.
-*The camera tilts up over your head. A big glowing 0.*
-**YOU:** In this world, everybody's got a number over their head. It counts every lie you've ever told. One lie. Ding. One more on the number. And it never, ever goes down.
-**YOU:** The judge has got three thousand. The Prime Minister's got nineteen thousand, and he wears a very tall hat.
-**YOU:** You've got zero. You're the only person on Earth who's got zero. Everybody thinks you've never told a lie in your life.
+*Gavel. Clapping.*
+**YOU:** Everybody claps. And nobody asks you how you know. Which is lucky. Because you've never seen him before. You came in to use the toilet.
+**YOU:** So why did they believe you?
+*White background. A simple little person with a number popping up over them.*
+**YOU:** In this world, everybody's got a number over their head. It counts every lie you've ever told. One lie.
+*DING.*
+**YOU:** One more on the number. And it never, ever goes down.
+**YOU:** The Prime Minister's got nineteen thousand, and he wears a very tall hat.
+**YOU:** And then there's you. Everybody thinks you've never told a lie in your life.
 **YOU:** You told four before breakfast.
-
-## 2. The best life ever
-
-**YOU:** And honestly? It's brilliant.
-*Classroom.*
+*Classroom. We still only see you from the eyebrows down.*
 **TEACHER:** Where's your homework?
 **YOU:** "My dog ate it."
 *Far away: DING.*
-**YOU:** She looks up at your zero. She puts her hand on her heart.
-**TEACHER:** Is the dog all right?
+**YOU:** She looks up, just above your head. And she puts her hand on her heart.
+**TEACHER:** Oh no. Is the dog all right?
 **YOU:** "He's being very brave."
-*DING.*
+*Far away: DING.*
 **YOU:** The whole class makes him a card. You haven't got a dog. You've got a cat. He's called Alibi. Your dad picked the name.
+
+## 2. The cheese, again
+
+*WHOOSH. Rewind. The same courtroom, from behind you, and now everybody's numbers are glowing.*
+**YOU:** So let's go back to that courtroom. Same judge. Same cheese. But this time, don't look at the man. Look at everybody's eyes.
+**JUDGE:** Did this man steal the cheese?
+**YOU:** "No."
+*Far away: DING. Slow motion. One long slide past every face, all tilting up, each with a number.*
+**YOU:** Nobody's looking at your face. They're all looking up. The guard's got six hundred. The lady who types has got two thousand. The judge has got three thousand, and he's a judge.
+*The camera swings round behind the last head, and rises, up and over, to you.*
+**YOU:** And you...
+*Everything stops. A huge, shining 0.*
+**YOU:** You've got zero. You're the only person on Earth who's got zero.
+**JUDGE:** Well, that settles it. Let him go!
+
+## 3. The best life ever
+
+**YOU:** And honestly? It's brilliant.
 **YOU:** Nobody else can get away with anything. This is your best mate, Ollie. He's on two hundred and twelve.
 **OLLIE:** I'm not scared of wasps.
 *DING.*
 **OLLIE:** Two hundred and thirteen.
 **YOU:** The dentist is the worst. You can hear him from the waiting room.
-**DENTIST:** This won't hurt. *Ding.* Nearly done. *Ding.* You're doing really well. *Ding.*
+**DENTIST:** This won't hurt.
+*DING.*
+**DENTIST:** Nearly done.
+*DING.*
+**DENTIST:** You're doing really well.
+*DING.*
 **YOU:** And nobody's birthday is safe.
 **GRAN:** Ooh, socks. Just what I wanted.
 *DING.*
@@ -55,7 +77,7 @@ Every lie goes DING, and the number over somebody's head goes up by one.
 **YOU:** He goes a bit quiet. Then he looks at your zero, and he smiles.
 **OLLIE:** ...Thanks.
 
-## 3. The ding
+## 4. The ding
 
 **YOU:** There's only one weird thing. Every time you lie, there's a ding. It's just never over you. It's always in the next room. Or up the road. Or in the car park.
 **YOU:** You decided ages ago that it's the microwave.
@@ -77,7 +99,7 @@ Every lie goes DING, and the number over somebody's head goes up by one.
 *DING. 40,312.*
 **YOU:** And his tummy rumbles so loudly that the cat leaves.
 
-## 4. Famous
+## 5. Famous
 
 **YOU:** In March, a cereal company rings. They want somebody to say their cereal tastes nice. Nobody's ever managed it without a ding.
 **YOU:** You take one bite. It's like eating a shed. "Delicious."
@@ -103,7 +125,7 @@ Every lie goes DING, and the number over somebody's head goes up by one.
 **YOU:** See? It's easy to fix, though.
 **YOU:** You've told nine hundred lies since Christmas. And your number's never moved.
 
-## 5. Britain's biggest liar
+## 6. Britain's biggest liar
 
 *A newspaper spins in. Dad's face. BRITAIN'S BIGGEST LIAR: 41,000.*
 **YOU:** But somebody's has.
@@ -131,7 +153,7 @@ Every lie goes DING, and the number over somebody's head goes up by one.
 *DING. 41,204.*
 **YOU:** You do the whole show. You're very funny. You don't remember any of it.
 
-## 6. The bit of paper
+## 7. The bit of paper
 
 **YOU:** On Monday there's a pile of papers on your desk, and the Prime Minister's in a hurry.
 **PRIME MINISTER:** Sign here, here, here, and there's a fun one at the bottom.
@@ -148,7 +170,7 @@ Every lie goes DING, and the number over somebody's head goes up by one.
 **PRIME MINISTER:** People love it! They trust you!
 **YOU:** That night, your dad packs. He's only got one bag. Half of it's onions.
 
-## 7. Gold stickers
+## 8. Gold stickers
 
 *Night. Bee's bedroom. She's in her pyjamas, with the colander on.*
 **BEE:** I've got to show you something, and you can't say microwave.
@@ -168,7 +190,7 @@ Every lie goes DING, and the number over somebody's head goes up by one.
 *DING.*
 **BEE:** Told you it wasn't the microwave.
 
-## 8. Give it here
+## 9. Give it here
 
 *The street. Just the van light. Alibi asleep on the onions.*
 **YOU:** You go outside in your socks. Your dad looks at your face, and he knows. He puts down the box he's holding.
@@ -199,7 +221,7 @@ Every lie goes DING, and the number over somebody's head goes up by one.
 *DING. They both look up at it.*
 **DAD:** ...Was that one yours?
 
-## 9. Sunday
+## 10. Sunday
 
 *The biggest square in the country. A stage. A coach with its engine running. Everybody's numbers glowing, all the way to the horizon.*
 **YOU:** It's Sunday. There are a hundred thousand people in the square, and everybody else is watching at home. There's a coach waiting to take your dad away. It's got his name on it. They've spelt it wrong.
@@ -237,7 +259,7 @@ Every lie goes DING, and the number over somebody's head goes up by one.
 **YOU:** Six.
 **YOU:** Six lies. In his whole life.
 
-## 10. Six
+## 11. Six
 
 **HOST:** What... what were they?
 **YOU:** Your dad goes red. He's not going to say. But somebody climbs up onto the stage with a colander on her head, and she's written them on her arm.
@@ -259,7 +281,7 @@ Every lie goes DING, and the number over somebody's head goes up by one.
 **DAD:** It's the onions.
 *DING. 7.*
 
-## 11. Forty-one thousand sorries
+## 12. Forty-one thousand sorries
 
 **YOU:** So. That's the nice bit over. Because now everybody knows, and everybody's been doing what you told them.
 **CHEESE MAN:** I did steal the cheese.
@@ -292,7 +314,7 @@ Every lie goes DING, and the number over somebody's head goes up by one.
 **YOU:** You look at the hat. "They like the hat."
 **PRIME MINISTER:** I'll take it.
 
-## 12. Number five
+## 13. Number five
 
 *Winter. The kitchen. Warm light. The van outside has a queue.*
 **YOU:** It's Christmas. Your number hasn't gone down. They don't go down. People still stare at it on the bus.

@@ -82,3 +82,7 @@ Second hit studied the same day, same shape. What both share:
 - A sound NEVER lands before or on top of the words it belongs to. Let the person finish, wait about 0.3 s, play it, then carry on.
 - Clapping, crowds and noise never cover somebody talking. Leave a gap for them.
 - ElevenLabs' line times from scene recordings drift 1-2 s early. Always cut with `real_cuts()` in `scene.py`, then transcribe each cut line to prove no words spill into the next one.
+
+## Full recording, the good way (17 min in about 4 minutes, 6,500 credits)
+Files in `longform/voices/zero/`: `tags.py` (one short feeling per line), `full.py` (records each scene as one conversation), `cut.py` (finds real word ends and checks every line), `final.py` (pauses, sounds, music by mood, and a check that no sound touches talking), `show.py` (listening copy).
+- Tease then replay (owner's idea): show a strange reaction first without the reason, then replay the scene from a new angle with the reveal.
