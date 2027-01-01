@@ -1,0 +1,131 @@
+# Blocky story Shorts with a horror turn: our system
+
+**How sure is each thing?**
+- **[M]** measured by someone else (the open guide `laSenu/roblox-in-this-town`, Nov 2026: about 12 hits against 5 weak videos, mostly TikTok). Small sample, not checked by us.
+- **[C]** claimed by tool sellers or blogs, no proof shown.
+- **[S]** seen in search results (titles, view counts). We have **not watched** these videos: YouTube was blocked when this was written.
+- **[O]** our own decision or estimate. Test it, then change it.
+
+## 1. Reference library
+| Short | What we know | What we don't |
+|---|---|---|
+| KitBen, "NOBUDY BELEEVZ ME" | ~2.7M views, channel average ~180K [S] | shots, sounds, pauses |
+| KitBen, "Everyone Has A Hole" #inthistown | ~3.7M, average ~147K [S] | same |
+| TopRushBlox, "In This World, You Can Only Say 100 WORDS A DAY!" | versions at ~4.5M and ~7.2M, averages ~123K and ~287K [S] | same |
+| "In This Town, If You Get Hurt, You Die" | the rule is the title [S] | same |
+| "LILY IS NOT WHAT SHE SEEMS", "THATS NOT AUNTIE" (Ending 2) | identity horror with familiar people; more than one ending [S] | same |
+
+To fill in per video once we can watch it: hook, first frame, first sentence, when the story starts, structure, dialogue, number of characters, personalities, animation, camera, transitions, rhythm, sound effects, music, silences, talking speed, emotions, comedy, suspense, ending, loop. Leave a box empty rather than guess.
+
+**What separates hits from weak videos**
+- The story decides. One channel with one look got 140K likes on one story and 5.5K on the next [M].
+- First line: an impossible rule said as if it's normal, often with "except me" [M].
+- A character big and readable by 1.5 s: 11 of 12 hits, 0 of 5 weak ones [M].
+- Early details come back at the end [M].
+- Few places, revisited: 49-83% of cuts stay in the same place, weak videos 18-33% [M].
+- Typical shot 1.4-2.6 s. Nothing stands still over 3 s unless the stillness is the point [M].
+- One recurring hero with one signature look; shock faces about twice a video [M].
+- Never fully silent in those hits, and no narrator pause over 0.8 s [M]. We break this on purpose, once, at the scare [O].
+- The "In this town" wording has been flooded with quick AI copies since Nov 2026 [M]. So we use a **house rule** ("In my house...") more than "In this town" [O].
+
+## 2. Editing blueprint, 55-60 s [O]
+| Time | Job | Cuts | Camera | Sound |
+|---|---|---|---|---|
+| 0-2 | The rule, said like it's normal. Milo big in frame | 1 | close, pulls back | voice on frame 1, one soft hit |
+| 2-8 | Show the rule working, one funny example | 3 | wide then medium | light plucky tune, small foley |
+| 8-20 | Fun escalates, plant 2 clues in plain sight | 6-7 | player-height camera, moving | tune, one comic hit per joke |
+| 20-30 | First wrong thing. Nobody reacts but Milo | 4 | slow push in | tune loses its drums, low hum starts |
+| 30-38 | An explanation that makes sense. Relax | 3 | wide, warm | tune comes back, slightly out of tune |
+| 38-47 | The explanation breaks | 3 | longest shot, 3-4 s | music gone, room sound only |
+| 47-52 | The reveal | 1-2 | hold | 0.8-1.2 s of near silence, then ONE sound |
+| 52-58 | Last line changes what the start meant | 2 | same framing as 0 s | one long low note, cut dead for the loop |
+
+About 24 cuts, close to one every 2.4 s. Blogs say 25-45 [C]; a scare needs room.
+
+**Pauses:** between sentences 0.15-0.3 s. Before a punchline 0.3-0.5 s. Something's wrong 0.5-0.8 s. Before the reveal 0.8-1.2 s, once only.
+**Silence** means voice and music stop and room sound stays at about -45 dB, so nobody thinks the video broke.
+**Transitions:** hard cuts. One whip pan at most. Match cuts when a clue returns. No fades before the end.
+**Captions:** 1-3 words, lower middle, on the exact word, one yellow word per line. Never over a face.
+**Sound:** everything is made by us or CC0. No Roblox "oof", no meme sounds, no chart music. Music 8-12 dB under the voice [M]; about -14 LUFS overall [O].
+
+## 3. Look
+- **Our own blocky 3D models**, made in `cast.py`. No Roblox models, logo or items. The rules we could find say the Roblox name, logo and classic avatars can't go on commercial content without a licence; how that applies to ad money on YouTube is **not confirmed**. Until it is, no Roblox logo, and don't put the name in the channel name.
+- **Camera:** wide lens above head height for normal life, so the place and its people are always in shot. Horror lowers the camera to Milo's height and stops it moving.
+- **Animation:** every pose has a small wind-up and settles. Blink every 2-5 s, tiny breathing always. Head turns first, body 3-6 frames later. Reactions start 6-8 frames after the event.
+- **The horror trick:** the wrong thing doesn't breathe or blink. Viewers feel it before they notice it.
+- **Light:** warm lamp against blue night. Comedy is warm. As things go wrong the warm lamp shrinks; we don't just make it dark.
+- Faces stay readable on a phone in every shot.
+
+## 4. Story shapes
+1. **The rule has a reason.** Silly rule > fun > somebody breaks it > now we know why it exists.
+2. **Wrong person.** Someone is off > innocent reason > the odd one was the real one.
+3. **It's me.** Milo notices things are wrong with everyone > he's the thing that's wrong.
+4. **Running joke.** Same gag three times > the fourth time nobody in the room made it.
+5. **Kind monster.** We're scared of it > it was guarding us > from what's here now.
+6. **Two truths.** Two people each say "don't trust the other one". Comments pick a side, next Short answers.
+7. **Backwards clue.** The last line makes the first line mean something else, and it loops.
+
+**Checks before we build:** Would it still be fun with the horror taken out? Can you say the twist in one sentence? Are two clues plainly visible on a second watch? Does the rule read with the sound off? If any answer is no, rewrite.
+
+**Eight kinds of horror, rotated, never the same twice running:** mind, reality, identity, place, behaviour, time, feelings, sudden reveal. At most one jumpscare in four videos.
+
+## 5. The cast
+| | Look | Who they are | Voice | How they move |
+|---|---|---|---|---|
+| **Milo**, 13, hero | dark hair with one spike, blue striped top | Notices everything, explains it away. Brave for other people, useless for himself. Jokes when scared | the channel's boy voice | eyes move before his head; spike droops when scared |
+| **Jaz**, 13, best mate | red hoodie, gold headphones | Loud, sure, always wrong. Loyal. Misses clues because of the headphones | quick and bouncy | big arms, leans into everything |
+| **Pip**, 7, sister | yellow raincoat indoors, red bobbles | Says terrifying things calmly. Always right, nobody listens | flat, polite | hardly moves, looks just past you |
+| **Mum** | green jumper, cream apron, bun | Warm, funny, hides things. Changes the subject | soft, slightly too cheerful | keeps hands busy; stops when a question gets close |
+| **Mr Crumb**, neighbour | very tall, top hat, grin | Always outside. Always polite. Looks like the villain, usually isn't | slow, kind | never blinks, hat never moves |
+
+- Running gags: Milo says "that's probably normal". Jaz's plans have a number ("plan nine"). Mr Crumb has always moved a bit closer between shots.
+- Milo matches the boy viewers already know from the channel.
+- Milo's weakness drives plots: he doesn't tell anyone until it's too late.
+
+## 6. First three stories
+### A. Hide and Seek (shape 1, behaviour)
+Clues: white eyes in the dark of three earlier shots; Pip always finds Tom first.
+1. In my house, we have to play hide and seek every single night.
+2. Mum won't tell us why.
+3. My sister Pip counts. And she's weirdly good.
+4. Jaz hid in the washing machine. Found.
+5. Jaz hid in a smaller washing machine. Found.
+6. But she always finds someone else first.
+7. [girl] Found you, Tom.
+8. We don't have a Tom.
+9. Mum said it's her imaginary friend. So that's probably normal.
+10. Tonight, I got the best spot. Back of the wardrobe. Pitch black.
+11. The door opened. Pip looked right at me. Then a bit higher.
+12. [girl] Found you, Tom.
+13. And she shut the door.
+14. So I asked Mum one more time. Why do we have to play?
+15. [mum] Because, love, this way we always know where he is.
+16. Then Pip came downstairs, crying.
+17. [girl] I can't find him.
+18. [monster] My turn to count.
+
+| Line | Sound |
+|---|---|
+| 1 | soft door knock on "have to", tune starts |
+| 4-5 | drum tumble, comic pop on each "Found" |
+| 7-8 | tune stops for 0.5 s, fridge hum |
+| 9 | tune returns a touch flat |
+| 10 | tune fades, coat hangers tick, close breathing |
+| 11 | door creak; 1.0 s near silence before line 12. The breathing carries on after Milo holds his |
+| 13 | door clicks shut, a second breath |
+| 15 | single low note |
+| 16-17 | small footsteps, a sniff, clock stops |
+| 18 | whisper, very close; cut to black on the last sound |
+
+### B. The Echo (shape 2, identity)
+There's a tunnel where your echo answers back. Milo and Jaz shout jokes at it. Jaz's echo starts answering *before* he shouts. Jaz says somebody's hiding in there, pranking them. Then the echo says, in Jaz's voice, "Milo, run." Milo turns to Jaz. Jaz is smiling. **Twist:** the real Jaz is the one in the tunnel. **Clue:** the Jaz next to Milo only ever speaks after the echo, and his headphones are on the wrong way round.
+Sound: tunnel reverb on everything, and the false Jaz has none. That missing reverb is the clue you can hear.
+
+### C. Lost Things Come Back (shape 3, feelings and identity)
+In Milo's house, anything you lose comes back by morning, slightly wrong. A sock with six toes. Jaz's hat, tiny. All funny. Milo remembers getting lost in the woods last week. Mum has been extra nice ever since, and won't quite look at him. **Twist:** the front door opens and the real Milo walks in, muddy. **Clue:** our Milo's top has one stripe too many in every shot.
+Sound: a music box that plays one extra note each time something comes back. It plays when Milo sits down to breakfast.
+
+## 7. Making one
+Pick story > checks in section 4 > script > user sees the video > yes or no > book. **Nothing is posted before the user has seen it and said yes.** After 48 hours compare "stayed to watch", average watched and comments with our own last ten, since YouTube publishes no official target.
+
+Sources: github.com/laSenu/roblox-in-this-town; tubestats.io (search results only); tryclico.com, bloxdevguides.com, hohjd.com, clippie.ai (claims); falconvid.ai, vidiq.com (Shorts stats); Roblox "Name and Logo" help page (search summary only).
