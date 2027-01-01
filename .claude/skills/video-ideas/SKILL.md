@@ -42,6 +42,28 @@ Second list, 1 Jan 2027:
 - What If You Could Swap Lives by HIGH-FIVING? Then someone walks off with your body.
 - What If You Were the Only Person Who Remembered YESTERDAY? You make your best friend like you again every morning.
 
+Third list, 1 Jan 2027:
+- What If You Accidentally Became the HEADTEACHER? A typo on a letter. You ban homework, then the inspectors come.
+- In This Town, You Can Only Say 100 WORDS a Day. You waste 40 before breakfast.
+- What If Your SHADOW Did Whatever It Wanted? It's cooler than you, then it gets you blamed.
+- What If You Replied "Yes" to a SCAM Email and It Was REAL? You own a tiny country and its debts.
+- In This Town, LAUGHING Is Illegal. Your best mate has the funniest face alive.
+- What If Your DREAMS Came With You When You Woke Up? You dream about a shark.
+- What If You Were Banned From Being BORED? Bored once and a team bursts in to entertain you.
+- In This Town, the LOSER of Rock Paper Scissors Has to Obey. The mayor has never lost.
+- What If You Sent a Text to the WRONG PERSON and Started a WAR?
+- What If Your BED Went Somewhere New Every Night?
+- What If Everyone Could See How Many TIMES You've Lied? A number floats over every head.
+- In This Town, You're Only Allowed ONE Friend.
+- What If Your HOMEWORK Actually Had Been Eaten by the Dog, and Now He's a GENIUS?
+- What If the SCHOOL TRIP Left Without You, and Came Back Different?
+- What If You Were Famous and Nobody Would Tell You WHY?
+- In This Town, Money Is CRISPS.
+- What If Your Little Brother Was Your BOSS?
+- What If You Found the REMOTE for Your Family? Mute, pause, volume, then you lose it.
+- What If You Said "See You Tomorrow" and Tomorrow NEVER CAME?
+- What If You Hid in the SUPERMARKET Overnight? You're not the only one.
+
 First list:
 - What If Every LIE You Told Came TRUE? You can't remember them all.
 - You Pretended to Be SICK, and Now Nobody Will Let You STOP. By Friday you're on the news.
