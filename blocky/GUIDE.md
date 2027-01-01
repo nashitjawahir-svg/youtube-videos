@@ -113,6 +113,29 @@ Ideas bank:
 - **Shower Arguments:** the comeback you thought of too late gets one more go, and the other person has been practising too.
 - **Read at 21:04:** you can see what they're really doing when they leave you on read.
 
+## 4c. Measured from the owner's reference recording (1 Jan 2027)
+About 2 minutes: the openings of two "What if you..." videos, English voice. We measured these ourselves. Tone can't be judged by us, only measured.
+
+| | Measured |
+|---|---|
+| Picture | a new shot every 1.4-2.1 s on average, typical shot 1.3-1.5 s, longest about 4 s (one 10 s gap may be missed cuts) |
+| Talking | voice on about 76% of the time |
+| Pauses | typical 0.36-0.39 s, a quarter are over 0.5 s, longest 0.8-0.9 s |
+| Voice | moves about 4.8 semitones around its middle note: lively, never flat |
+| Hook | the title idea is the first sentence; the story has started by about 6 s |
+
+**How it's written**
+- Always "you", always happening now.
+- Very short sentences. One action each, and each gets its own shot.
+- The narrator never laughs at the joke. Absurd things are said like facts.
+- Exact small numbers make it funny ("not even 8 minutes old", "three and a half seconds").
+- A joke or odd detail about every 8-10 s, in three kinds: (1) the dry add-on after a normal sentence, (2) somebody else reacting wrongly calmly, (3) the picture shows what the words leave out.
+- Set up a small thing, then pay it off within 20 s (a nickname, a watch, a tape).
+- Side characters want something too, and a rival gets beaten without the hero trying.
+- After the big opening it jumps back to explain how this started.
+
+Use the method, never their lines, characters or stories.
+
 ## 5. The cast
 | | Look | Who they are | Voice | How they move |
 |---|---|---|---|---|
