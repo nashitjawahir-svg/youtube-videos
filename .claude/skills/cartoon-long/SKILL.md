@@ -70,3 +70,10 @@ Backups of the clips are in `longform/voices/respawn/` (sound plus letter timing
 8. After the climax, quickly pay off every side character, then end on a tiny joke that repeats an early moment. Last line asks the viewer: would you want this?
 9. Short concrete sentences. Show feelings through what people do, never "you feel sad".
 Ours stays funnier: keep a joke every few lines, but give it one real hurt. That is the "soul".
+
+Second hit studied the same day, same shape. What both share:
+- "You" have a SECRET the viewer knows by 0:35 and nobody else does. Most of the jokes come from people not knowing.
+- The world reacts to the secret and gets sillier, then turns nasty.
+- The person who loves you most gets hurt by it, without knowing it was you.
+- At the biggest moment, in front of everybody, one small lie would save you, and you tell the truth.
+- Winning doesn't fix it. You have to make it up to one person, slowly, in small funny steps.

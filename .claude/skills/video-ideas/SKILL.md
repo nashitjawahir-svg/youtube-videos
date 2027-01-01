@@ -8,7 +8,7 @@ description: Ideas for the long cartoon videos, how to invent more, and how one 
 1. Start from something everyone has felt or daydreamed about: being late, faking sick, wanting to win an argument.
 2. Add ONE silly rule and blow it out of proportion: "In this town, ___ is illegal" or "What if you could ___?"
 3. It needs a good first 10 seconds, a way to get worse every minute, and a twist about who is behind it or what it costs.
-4. Everything is original. Never reuse another channel's titles, characters, scripts or jokes.
+4. Before suggesting one, check it is not already a well-known film. Everything is original. Never reuse another channel's titles, characters, scripts or jokes.
 5. Give 10 at a time: title plus a one or two line summary. Name a favourite. Don't repeat the lists below.
 
 ## How the story goes
@@ -53,14 +53,14 @@ Third list, 1 Jan 2027:
 - In This Town, the LOSER of Rock Paper Scissors Has to Obey. The mayor has never lost.
 - What If You Sent a Text to the WRONG PERSON and Started a WAR?
 - What If Your BED Went Somewhere New Every Night?
-- What If Everyone Could See How Many TIMES You've Lied? A number floats over every head.
+- What If Everyone Could See How Many TIMES You've Lied? A number floats over every head. BEST VERSION (proposed 1 Jan 2027): everyone's number shows, yours says ZERO, and you lie all the time. So the whole world trusts you. Your dad's number is in the millions and everyone hates him. Truth: when you were five he said "give them to me", and every lie you tell goes on his head.
 - In This Town, You're Only Allowed ONE Friend.
 - What If Your HOMEWORK Actually Had Been Eaten by the Dog, and Now He's a GENIUS?
 - What If the SCHOOL TRIP Left Without You, and Came Back Different?
 - What If You Were Famous and Nobody Would Tell You WHY?
 - In This Town, Money Is CRISPS.
 - What If Your Little Brother Was Your BOSS?
-- What If You Found the REMOTE for Your Family? Mute, pause, volume, then you lose it.
+- What If You Found the REMOTE for Your Family? Mute, pause, volume, then you lose it. (Careful: a magic remote for your life is close to the film Click. Avoid the skip-your-life plot.)
 - What If You Said "See You Tomorrow" and Tomorrow NEVER CAME?
 - What If You Hid in the SUPERMARKET Overnight? You're not the only one.
 
