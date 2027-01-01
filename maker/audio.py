@@ -62,6 +62,7 @@ CAST={
  'device':dict(voice='af_heart',speed=.95,band=1,color='#9fd0ff',beat=.35),
  'quote':dict(voice='am_onyx',speed=.88,wet=.08,color='#ffd23f',beat=.5),  # a character's line in commentary videos
  'dad':dict(voice='bm_george',speed=.95,color='#c8f0a0',beat=.3),
+ 'girl':dict(voice='af_sky',speed=.94,color='#ffc46b',beat=.3),
  'mum':dict(voice='bf_isabella',speed=.95,color='#f7b8e0',beat=.3),
 }
 def speak(text,mode):

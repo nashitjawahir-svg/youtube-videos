@@ -1,0 +1,747 @@
+{
+ "title": "Don't Look At Her Dad After Midnight 🌙",
+ "voice": "am_michael",
+ "description": "Maya had one rule for the sleepover. Don't look at her dad after midnight.\n\nI should have asked her why.\n\nDid you see it coming? 👇\n\n#shorts #horrorstories #scarystories #animatedhorror #plottwist",
+ "tags": [
+  "horror story",
+  "scary story",
+  "animated horror",
+  "plot twist",
+  "sleepover",
+  "creepy story",
+  "shorts"
+ ],
+ "thumbnail": {
+  "scene": 3,
+  "at": 0.3,
+  "top": "don't look at",
+  "big": "HER DAD"
+ },
+ "scenes": [
+  {
+   "say": [
+    "[girl] Don't look at my dad after midnight.",
+    "That's what my friend Maya told me."
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 0.1,
+     "vol": 0.45
+    }
+   ],
+   "view": {
+    "wall": "#1f2b3f",
+    "dark": 0.5,
+    "cam": {
+     "zoom": [
+      1,
+      1.16
+     ],
+     "y": 800
+    },
+    "props": [
+     {
+      "type": "hall",
+      "x": 540
+     },
+     {
+      "type": "dad",
+      "x": 540,
+      "s": 1.35,
+      "grin": 1,
+      "turn": 1
+     },
+     {
+      "type": "night",
+      "x": 0,
+      "y": 0,
+      "a": 0.6,
+      "hx": 540,
+      "hy": 760,
+      "r": 430
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    "She was scared of him.",
+    "So I stayed the night to help."
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "set": "outside",
+    "floor": "#1b2230",
+    "dark": 0.3,
+    "cam": {
+     "zoom": [
+      1,
+      1.08
+     ]
+    },
+    "props": [
+     {
+      "type": "house",
+      "x": 560,
+      "s": 1.1,
+      "lit": "1002"
+     },
+     {
+      "type": "tree",
+      "x": 90
+     },
+     {
+      "type": "person",
+      "hero": 1,
+      "x": [
+       150,
+       300
+      ],
+      "s": 0.95,
+      "pose": "side",
+      "walk": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    "At dinner, he smiled at me.",
+    "He didn't blink."
+   ],
+   "sfx": [],
+   "view": {
+    "wall": "#6b4a3a",
+    "dark": 0.3,
+    "cam": {
+     "zoom": [
+      1,
+      1.3,
+      0.3,
+      1
+     ],
+     "y": 760
+    },
+    "props": [
+     {
+      "type": "hanglamp",
+      "x": 540,
+      "y": 0
+     },
+     {
+      "type": "dad",
+      "x": 540,
+      "s": 1.5,
+      "y": 1170,
+      "grin": 1,
+      "stare": 1
+     },
+     {
+      "type": "maya",
+      "x": 900,
+      "s": 1.15,
+      "y": 1170,
+      "look": -1
+     },
+     {
+      "type": "person",
+      "hero": 1,
+      "x": 185,
+      "s": 1.15,
+      "y": 1170,
+      "look": 1
+     },
+     {
+      "type": "dinner",
+      "x": 540,
+      "y": 1240
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    "[creepy] He just kept smiling."
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0,
+     "vol": 0.8
+    }
+   ],
+   "view": {
+    "set": "none",
+    "wall": "#1a0f12",
+    "cam": {
+     "zoom": [
+      1,
+      1.22
+     ],
+     "y": 760
+    },
+    "props": [
+     {
+      "type": "face",
+      "x": 540,
+      "y": 740,
+      "s": 1.05,
+      "who": "dad",
+      "grin": 1
+     }
+    ]
+   },
+   "after": 0.3
+  },
+  {
+   "say": [
+    "Maya leaned over.",
+    "[girl] See? That's not my dad."
+   ],
+   "sfx": [],
+   "view": {
+    "wall": "#6b4a3a",
+    "dark": 0.4,
+    "cam": {
+     "zoom": [
+      1,
+      1.06
+     ]
+    },
+    "props": [
+     {
+      "type": "maya",
+      "x": 730,
+      "y": 1600,
+      "s": 2.3,
+      "look": -1
+     },
+     {
+      "type": "person",
+      "hero": 1,
+      "x": 300,
+      "y": 1640,
+      "s": 2.2,
+      "look": 1,
+      "scared": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    "Midnight.",
+    "I was wide awake."
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0,
+     "vol": 0.5
+    }
+   ],
+   "view": {
+    "wall": "#3a2f5c",
+    "props": [
+     {
+      "type": "window",
+      "x": 250,
+      "y": 520
+     },
+     {
+      "type": "poster",
+      "x": 700,
+      "y": 480,
+      "text": "MAYA",
+      "size": 52
+     },
+     {
+      "type": "bed",
+      "x": 760,
+      "s": 1.35,
+      "color": "#b0567a"
+     },
+     {
+      "type": "mayabed",
+      "x": 760,
+      "s": 1.35
+     },
+     {
+      "type": "sleepbag",
+      "x": 400,
+      "y": 1290,
+      "s": 1.2
+     },
+     {
+      "type": "night",
+      "x": 0,
+      "y": 0,
+      "a": 0.55,
+      "hx": 480,
+      "hy": 820,
+      "r": 700
+     }
+    ],
+    "cam": {
+     "zoom": [
+      1,
+      1.1
+     ],
+     "y": 880
+    }
+   }
+  },
+  {
+   "say": [
+    "I heard footsteps.",
+    "[creepy] They stopped outside."
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0,
+     "vol": 1
+    }
+   ],
+   "view": {
+    "wall": "#3a2f5c",
+    "props": [
+     {
+      "type": "door",
+      "x": 540,
+      "s": 1.45,
+      "color": "#5a3b30"
+     },
+     {
+      "type": "feetgap",
+      "x": 540,
+      "y": 1150,
+      "s": 1.45,
+      "from": 0.5
+     },
+     {
+      "type": "night",
+      "x": 0,
+      "y": 0,
+      "a": 0.6,
+      "hx": 540,
+      "hy": 900,
+      "r": 480
+     }
+    ],
+    "cam": {
+     "zoom": [
+      1,
+      1.35
+     ],
+     "y": 930
+    }
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    "The door opened.",
+    "I shut my eyes."
+   ],
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0,
+     "vol": 1
+    }
+   ],
+   "view": {
+    "wall": "#3a2f5c",
+    "props": [
+     {
+      "type": "door",
+      "x": 540,
+      "s": 1.45,
+      "color": "#5a3b30",
+      "open": [
+       0.05,
+       0.95,
+       0,
+       0.6
+      ],
+      "inside": "#d9a45a"
+     },
+     {
+      "type": "dad",
+      "x": 560,
+      "s": 1.3,
+      "grin": 1,
+      "dim": 1,
+      "alpha": [
+       0,
+       1,
+       0.25,
+       0.5
+      ]
+     },
+     {
+      "type": "night",
+      "x": 0,
+      "y": 0,
+      "a": 0.45,
+      "hx": 540,
+      "hy": 760,
+      "r": 460
+     }
+    ],
+    "cam": {
+     "zoom": [
+      1.1,
+      1.2
+     ],
+     "y": 850
+    }
+   },
+   "after": 0.2
+  },
+  {
+   "say": [
+    "I could hear him breathing."
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0,
+     "vol": 1
+    }
+   ],
+   "view": {
+    "set": "none",
+    "wall": "#020205",
+    "props": [
+     {
+      "type": "lids",
+      "x": 540,
+      "y": 800
+     }
+    ]
+   },
+   "after": 0.3
+  },
+  {
+   "say": [
+    "He put a note in my hand."
+   ],
+   "sfx": [],
+   "view": {
+    "set": "none",
+    "wall": "#0c0a18",
+    "cam": {
+     "zoom": [
+      1,
+      1.1
+     ]
+    },
+    "props": [
+     {
+      "type": "notehand",
+      "x": 540,
+      "y": 800,
+      "fold": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    "So I looked.",
+    "He was still smiling.",
+    "But he was crying."
+   ],
+   "sfx": [],
+   "view": {
+    "set": "none",
+    "wall": "#141022",
+    "cam": {
+     "zoom": [
+      1,
+      1.15
+     ],
+     "y": 760
+    },
+    "props": [
+     {
+      "type": "face",
+      "x": 540,
+      "y": 740,
+      "s": 1,
+      "who": "dad",
+      "grin": 1,
+      "tears": 1,
+      "sad": 1
+     }
+    ]
+   },
+   "after": 0.2
+  },
+  {
+   "say": [
+    "The note said,",
+    "[dad] That is not my daughter."
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 1.1,
+     "vol": 0.7
+    }
+   ],
+   "view": {
+    "set": "none",
+    "wall": "#0c0a18",
+    "cam": {
+     "zoom": [
+      1,
+      1.16
+     ]
+    },
+    "props": [
+     {
+      "type": "notehand",
+      "x": 540,
+      "y": 800,
+      "lines": "THAT IS NOT|MY DAUGHTER"
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    "He wasn't the monster.",
+    "[creepy] He was hiding from her."
+   ],
+   "sfx": [],
+   "view": {
+    "wall": "#3a2f5c",
+    "props": [
+     {
+      "type": "window",
+      "x": 250,
+      "y": 520
+     },
+     {
+      "type": "bed",
+      "x": 760,
+      "s": 1.35,
+      "color": "#b0567a"
+     },
+     {
+      "type": "dad",
+      "x": 300,
+      "s": 1.3,
+      "look": 1,
+      "grin": 1
+     },
+     {
+      "type": "night",
+      "x": 0,
+      "y": 0,
+      "a": 0.5,
+      "hx": 330,
+      "hy": 760,
+      "r": 460
+     }
+    ],
+    "cam": {
+     "zoom": [
+      1,
+      1.08
+     ]
+    }
+   },
+   "after": 0.1
+  },
+  {
+   "say": [
+    "Maya's bed was empty."
+   ],
+   "sfx": [],
+   "view": {
+    "wall": "#3a2f5c",
+    "props": [
+     {
+      "type": "window",
+      "x": 250,
+      "y": 520
+     },
+     {
+      "type": "bed",
+      "x": 760,
+      "s": 1.35,
+      "color": "#b0567a"
+     },
+     {
+      "type": "messy",
+      "x": 760,
+      "s": 1.35
+     },
+     {
+      "type": "night",
+      "x": 0,
+      "y": 0,
+      "a": 0.5,
+      "hx": 760,
+      "hy": 900,
+      "r": 480
+     }
+    ],
+    "cam": {
+     "zoom": [
+      1,
+      1.35
+     ],
+     "x": [
+      540,
+      720
+     ],
+     "y": [
+      800,
+      900
+     ]
+    }
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    "[monster] I told you not to look."
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0,
+     "vol": 0.5
+    },
+    {
+     "name": "sting",
+     "at": 0.35,
+     "vol": 1
+    }
+   ],
+   "view": {
+    "wall": "#3a2f5c",
+    "red": [
+     0,
+     0.3,
+     0.3,
+     1
+    ],
+    "cam": {
+     "zoom": [
+      1,
+      1.12
+     ],
+     "y": 800,
+     "shake": [
+      0,
+      0.5,
+      0.5,
+      1
+     ]
+    },
+    "props": [
+     {
+      "type": "night",
+      "x": 0,
+      "y": 0,
+      "a": 0.5,
+      "hx": 620,
+      "hy": 640,
+      "r": 520
+     },
+     {
+      "type": "maya",
+      "x": 650,
+      "y": 1560,
+      "s": 2.7,
+      "blank": 1,
+      "grin": 1,
+      "tilt": 0.14,
+      "alpha": [
+       0,
+       1,
+       0,
+       0.3
+      ]
+     },
+     {
+      "type": "person",
+      "hero": 1,
+      "x": 300,
+      "y": 1720,
+      "s": 2.2,
+      "scared": 1,
+      "look": 1
+     }
+    ]
+   },
+   "before": 0.2,
+   "after": 0.9
+  },
+  {
+   "say": [
+    "[monster] Now it's your turn to smile."
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0,
+     "vol": 0.8
+    },
+    {
+     "name": "slam",
+     "at": -0.5,
+     "vol": 1
+    }
+   ],
+   "view": {
+    "set": "none",
+    "wall": "#050208",
+    "red": [
+     0.1,
+     0.4
+    ],
+    "cam": {
+     "zoom": [
+      1,
+      1.55
+     ],
+     "y": 760,
+     "shake": [
+      0.1,
+      1,
+      0.5,
+      1
+     ]
+    },
+    "props": [
+     {
+      "type": "face",
+      "x": 540,
+      "y": 740,
+      "s": 1.05,
+      "who": "maya",
+      "grin": 1,
+      "blank": 1,
+      "tilt": 0.12
+     }
+    ]
+   },
+   "after": 0.7
+  }
+ ]
+}
