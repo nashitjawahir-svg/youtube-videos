@@ -22,3 +22,7 @@ description: Make the long (10-20 minute) "What if you..." cartoon videos in our
 - Look voices up by name, never type an ID. Library voices need a paid plan through the key.
 - Keep each finished clip so no line is paid for twice. Transcribe to check the words.
 - Make a short voice test and let the user pick the narrator first.
+
+## 3D rooms with flat characters (test)
+- `longform/art3d/cut.cjs` saves characters as see-through cutouts; `museum.py <outdir> <first> <step> <total>` renders the room. Run 4 workers (first 0-3, step 4).
+- About 30 seconds a picture per worker, so keep 3D for the big moments and the rest 2D.
