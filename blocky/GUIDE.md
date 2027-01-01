@@ -3,7 +3,7 @@
 **How sure is each thing?**
 - **[M]** measured by someone else (the open guide `laSenu/roblox-in-this-town`, Nov 2026: about 12 hits against 5 weak videos, mostly TikTok). Small sample, not checked by us.
 - **[C]** claimed by tool sellers or blogs, no proof shown.
-- **[S]** seen in search results (titles, view counts). We have **not watched** these videos: YouTube was blocked when this was written.
+- **[S]** seen in search results (titles, view counts). We have **not watched** these videos: YouTube's search pages open for us, but the one video page we tried sent us to its robot check.
 - **[O]** our own decision or estimate. Test it, then change it.
 
 ## 1. Reference library
@@ -14,6 +14,21 @@
 | TopRushBlox, "In This World, You Can Only Say 100 WORDS A DAY!" | versions at ~4.5M and ~7.2M, averages ~123K and ~287K [S] | same |
 | "In This Town, If You Get Hurt, You Die" | the rule is the title [S] | same |
 | "LILY IS NOT WHAT SHE SEEMS", "THATS NOT AUNTIE" (Ending 2) | identity horror with familiar people; more than one ending [S] | same |
+
+**Our own count, 1 Jan 2027 [S]:** 248 Shorts from 11 YouTube searches. 49 had 1M+ views, 155 had under 100K. YouTube picks what search shows, so this is a hint, not proof.
+
+| In the title | 1M+ views | under 100K |
+|---|---|---|
+| "In this town / world / school" | 24% | 25% |
+| horror, scary, creepy | 14% | 27% |
+| never, don't, can't, must, only | 10% | 24% |
+| part 1, part 2, ending | 2% | 10% |
+| family word (mum, sister...) | 14% | 28% |
+| hide, seek, tag, game | 10% | 13% |
+
+What we take from it: the "In this town" wording gives no edge on its own. Don't label the video as horror and don't split it into parts. Big ones name one strange, clear idea: "The Boy Who Could Borrow People's Talent" 15M, "HIDE AND SEEK IS DEADLY" 14M, "In This Town, Never Tell It Your Name" 10M, "In This Town, Walking Alone Is DEADLY" 8M, "My Hair Drops Coal When I'm Sad" 7M, "A Game Of Tag Is Deadly" 5.6M, "In This Town, Everyone Gets a Doll of Themselves" 2.6M in 6 days, "There Were TWO Moms In The KITCHEN" 1.1M.
+
+**Originality watch:** hide and seek is a proven topic but others have done it, so our story A leans on its own twist (the game exists to keep track of him). "The Monster That Always Asks First" (1.9M in 2 days) has a top hat emoji in its title, so compare Mr Crumb with it before he's used.
 
 To fill in per video once we can watch it: hook, first frame, first sentence, when the story starts, structure, dialogue, number of characters, personalities, animation, camera, transitions, rhythm, sound effects, music, silences, talking speed, emotions, comedy, suspense, ending, loop. Leave a box empty rather than guess.
 
@@ -128,4 +143,4 @@ Sound: a music box that plays one extra note each time something comes back. It 
 ## 7. Making one
 Pick story > checks in section 4 > script > user sees the video > yes or no > book. **Nothing is posted before the user has seen it and said yes.** After 48 hours compare "stayed to watch", average watched and comments with our own last ten, since YouTube publishes no official target.
 
-Sources: github.com/laSenu/roblox-in-this-town; tubestats.io (search results only); tryclico.com, bloxdevguides.com, hohjd.com, clippie.ai (claims); falconvid.ai, vidiq.com (Shorts stats); Roblox "Name and Logo" help page (search summary only).
+Sources: github.com/laSenu/roblox-in-this-town; tubestats.io (search results only); tryclico.com, bloxdevguides.com, hohjd.com, clippie.ai (claims); falconvid.ai, vidiq.com (Shorts stats); Roblox "Name and Logo" help page (search summary only, the page blocks automated reading).
