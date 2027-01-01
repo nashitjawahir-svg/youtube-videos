@@ -3,16 +3,16 @@ import sys,json,os
 import numpy as np,soundfile as sf
 P='/home/user/youtube-videos/';O=P+'horror5/out/';os.makedirs(O,exist_ok=True)
 open(O+'_e.json','w').write('{"scenes":[]}');arg=sys.argv[1];sys.argv=['x',O+'_e.json',O]
-src=open(P+'maker/audio.py').read();exec(src[:src.index('hits=[];marks=[]')])
+src=open(P+'maker/audio.py').read();exec(src[:src.index('hits=[];marks=[]')].replace("lang='en-us'","lang=m.get('lang','en-us')"))
 from script import ST
 CAST.update({
- 'hero':{**CAST['hero'],'wet':.02},
- 'oldlady':dict(voice='bf_isabella',speed=.72,pitch=.86,wet=.5,drive=1.3,comp=1.6,color=1),
- 'mumflat':dict(voice='bf_isabella',speed=.84,pitch=1.0,wet=.06,color=1),
- 'mumfar':dict(voice='bf_isabella',speed=.95,pitch=.98,wet=.75,color=1),
- 'dadfar':dict(voice='bm_george',speed=.95,pitch=.97,wet=.75,color=1),
- 'copy':dict(voice='am_fenrir',speed=.86,pitch=1.13,wet=.3,low=.22,color=1),
- 'knockat':dict(voice='am_fenrir',speed=1.0,pitch=1.17,wet=.35,color=1),
+ 'hero':dict(voice='bm_lewis',lang='en-gb',speed=1.05,comp=1.8,wet=.02),  # owner picked voice 3 of six for this video, 1 January 2027
+ 'oldlady':dict(voice='bf_isabella',lang='en-gb',speed=.72,pitch=.86,wet=.5,drive=1.3,comp=1.6,color=1),
+ 'mumflat':dict(voice='bf_isabella',lang='en-gb',speed=.84,pitch=1.0,wet=.06,color=1),
+ 'mumfar':dict(voice='bf_isabella',lang='en-gb',speed=.95,pitch=.98,wet=.75,color=1),
+ 'dadfar':dict(voice='bm_george',lang='en-gb',speed=.95,pitch=.97,wet=.75,color=1),
+ 'copy':dict(voice='bm_lewis',lang='en-gb',speed=.84,pitch=.96,wet=.3,low=.22,color=1),
+ 'knockat':dict(voice='bm_lewis',lang='en-gb',speed=.95,wet=.35,color=1),
  'phonegirl':dict(voice='af_bella',speed=1.02,pitch=1.1,band=1,color=1),
  'girl':{**CAST['girl'],'color':1}})
 T=lambda s:np.arange(int(s*SR))/SR;nz=lambda t:rng.normal(size=len(t));bp=lambda x,a,b:lp(x,b)-lp(x,a)
@@ -90,7 +90,7 @@ def build(i):
             if mode!=last:now+=.4
             last=mode;a,d=speak(line,mode);V.append((now,a,mode));srt.append((now,now+d+.25,line,mode))
             if CAST[mode].get('color')==1:caps.append((round(now-st,3),round(now-st+d+.35,3),line))
-            now+=d+{'.':.8,'!':.7,'?':.8}.get(line[-1],.4)*(.7 if len(line.split())<=2 else 1)
+            now+=d+{'.':.6,'!':.55,'?':.6}.get(line[-1],.32)*(.7 if len(line.split())<=2 else 1)
         now=max(now+o.get('after',0)*1.4,st+o.get('min',0))
         for f,at,vol,pan in o.get('sfx',[]):
             if f in('stab','scream','scream2'):SC.append((st if at>=0 else now)+at)

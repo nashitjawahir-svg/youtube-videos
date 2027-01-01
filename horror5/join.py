@@ -12,5 +12,5 @@ for p in range(6):
 sf.write('build/all.wav',np.concatenate(au),sr)
 open('out/horror5.srt','w').write('\n'.join(f'{i+1}\n{ts(a)} --> {ts(b)}\n{s}\n' for i,(a,b,s) in enumerate(srt)))
 inp=sum((['-i',f'build/v{p}.mp4'] for p,_ in L),[]);fc=''.join(f'[{p}:v]tpad=stop={g}:stop_mode=add:color=black,setpts=PTS-STARTPTS[v{p}];' for p,g in L)+''.join(f'[v{p}]' for p,_ in L)+'concat=n=6:v=1[v]'
-sp.run(['ffmpeg','-v','error','-y']+inp+['-i','build/all.wav','-filter_complex',fc+';[6:a]volume=6dB,aresample=192000,alimiter=limit=0.84:attack=2:release=60:level=0,aresample=48000[a]','-map','[v]','-map','[a]','-c:v','libx264','-preset','veryfast','-crf','20','-maxrate','12M','-bufsize','24M','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart','out/horror5.mp4'],check=True)
+sp.run(['ffmpeg','-v','error','-y']+inp+['-i','build/all.wav','-filter_complex',fc+';[6:a]volume=7.5dB,aresample=192000,alimiter=limit=0.84:attack=2:release=60:level=0,aresample=48000[a]','-map','[v]','-map','[a]','-c:v','libx264','-preset','veryfast','-crf','20','-maxrate','12M','-bufsize','24M','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart','out/horror5.mp4'],check=True)
 print('total',round(t,1))

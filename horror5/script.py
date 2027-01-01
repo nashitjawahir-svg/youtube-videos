@@ -84,7 +84,7 @@ ST=[
  S('d7',"So I went to the front door, and opened it. It was our hallway.",after=.7,sfx=[('creakdoor',-2.6,.6,.3)]),
  S('d8',"I walked down it, and opened that door. It was our hallway.",after=1.1,sfx=[('creakdoor',-2.9,.6,.3),('detune',-1.9,.8,0)]),
  S('d9',"[mumflat] Did you sleep well, love?",before=.8,after=1.5,quiet=(0,.7)),
- S('d10',"Then I heard someone in the bathroom. It was a boy. He had my face. He was wearing my clothes.",after=1.0,sfx=[('tap',0,.6,0)]),
+ S('d10',"Then I heard someone in the bathroom. It was a guy. He had my face. He was wearing my clothes.",after=1.0,sfx=[('tap',0,.6,0)]),
  S('d11',"I shouted at him. He shouted back, but there was no sound. I lifted my hand. He lifted his.",after=1.2),
  S('d12',"No. That's not right.",before=.7,after=.8,quiet=(0,.6)),
  S('d13',"He lifted his hand first. And then I had to.",after=2.2,sfx=[('detune',-2.3,1,0)]),
