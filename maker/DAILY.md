@@ -19,6 +19,7 @@ The owner wants 4 public horror Shorts a week (Tue, Thu, Sat, Sun), with no appr
    - **Twists (owner's choice, January 2027): about one story in three gets a twist nobody sees coming**, the rest get a straight scare. A twist must be fair (the earlier scenes still make sense) and then said and shown outright in one plain line, never left for viewers to work out. Model: `stories/2027-01-03-her-dad.json`. Do not repeat a twist.
    - Say plainly who is talking and what just happened, and show the same thing on screen at that moment.
    - Short everyday words, about 10 words a sentence at most.
+   - **The last line (owner's feedback):** the monster is on screen, close up, while it speaks, so nobody wonders who is talking. Its line must be a direct threat to the boy ("I don't like my face. I want yours."), never a flat statement of fact ("I made my own face" was rejected as lacklustre). The owner likes slow reveals where the boy finds it himself: a torch beam landing on a face on the ceiling (`stories/2026-12-31-snowman.json`).
    - The ending is one clear scare that is both said and shown. Test: could someone half paying attention retell the story after one watch? If not, rewrite it.
    - Scary, not gory: nobody is killed, and no real-life dangers to copy.
    **Title and thumbnail:** follow `.claude/skills/yt-package/SKILL.md` to pick them.

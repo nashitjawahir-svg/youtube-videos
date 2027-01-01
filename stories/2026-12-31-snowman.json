@@ -409,7 +409,7 @@
   {
    "say": [
     "I laughed.",
-    "It had only melted."
+    "It had only melted, so I went back to bed."
    ],
    "view": {
     "props": [
@@ -433,118 +433,267 @@
   },
   {
    "say": [
-    "Then I saw the wet footprints.",
-    "[creepy] They started at the puddle."
+    "In the middle of the night, I woke up.",
+    "Something was dripping on my face."
    ],
-   "view": {
-    "props": [
-     {
-      "type": "door",
-      "x": 900,
-      "s": 1.2,
-      "open": 0.9
-     },
-     {
-      "type": "puddle",
-      "x": 880,
-      "s": 1.2,
-      "y": 1260
-     },
-     {
-      "type": "prints",
-      "x": 700,
-      "n": [
-       0,
-       6
-      ],
-      "y": 1225
-     }
-    ],
-    "wall": "#2f3f66",
-    "dark": 0.55,
-    "cam": {
-     "zoom": [
-      1.05,
-      1.25
-     ],
-     "y": 1000
-    }
-   },
+   "after": 0.5,
    "sfx": [
     {
      "name": "drip",
-     "at": 0.4
+     "at": 0.2
     },
     {
-     "name": "heartbeat",
-     "at": 1
+     "name": "drip",
+     "at": 1.5
+    },
+    {
+     "name": "drip",
+     "at": 2.8
+    },
+    {
+     "name": "drip",
+     "at": -0.5
     }
-   ]
-  },
-  {
-   "say": [
-    "[creepy] And they went into my wardrobe.",
-    "[monster] I made my own face."
    ],
    "view": {
-    "props": [
-     {
-      "type": "prints",
-      "x": 900,
-      "n": 6,
-      "y": 1225
-     },
-     {
-      "type": "wardrobe",
-      "x": 380,
-      "s": 1.45,
-      "open": [
-       0,
-       1
-      ],
-      "eyes": 1
-     },
-     {
-      "type": "grin",
-      "x": 380,
-      "s": 1.45,
-      "alpha": [
-       0,
-       1,
-       0.5,
-       0.8
-      ],
-      "y": 1150
-     }
-    ],
-    "wall": "#2f3f66",
-    "dark": 0.65,
+    "set": "none",
+    "wall": "#171d33",
+    "dark": 0.5,
     "cam": {
      "zoom": [
       1,
-      1.6
+      1.25
      ],
-     "x": [
-      540,
-      380
-     ],
-     "y": [
-      850,
-      620
-     ]
-    }
-   },
+     "y": 760
+    },
+    "props": [
+     {
+      "type": "bedtop",
+      "x": 540,
+      "y": 800
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    "I grabbed my torch and pointed it up."
+   ],
+   "after": 0.9,
    "sfx": [
     {
-     "name": "creak",
-     "at": 0.3
+     "name": "beep",
+     "at": 0.9,
+     "vol": 0.25
     },
     {
-     "name": "sting",
-     "at": -1.7
+     "name": "drip",
+     "at": -0.9
+    },
+    {
+     "name": "heartbeat",
+     "at": -1.2,
+     "vol": 0.7
     }
    ],
-   "after": 1.6
+   "view": {
+    "set": "none",
+    "wall": "#39456b",
+    "dark": 0.2,
+    "props": [
+     {
+      "type": "ceil",
+      "x": 540,
+      "y": 800
+     },
+     {
+      "type": "torch",
+      "x": 0,
+      "y": 0,
+      "hx": [
+       200,
+       800,
+       0.3,
+       0.95
+      ],
+      "hy": [
+       1050,
+       420,
+       0.3,
+       0.95
+      ],
+      "r": 300,
+      "on": [
+       0,
+       1,
+       0.3,
+       0.34
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    "[creepy] There was a face on the ceiling."
+   ],
+   "after": 0.9,
+   "sfx": [
+    {
+     "name": "sting",
+     "at": 0.55,
+     "vol": 1
+    }
+   ],
+   "view": {
+    "set": "none",
+    "wall": "#39456b",
+    "dark": 0.2,
+    "cam": {
+     "zoom": [
+      1,
+      1.25
+     ],
+     "y": 740
+    },
+    "props": [
+     {
+      "type": "ceil",
+      "x": 540,
+      "y": 800
+     },
+     {
+      "type": "stain",
+      "x": 540,
+      "y": 720
+     },
+     {
+      "type": "snowface",
+      "x": 540,
+      "y": 720,
+      "s": 0.6
+     },
+     {
+      "type": "torch",
+      "x": 0,
+      "y": 0,
+      "hx": [
+       860,
+       540,
+       0,
+       0.25
+      ],
+      "hy": [
+       420,
+       720,
+       0,
+       0.25
+      ],
+      "r": 430,
+      "on": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    "[monster] I don't like my face."
+   ],
+   "before": 0.3,
+   "after": 0.4,
+   "view": {
+    "set": "none",
+    "wall": "#39456b",
+    "dark": 0.3,
+    "cam": {
+     "zoom": [
+      1,
+      1.12
+     ],
+     "y": 740
+    },
+    "props": [
+     {
+      "type": "ceil",
+      "x": 540,
+      "y": 800
+     },
+     {
+      "type": "stain",
+      "x": 540,
+      "y": 740
+     },
+     {
+      "type": "snowface",
+      "x": 540,
+      "y": 740,
+      "s": 0.92,
+      "talk": 1
+     },
+     {
+      "type": "torch",
+      "x": 0,
+      "y": 0,
+      "hx": 540,
+      "hy": 740,
+      "r": 620,
+      "on": 1
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    "[monster] I want yours."
+   ],
+   "after": 0.55,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": -1.0,
+     "vol": 0.8
+    },
+    {
+     "name": "slam",
+     "at": -0.45,
+     "vol": 1
+    }
+   ],
+   "view": {
+    "set": "none",
+    "wall": "#05060f",
+    "dark": 0.3,
+    "red": [
+     0,
+     0.35
+    ],
+    "cam": {
+     "zoom": [
+      1,
+      2.3,
+      0.35,
+      1
+     ],
+     "y": [
+      740,
+      860
+     ],
+     "shake": [
+      0.1,
+      1,
+      0.3,
+      1
+     ]
+    },
+    "props": [
+     {
+      "type": "snowface",
+      "x": 540,
+      "y": 740,
+      "talk": 1
+     }
+    ]
+   }
   }
  ],
  "music": 0.35
