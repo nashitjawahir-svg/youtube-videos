@@ -28,3 +28,12 @@ description: Make the long (10-20 minute) "What if you..." cartoon videos in our
 - About 30 seconds a picture per worker, so keep 3D for the big moments and the rest 2D.
 - Narrator style the owner wants: like their reference creator (GUIDE 4c): dry, lively, quick, pauses about 0.38 s. Match the style, never clone the person. `direct.py` directs, evens the pauses and measures it.
 - The free plan blocks designing new voices (`design.py`) and allows 2 requests at once.
+
+## How a strong 20 minute story is built (studied from the reference creator, method only, never their words or events)
+- Dense: about 4,000 words in 20 minutes, typical sentence 8 words. Aim for 3,000+ in ours.
+- First line is the whole idea. Then climb through the ages, one new place and one visual joke per age, each bigger than the last.
+- The viewer spots the secret before the hero does. Keep one extra secret for the climax and one tiny last one for the final line.
+- Plant 6-10 small things early (an object, a habit, a silly line). Bring nearly all of them back in the big scene, where each one helps.
+- The hero gives up winning to help somebody. That is the heart.
+- After the emotional scene, finish on a joke. Mirror the very first scene near the end.
+- Side characters have running jokes. Put the subscribe line inside the story as a joke, about 2-4 minutes in.

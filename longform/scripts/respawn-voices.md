@@ -6,6 +6,7 @@ Owner (1 Jan 2027): narrator must be Alex, Todd or Mark. Liked all six popular v
 | Narrator | Alex, Todd or Mark | owner picks after hearing them read the script |
 | Museum Guide | Archer | suggested |
 | Waiter | Ryan Kurk | suggested |
+| Keith, Gary, TV Man | reuse Ryan, Jamal and George | suggested |
 | Grown-up Jaz (the yell in the garden) | Young Jamal | suggested |
 | Mr Bell, Head Teacher | the two narrators not picked, or George | suggested |
 | Mum | Alice | suggested |

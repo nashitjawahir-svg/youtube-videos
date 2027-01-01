@@ -22,7 +22,9 @@
 
 **NARRATOR:** Twelve. There it is.
 
-**NARRATOR:** Next to you, your best mate Jaz lets out a breath, like he's been holding it for twelve goes.
+*A boy in a red hoodie and big gold headphones, at the next desk.*
+
+**NARRATOR:** That's Jaz. He's your best mate. And he's just let out a breath, like he's been holding it for twelve goes.
 
 **NARRATOR:** To understand why that matters, you need to see the first time you ever called a teacher Mum. You're four.
 
@@ -48,6 +50,18 @@
 
 **NARRATOR:** That's it. That's the whole friendship. For the rest of your life, whenever you do something stupid, Jaz does it louder.
 
+*Ages flick past. Each one is a new place.*
+
+**NARRATOR:** At five, you hold a stranger's hand in the supermarket for two whole aisles. You look up. It's not your mum. It's a man called Keith. So Jaz runs over and takes his other hand.
+
+**KEITH:** I only came in for eggs.
+
+**NARRATOR:** At six, you sneeze in the class photo. Jaz sees it coming and sneezes harder. In that photo, there are twenty-eight nice smiles, one blur, and a boy who's fallen off the bench.
+
+**NARRATOR:** And in the nativity, you're a tree. You've got one job. Don't move. Then you see your mum, and you wave.
+
+**NARRATOR:** The whole hall goes, aww. Your ears go red. So on the other side of the stage, a sheep stands up on two legs, and waves as well.
+
 ## 3. The summer with a hole in it
 
 **NARRATOR:** Now, you're seven. And there's something funny about being seven. You can't remember the summer.
@@ -62,7 +76,7 @@
 
 **MUM:** You asked me for a cup of tea.
 
-**NARRATOR:** You remember one bit. It's the school play. Jaz is a sheep. He's walking to the front of the stage, and from nowhere, you shout:
+**NARRATOR:** You remember one bit. It's the school play. Jaz is a sheep again. He asked to be. He's walking to the front of the stage, and from nowhere, you shout:
 
 **LITTLE MILO:** LEFT!
 
@@ -89,6 +103,18 @@
 **MILO:** He'd told me his hamster died.
 
 **MUSEUM GUIDE:** He had. We've done it in marble.
+
+**MILO:** How do I make it close?
+
+**MUSEUM GUIDE:** You can't, sir. Although...
+
+*He turns and looks straight at us.*
+
+**MUSEUM GUIDE:** Every time one of that lot subscribes, we do have to take a statue down.
+
+*A statue gets wheeled away. Then another one.*
+
+**MUSEUM GUIDE:** Not the hamster. Leave the hamster.
 
 **NARRATOR:** Every night, there's a new room. So you start being careful. You stop putting your hand up. You stop dancing. You used to sing in the kitchen, and your mum used to turn the radio off so she could hear you. And one day she notices that the radio's been on for weeks.
 
@@ -146,13 +172,33 @@
 
 **NARRATOR:** Nineteen goes. Jaz stands up and claps. The waiter has no idea why, but he takes a bow.
 
+**NARRATOR:** You run for a bus. You bang on the door, and everyone looks up. It's not your bus. Before, you'd have got on anyway. You once went all the way to Swindon, just to be polite. Now? Click.
+
+**NARRATOR:** Then there's the school cup final. Last penalty. You've never scored one in your life. You run up, and you kick the grass. The ball doesn't move. Your shoe does.
+
+*The shoe flies over the bar. Click. It hits the referee. Click. It lands in someone's chips. Click.*
+
+**NARRATOR:** On go thirty-one, you score. Nobody can believe it. The goalie asks how you knew which way he'd dive.
+
+**MILO:** You always go left, Gary.
+
+**GARY:** We've never met.
+
+**NARRATOR:** On the touchline, Jaz is asleep in a camping chair, with one hand still on his headphones.
+
 **NARRATOR:** That night, at three in the morning, the museum's gone quiet. Half the rooms are empty. The guide's sitting on a bucket.
 
 **MUSEUM GUIDE:** We've had to let people go.
 
 **NARRATOR:** You sleep all the way through. You haven't done that since you were nine.
 
-**NARRATOR:** By March you're the coolest kid in school. You've never tripped. You've never said the wrong thing. You put your hand up. You sing in the corridor. Somebody from the local paper comes, and they put you on page five. Britain's Smoothest Boy.
+**NARRATOR:** By March you're the coolest kid in school. You've never tripped. You've never said the wrong thing. You put your hand up. You sing in the corridor. Somebody from the local paper comes, and they put you on page five. Britain's Smoothest Boy. Then a man comes from the TV.
+
+**TV MAN:** So, Milo. What's your secret?
+
+**MILO:** I just don't get things wrong.
+
+**NARRATOR:** Behind the camera, Jaz is sitting on the floor, covered in sweat. That interview took you fifty-two goes.
 
 **NARRATOR:** And Jaz is always there. Which is nice. Because Jaz has got a bit strange.
 
@@ -304,7 +350,7 @@
 
 **NARRATOR:** And all at once it makes sense. The knees. The chocolate. The cake he forgot about.
 
-**JAZ:** I found them in my mum's loft, in a box with a sheep costume. I put them on, and I thought about the worst thing I ever did. And they clicked. And I was at your party.
+**JAZ:** I found them in my mum's loft, in a box with a sheep costume. I put them on, and I thought about the worst thing I ever did. And they clicked. And I was at your party. I was thirteen again.
 
 **MILO:** What was the worst thing you ever did?
 
@@ -384,6 +430,14 @@
 
 **NARRATOR:** You text him one thing. Don't come. So obviously, he's in the third row.
 
+**NARRATOR:** Everyone's here. Your mum. Ruby. The waiter, for some reason. Gary. Dennis, who's brought his own chair. Mr Bell walks up to the microphone.
+
+**MR BELL:** Ladies and gentlemen, please welcome Milo. Bye. Love you.
+
+*Silence. A clock ticks.*
+
+**NARRATOR:** He stands there for a second. Then he just walks off, quite fast. And you think, oh. It's not only me.
+
 **NARRATOR:** You sing. You haven't done it out loud, for real, with no second go, since you were nine. And for a minute, it's actually good.
 
 **NARRATOR:** Then your voice cracks.
@@ -420,9 +474,19 @@
 
 **NARRATOR:** And he dances like somebody's dad.
 
-**NARRATOR:** Eleven.
+**NARRATOR:** Eleven. That's where it stopped, the first time. This time, somebody else gets up.
+
+*One by one, all over the hall.*
+
+**NARRATOR:** Ruby laughs so hard that cola comes out of her nose, and she stands up and takes a bow. The waiter shouts, you too! Nobody said anything to him. Mr Bell comes back on, and calls your mum, Mum. And Dennis puts his head through his chair. On purpose. Like a hero.
 
 *The crowd goes mad.*
+
+**NARRATOR:** Six hundred people, all doing it louder.
+
+*The 3am museum. The guide switches off the last light and hangs up his hat.*
+
+**MUSEUM GUIDE:** Well. That's me out of a job.
 
 **NARRATOR:** It's the most embarrassing thing that has ever happened to anyone. You watch the video every year.
 
@@ -452,9 +516,31 @@
 
 *The music stops.*
 
-**NARRATOR:** The photo on the fridge. The summer you can't remember. The night you shouted left.
+*Flashback. The pictures play fast. First, the photo on the fridge.*
 
-**NARRATOR:** He wasn't the first one to go back. You've done this for him, and he's done it for you. Over and over. And every time, whoever went back forgot they ever did.
+**NARRATOR:** That summer you can't remember? That was you. You were forty-one. You found these headphones, and you went back to when you were seven.
+
+*Little Milo in the gold headphones, hugging little Jaz.*
+
+**NARRATOR:** Because the first time round, nobody shouted left. And Jaz fell.
+
+*The school play. The stage falls in.*
+
+**LITTLE MILO:** LEFT!
+
+**NARRATOR:** So you went back and saved him. Then you took the headphones off, and you forgot you'd ever done it.
+
+*The headphones go in a box. Years fly past. Grown-up Jaz opens the box.*
+
+**NARRATOR:** Then Jaz found them. And he went back and saved you.
+
+*Jaz at the thirteenth birthday party, hugging Milo.*
+
+**NARRATOR:** And then he forgot too.
+
+*Back in the loft. The names go round and round.*
+
+**NARRATOR:** You save him. He saves you. Every name in here is one of you, going back for the other one.
 
 **NARRATOR:** The last name is yours. There's a little space after it.
 
@@ -482,8 +568,10 @@
 
 **LITTLE MILO:** No reason, mate.
 
-**NARRATOR:** Your back really hurts.
+**NARRATOR:** He thinks about it. Then he starts crying as well. Louder.
+
+**NARRATOR:** And you remember that your back really hurts.
 
 *A camera flash. The photo from the fridge.*
 
-**END OF PART ONE**
+**THE END**
