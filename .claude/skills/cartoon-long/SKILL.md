@@ -92,3 +92,10 @@ Files in `longform/anim/`: `cast.js` (the new characters), `court.js` (`frame(t)
 - Time every shot from `voices/zero/scenes/times.json`. Change the shot every 2 to 5 seconds, and keep something moving in each one.
 - Before the full render: make a sheet of about 25 moments and look for cut-off numbers, floating bodies with no bench, empty edges when the camera moves, and bubble tails over words.
 - "You" in this story: messy brown hair, orange hoodie. Not Milo.
+
+## The look the owner wants: "just a little 3D" (1 Jan 2027, replaces flat 2D)
+Owner: cartoony 3D, not too much, NOT like the Blender horror video. Reference: the TOI-Histoire screen recording they sent. Copy the method only, never their white-headed character, rooms or jokes.
+- People stay DRAWN (thick dark outline, soft airbrush shading) and stand as cut-outs in a real 3D world. The world has no outlines: wood floors with grain, patterned wallpaper, curtains, bright daylight, soft shadows, plants, props.
+- Close-ups: blurry background. Wide shots: a blurry head in front for depth. Smug half-closed eyes are funnier than wide eyes all the time.
+- Files in `longform/toon/`: `kit.js` (cut-out characters, 3D numbers, textures), `sets.js` (rooms and shots), `render.cjs` (`node render.cjs <outdir> <part> <parts> 0-18 90.4-110.7`), `three.bundle.js` (three.js 0.170).
+- About 1.2 s a frame for each worker. No ElevenLabs credits used.
