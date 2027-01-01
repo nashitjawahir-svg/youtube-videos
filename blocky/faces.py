@@ -22,6 +22,8 @@ def face(n,eye='dot',brow=(0,0),mouth='smile',look=(0,0),blush=0,frk=0,col=K,las
     if mouth=='side':d.line([(890,y+14),(1040,y+20),(1130,y-8),(1180,y-52)],fill=K,width=40,joint='curve')
     if mouth=='grin':d.chord((1024-260,y-250,1024+260,y+130),0,180,fill=K);d.chord((1024-225,y-215,1024+225,y-5),0,180,fill=W);d.rectangle((1024-262,y-62,1024+262,y-58),fill=K)
     if mouth=='flat':d.rounded_rectangle((900,y-16,1148,y+22),18,fill=K)
+    if mouth in('o1','o2'):
+        h=70 if mouth=='o1' else 135;w=130 if mouth=='o1' else 155;d.rounded_rectangle((1024-w,y-h,1024+w,y+h),h*.9,fill=K);d.chord((1024-w*.66,y+h*.15,1024+w*.66,y+h*1.5),180,360,fill=(214,84,84,255)) if h>100 else None
     if mouth=='wob':
         p=[(840+i*46,y+(26 if i%2 else -14)) for i in range(9)];d.line(p,fill=K,width=38,joint='curve')
     if mouth=='long':
@@ -37,3 +39,8 @@ face('mum','closed',(10,0),'smile',blush=1,lash=1,col=(70,40,30,255))
 face('crumb','tiny',None,'long')
 face('milogrin','wide',(40,70),'grin',look=(-10,10),col=(30,24,30,255))
 face('thing','tiny',None,'none')
+# talking and blinking versions for animation: <who>_<r|a|b|k> (rest, half open, open, blink)
+for w,eye,brow,o in(('milo','wide',(70,10),dict(look=(10,0),col=(30,24,30,255))),('pip','dot',None,dict(blush=1,frk=1,lash=1,big=1.15)),('mum','dot',(20,0),dict(blush=1,lash=1,col=(70,40,30,255)))):
+    rest=dict(milo='side',pip='flat',mum='smile')[w]
+    for k,e,m in(('r',eye,rest),('a',eye,'o1'),('b',eye,'o2'),('k','closed',rest)):face(f'{w}_{k}',e,brow,m,**o)
+face('milo_s','wide',(35,15),'flat',look=(60,-55),col=(30,24,30,255))

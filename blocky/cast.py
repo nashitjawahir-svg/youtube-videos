@@ -17,8 +17,9 @@ SK=lambda c:mat(c,.55)
 def man(loc,face,skin,top,legs,shoe,rot=0,s=1,stripe=None,arms=((0,0,0),(0,0,0)),leg=((0,0,0),(0,0,0)),head=(0,0,0),sleeve=.62,tall=1,glow=0,slim=1):
     """Blocky person facing -y. Joints at shoulders, hips and neck. Returns joints for posing."""
     R=emp(None,loc,(0,0,rot));R.scale=(s,)*3;sk=SK(skin);tm=cloth(top,.8);lm=cloth(legs,.8);sh=mat(shoe,.5);LH=.72*tall;TH=.74*(1+(tall-1)*.6);hw=.40*slim
+    LJ=[]
     for i,x in enumerate((-.185*slim,.185*slim)):
-        j=emp(R,(x,0,LH),leg[i]);B(j,(0,0,-LH/2+.05),(.335*slim,.34,LH-.1),lm);B(j,(0,-.03,-LH+.07),(.35*slim,.42,.15),sh,.05)
+        j=emp(R,(x,0,LH),leg[i]);LJ.append(j);B(j,(0,0,-LH/2+.05),(.335*slim,.34,LH-.1),lm);B(j,(0,-.03,-LH+.07),(.35*slim,.42,.15),sh,.05)
     T=emp(R,(0,0,LH))
     if stripe:
         sm=cloth(stripe,.8);n=7
@@ -33,7 +34,7 @@ def man(loc,face,skin,top,legs,shoe,rot=0,s=1,stripe=None,arms=((0,0,0),(0,0,0))
         B(j,(0,0,.1-a-(AL-a)/2),(.245,.265,AL-a+.04),sk,.06)
     N=emp(T,(0,0,TH),head);B(N,(0,0,.33),(.70,.62,.64),sk,.14)
     bpy.ops.mesh.primitive_plane_add(size=1);f=bpy.context.object;f.parent=N;f.location=(0,-.3135,.315);f.rotation_euler=(math.pi/2,0,0);f.scale=(.82,.82,1);f.data.materials.append(facemat(face,glow));f.visible_shadow=False
-    return dict(R=R,T=T,N=N,A=J,TH=TH,hw=hw)
+    return dict(R=R,T=T,N=N,A=J,L=LJ,F=f,TH=TH,hw=hw)
 def hair_milo(N):
     h=mat((.035,.018,.012),.6);B(N,(0,.045,.60),(.80,.70,.26),h,.11);B(N,(0,.25,.38),(.79,.26,.5),h,.1)
     for x in(-1,1):B(N,(x*.355,.03,.43),(.12,.52,.38),h,.05)
