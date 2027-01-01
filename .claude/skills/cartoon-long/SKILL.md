@@ -110,3 +110,11 @@ Owner: cartoony 3D, not too much, NOT like the Blender horror video. Reference: 
 - Render 4 workers in the background, `node render.cjs <out> <part> 4 <from>-<to>`; about 380 frames a minute, so a 17 minute film takes a bit over an hour. It skips frames already made, so delete only the changed seconds and run again.
 - Anyone on a chair, bench, sofa or step MUST use the sitting pose: `who(key,char,x,floorY,z,{sit:seatHeight,...})`, with z just in front of the seat's front edge. It draws bent knees and puts the feet on the floor. The owner noticed straight away when people stood through their chairs.
 - Nothing floats: cakes, mugs and phones need a table or a hand under them.
+
+## Thumbnails (the owner's chosen look)
+- Draw thumbnails in the hand-inked comic style, NOT the film's blocky style, but with the film's own characters. Kit: `longform/thumb/inklib.js`; example scene `zero.ink.js`; render with `node longform/thumb/ink.cjs <scene.js> <out.png>`. Export 1920x1080 jpg under 2 MB.
+- One calm or odd character big in the middle, everyone around them losing it: bulging eyes, separate teeth, real hands, tears, sweat.
+- Every character owns a different bright colour (green, blue, orange, purple, yellow, pink). Busy background slightly blurred, bright yellow-green glow behind the middle character, thin white edge round each character.
+- One yellow sign with 1-2 words. Keep the bottom-right corner free of text for the time stamp. Keep all text inside the frame.
+- Take only the method from reference thumbnails; never copy another creator's character, scene or wording.
+- Look at it at 250 px wide before sending. Show the owner first; never swap a live thumbnail without a yes.
