@@ -86,3 +86,9 @@ Second hit studied the same day, same shape. What both share:
 ## Full recording, the good way (17 min in about 4 minutes, 6,500 credits)
 Files in `longform/voices/zero/`: `tags.py` (one short feeling per line), `full.py` (records each scene as one conversation), `cut.py` (finds real word ends and checks every line), `final.py` (pauses, sounds, music by mood, and a check that no sound touches talking), `show.py` (listening copy).
 - Tease then replay (owner's idea): show a strange reaction first without the reason, then replay the scene from a new angle with the reveal.
+
+## Animating (2D, worked 1 Jan 2027)
+Files in `longform/anim/`: `cast.js` (the new characters), `court.js` (`frame(t)` draws the picture for any second), `render.cjs` (frames at 24 a second, 3 workers), `env.json` (loudness of the voices for the mouths).
+- Time every shot from `voices/zero/scenes/times.json`. Change the shot every 2 to 5 seconds, and keep something moving in each one.
+- Before the full render: make a sheet of about 25 moments and look for cut-off numbers, floating bodies with no bench, empty edges when the camera moves, and bubble tails over words.
+- "You" in this story: messy brown hair, orange hoodie. Not Milo.

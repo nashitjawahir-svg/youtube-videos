@@ -1,4 +1,4 @@
-# What If Everyone Could See Your LIES... and Yours Said ZERO?
+# What If You Were the Only Person on Earth With ZERO Lies?
 
 The narrator is YOU. The same voice says what you say out loud, in "quotes". Everyone else has their own voice.
 
