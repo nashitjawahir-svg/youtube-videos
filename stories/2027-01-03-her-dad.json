@@ -22,13 +22,7 @@
     "[girl] Whatever you do, don't look at my dad after midnight.",
     "That's what my friend Maya told me."
    ],
-   "sfx": [
-    {
-     "name": "sting",
-     "at": 0.1,
-     "vol": 0.45
-    }
-   ],
+   "sfx": [],
    "view": {
     "wall": "#1f2b3f",
     "dark": 0.5,
@@ -490,13 +484,7 @@
     "The note said,",
     "[dad] That is not my daughter."
    ],
-   "sfx": [
-    {
-     "name": "sting",
-     "at": 1.1,
-     "vol": 0.7
-    }
-   ],
+   "sfx": [],
    "view": {
     "set": "none",
     "wall": "#0c0a18",
@@ -620,11 +608,6 @@
    ],
    "sfx": [
     {
-     "name": "whoosh",
-     "at": 0,
-     "vol": 0.5
-    },
-    {
      "name": "sting",
      "at": 0.35,
      "vol": 1
@@ -702,7 +685,7 @@
     },
     {
      "name": "slam",
-     "at": -0.5,
+     "at": -1.35,
      "vol": 1
     }
    ],
@@ -716,14 +699,16 @@
     "cam": {
      "zoom": [
       1,
-      1.55
+      1.55,
+      0.254,
+      0.725
      ],
      "y": 760,
      "shake": [
       0.1,
       1,
-      0.5,
-      1
+      0.254,
+      0.725
      ]
     },
     "props": [
@@ -736,11 +721,16 @@
       "grin": 1,
       "blank": 1,
       "tilt": 0.12
+     },
+     {
+      "type": "black",
+      "x": 0,
+      "y": 0,
+      "from": 0.725
      }
     ]
    },
-   "after": 0.7
+   "after": 1.5
   }
- ],
- "music": 0.35
+ ]
 }

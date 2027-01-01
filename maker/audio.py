@@ -8,10 +8,31 @@ def env(n,a,r):
     t=np.arange(n)/SR; return np.minimum(1,t/a)*np.exp(-t/r)
 def lp(x,c):  # FFT low-pass
     X=np.fft.rfft(x); f=np.fft.rfftfreq(len(x),1/SR); return np.fft.irfft(X/(1+(f/c)**4),len(x))
+def room(x,sec,wet):  # soft echo of a real space
+    n=int(sec*SR); ir=rng.normal(size=n)*np.exp(-np.arange(n)/SR*6.9/sec); ir/=np.sqrt((ir**2).sum()); N=len(x)+n
+    return x+wet*lp(np.fft.irfft(np.fft.rfft(x,N)*np.fft.rfft(ir,N),N)[:len(x)],4500)
+def strings(f,n,k=0):  # one thin glassy held note, slowly shimmering
+    t=np.arange(n)/SR; o=np.zeros(n)
+    for d in (-.0016,.0019):
+        ph=2*np.pi*f*(1+d)*t+.9*np.sin(2*np.pi*(4.3+.23*k)*t+k*1.7)*min(1,f/700)
+        o+=sum(a*np.sin(h*ph+h*k) for h,a in ((1,1),(2,.5),(3,.26),(4,.13),(5,.08),(6,.05)) if h*f<11000)
+    return o*(.78+.22*np.sin(2*np.pi*(.13+.031*k)*t+k))
+def eerie(n,hits):  # background for the Shorts: high, thin, quiet, no bass (owner's reference, 1 January 2027)
+    chords=((293.7,349.2,440,698.5),(293.7,370,466.2,740),(277.2,349.2,466.2,698.5),(293.7,349.2,415.3,830.6)); seg=5.5; L=np.zeros(n); R=np.zeros(n)
+    for b in range(int(n/SR/seg)+1):
+        i=int(b*seg*SR); m=min(n-i,int(seg*1.35*SR))
+        if m<SR//4: break
+        q=np.arange(m)/SR; w=np.minimum(1,q/1.3)*np.minimum(1,np.maximum(0,(seg*1.35-q)/1.9))
+        for k,f in enumerate(chords[b%4]):
+            x=strings(f,m,k+b)*w*(.5,.8,.9,.75)[k]; pan=(-.16,.12,-.08,.2)[k]; L[i:i+m]+=x*(1-pan); R[i:i+m]+=x*(1+pan)
+    air=rng.normal(size=n); air=lp(air,5200)-lp(air,1800); t=np.arange(n)/SR
+    g=np.ones(n)
+    for h in hits: g*=1-np.clip(np.minimum((t-h+1.0)/.5,(h+2.2-t)/1.6),0,1)  # falls silent just before a scare
+    return [room(x+.05*air,1.9,.45)*g for x in (L,R)]
 def sfx(name):
     T=lambda s:np.arange(int(s*SR))/SR
-    if name=='slam':
-        t=T(.9); return .9*np.sin(2*np.pi*(55+60*np.exp(-t*30))*t)*np.exp(-t*7)+.5*lp(rng.normal(size=len(t)),900)*np.exp(-t*22)*3
+    if name=='slam':  # deep soft thud with a room tail, no crack
+        t=T(2.2); x=np.sin(2*np.pi*(40*t+1.6*(1-np.exp(-t*18))))*np.exp(-t*3.4)*np.minimum(1,t/.006)+1.6*lp(rng.normal(size=len(t)),170)*np.exp(-t*9); return .95*room(x,1.4,.35)
     if name=='knock':
         o=np.zeros(int(1.3*SR))
         for i in range(3):
@@ -19,8 +40,9 @@ def sfx(name):
         return o*.9
     if name=='creak':
         t=T(1.7); f=190+70*np.sin(t*2.3)+25*np.sin(t*17); p=np.cumsum(f)/SR; g=(np.sin(2*np.pi*(14+6*np.sin(t*3))*t)>0)*1.; return .28*lp(np.sign(np.sin(2*np.pi*p))*(.4+.6*g),1500)*np.sin(np.pi*t/1.7)
-    if name=='sting':
-        t=T(2.2); return .3*sum(np.sin(2*np.pi*f*t+3*np.sin(t*31)) for f in (233,247,370,392,740))*env(len(t),.01,.6)*.7
+    if name=='sting':  # the eerie strings lean in all at once over a low hit, then fade
+        t=T(3.2); x=sum(strings(f,len(t),k)*g for k,(f,g) in enumerate(((587.3,1),(622.3,.8),(880,.6),(932.3,.5),(1244.5,.25))))
+        x=room(x*np.minimum(1,t/.05)*np.exp(-np.maximum(0,t-.5)*1.5),1.8,.5); return .55*x/np.abs(x).max()+.6*np.sin(2*np.pi*43*t)*np.exp(-t*3)*np.minimum(1,t/.01)
     if name=='heartbeat':
         o=np.zeros(int(2.4*SR))
         for s in (0,.28,1.1,1.38):
@@ -106,7 +128,7 @@ def sentences(lines):
 def pause(x):  # silence after a sentence
     if x[-1] in ',:': return .12
     return story.get('pause',1)*(.75 if x.endswith(('…','...')) else .65 if x[-1]=='?' else .42 if len(x.split())<=2 else .55)
-marks=[];clips=[];fx=[];scenes=[];words=[];now=0.
+hits=[];marks=[];clips=[];fx=[];scenes=[];words=[];now=0.
 for sc in story['scenes']:
     st=now; now+=sc.get('before',.08)
     last='hero'
@@ -125,6 +147,7 @@ for sc in story['scenes']:
     now+=sc.get('after',0)
     now=max(now,st+sc.get('min',0))
     for s in sc.get('sfx',[]):
+        if s['name'] in('sting','slam'): hits.append(st+s.get('at',0) if s.get('at',0)>=0 else now+s['at'])
         fx.append((st+s.get('at',0) if s.get('at',0)>=0 else now+s['at'],sfx(s['name'])*s.get('vol',1)))
     scenes.append([round(st,3),round(now,3)])
 n=int((now+.3)*SR); v=np.zeros(n); e=np.zeros(n)
@@ -142,7 +165,11 @@ if story.get('music'):  # quiet bed for long videos: slow chords and a soft puls
         add(m,b*bar,.05*w*sum(np.sin(2*np.pi*f0*r*q)/(1+j) for j,r in enumerate((1,1.5,2,3))))
         for h in range(4): q2=t[:int(.3*SR)]; add(m,(b+h/4)*bar,.13*np.sin(2*np.pi*(50*q2+3*(1-np.exp(-q2*30))/1.5))*np.exp(-q2*14))
     act=lp((np.abs(v)>.01)*1.,3); drone=drone+m*story['music']*(1-.45*np.clip(act,0,1))
-mix=v/max(.01,np.abs(v).max())*.8+e*.5+drone*story.get('drone',1)*np.minimum(1,(t[-1]-t)/1.)
+eb=story.get('bed',0 if story.get('format')=='long' else 1)
+mix=v/max(.01,np.abs(v).max())*.8+e*.5+drone*story.get('drone',0 if eb else 1)*np.minimum(1,(t[-1]-t)/1.)
+if eb:
+    act=np.abs(v)>.02*np.abs(v).max(); ref=np.sqrt((v[act]**2).mean())/np.abs(v).max()*.8
+    B=eerie(n,hits); k2=ref*10**(-19/20)*eb/np.sqrt((((B[0]+B[1])/2)**2).mean()); mix=np.stack([mix+k2*x*np.minimum(1,t/.4) for x in B],1)
 os.makedirs(out,exist_ok=True); sf.write(f'{out}/audio.wav',mix/max(1,np.abs(mix).max()/.95),SR)
 json.dump(dict(duration=n/SR,scenes=scenes,words=words),open(f'{out}/timeline.json','w'))
 print(f'{n/SR:.1f}s, {len(scenes)} scenes')

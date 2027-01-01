@@ -12,6 +12,7 @@ const glow=(x,y,r,col,a)=>{const g=c.createRadialGradient(x,y,0,x,y,r);g.addColo
 const txt=(s,x,y,z,f,font,al)=>{c.font=`${z}px ${font||'P'}`;c.textAlign=al||'center';c.fillStyle=f;c.fillText(s,x,y)};
 // Every prop draws around its own origin: (0,0) = where it touches the floor/wall centre.
 const P={
+ black(o){c.fillStyle='#000';c.fillRect(-3*W,-3*H,7*W,7*H)},
  door(o){const w=230,h=520,a=o.open||0,col=o.color||'#8a5a3a';R(-w/2-16,-h-16,w+32,h+16,4,sh(col,.35));R(-w/2,-h,w,h,0,o.inside||'#020206');
   if(o.eyes&&a>.2){E(35,-h+150,9,11,'#fff');E(80,-h+150,9,11,'#fff')}
   if(o.fingers)for(let i=0;i<4;i++)R(-w/2+w*(1-a*.75)-22,-h/2-60+i*32,70*o.fingers,22,11,'#aab4b2');
