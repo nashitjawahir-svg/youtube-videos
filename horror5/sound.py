@@ -83,7 +83,7 @@ def music(kind,n):
     if kind in('storm','shop'):b=.5+(.4 if kind=='shop' else .25)*u;ph=np.cumsum(b)/SR%1;o+=np.sin(2*np.pi*48*t)*np.exp(-ph*7)*u*1.6
     return [room(x,2,.4) for x in o]
 def build(i):
-    name,kind,shots=ST[i];now=0;V=[];F=[];Q=[];tl=[];caps=[];srt=[]
+    name,kind,shots=ST[i];SC=[];now=0;V=[];F=[];Q=[];tl=[];caps=[];srt=[]
     for sid,lines,o in shots:
         st=now;now+=o.get('before',.1);last='hero'
         for mode,line in parts(lines):
@@ -92,7 +92,9 @@ def build(i):
             if CAST[mode].get('color')==1:caps.append((round(now-st,3),round(now-st+d+.35,3),line))
             now+=d+{'.':.8,'!':.7,'?':.8}.get(line[-1],.4)*(.7 if len(line.split())<=2 else 1)
         now=max(now+o.get('after',0)*1.4,st+o.get('min',0))
-        for f,at,vol,pan in o.get('sfx',[]):F.append(((st if at>=0 else now)+at,FX(f)*vol,pan))
+        for f,at,vol,pan in o.get('sfx',[]):
+            if f in('stab','scream','scream2'):SC.append((st if at>=0 else now)+at)
+            F.append(((st if at>=0 else now)+at,FX(f)*vol,pan))
         if 'quiet' in o:a,b=o['quiet'];Q.append(((st if a>=0 else now)+a,(st if b>0 or(b==0 and a>=0) else now)+b))
         tl.append(dict(id=sid,a=round(st,3),b=round(now,3),caps=caps));caps=[]
     n=int(now*SR);t=np.arange(n)/SR;v=np.zeros(n);e=np.zeros((2,n))
@@ -106,6 +108,10 @@ def build(i):
     for a,b in Q:g*=1-np.clip(np.minimum((t-a)/.03,(b-t)/.03),0,1)
     fade=np.minimum(1,np.minimum(t/.8,(now-t)/.5)) if name!='open' else np.minimum(1,t/.05)
     u=t/now;ml=10**((-25+9*u)/20)
+    sw=np.zeros(n)                                  # music climbs for 9 s into each silence or scare, then the cut lands harder
+    for a in [a for a,b in Q if a>10]+SC:sw=np.maximum(sw,np.where(t<a,np.clip(1-(a-t)/9,0,1)**1.6,np.clip(1-(t-a)/1.5,0,1)))
+    ml=ml*10**(7.5*sw/20);R=np.stack([strings(f,n,k)*np.clip(sw-.15,0,1)*(.75+.25*np.sin(2*np.pi*(5+2.5*sw)*t)) for k,f in enumerate(dict(road=(311,329.6),ward=(587.3,622.3),shop=(830.6,880),mirror=(987.8,1046.5),storm=(622.3,659.3)).get(kind,(311,329.6)))])
+    M=M+np.stack([R[0]+.5*R[1],.5*R[0]+R[1]])*(.55*rm(M)/(rm(R)+1e-9))*.6
     duck=1-.35*np.clip(lp(act*1.,2.5),0,1)
     gF=np.ones(n)
     for a,b in Q:gF*=1-np.clip(np.minimum((t-a)/.25,(b-t)/.02),0,1)
