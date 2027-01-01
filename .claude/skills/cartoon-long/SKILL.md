@@ -47,3 +47,4 @@ description: Make the long (10-20 minute) "What if you..." cartoon videos in our
 3. `join.py <work> script.md` evens the volume and makes `master.wav` and `times.json` (use these times to animate).
 4. `listen.py <full path to work> out.mp4` makes a simple listening copy. Get a yes before animating.
 Backups of the clips are in `longform/voices/respawn/` (sound plus letter timings).
+- Kids must sound like kids: a voice around 250-300 Hz, not 170 Hz. When comparing voices, show ONE character, the SAME words, and a big letter for each voice.

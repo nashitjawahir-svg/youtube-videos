@@ -1,7 +1,7 @@
 """Joins recorded lines into one track with even volume and pauses. python join.py <work folder> <script.md> -> master.wav, times.json"""
 import sys,json,os,numpy as np,soundfile as sf
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from record import parse,one,V,TAG
+from record import parse,one,V,TAG,NEW
 import hashlib,re
 W,S=sys.argv[1:3];R=44100;o=[np.zeros(int(.4*R))];t=.4;T=[];miss=[];prev=None
 sec=[];n=0
@@ -10,7 +10,7 @@ for l in open(S):
     if l.startswith('## '):sec.append((n,l[3:]))
     elif re.match(r'\*\*([A-Z ]+):\*\* ',l):n+=1
 for x in parse(S):
-    g=next((g for k,g in TAG if k in x['text']),'')+x['text'];f=f"{W}/{x['i']:03d}_{hashlib.md5((x['who']+g).encode()).hexdigest()[:8]}.wav"
+    g=next((g for k,g in TAG if k in x['text']),'')+x['text'];f=f"{W}/{x['i']:03d}_{hashlib.md5((NEW.get(x['who'],x['who'])+g).encode()).hexdigest()[:8]}.wav"
     if not os.path.exists(f):miss.append(x['i']);continue
     a,_=sf.read(f);h=441;e=np.sqrt(np.array([(a[i:i+h]**2).mean() for i in range(0,len(a)-h,h)]));v=e[e>e.max()*.1];a=a*(.085/np.sqrt((v**2).mean()));p=np.abs(a).max()
     if p>.8:a=np.tanh(a/.8)*.8 if p<1.6 else a*(.8/p)

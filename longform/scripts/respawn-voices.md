@@ -10,11 +10,11 @@ Owner (1 Jan 2027): narrator is Ryan. Liked all six popular voices and wants the
 | Grown-up Jaz (the yell in the garden) | Young Jamal | suggested |
 | Mr Bell, Head Teacher | George, Alex | suggested |
 | Mum | Alice | suggested |
-| Milo | Timmy mrQhZWGbb2k9qWJb5qeA | recorded |
+| Milo (7 to 13) | Teddy Twinkle XjGYkUkzth8BPs29fmcV | owner picked him, 1 Jan 2027; Timmy sounded too grown-up |
 | Jaz | James yBXjgyIwt8fF3slvxWZi | recorded |
 | Ruby | Caty 54Cze5LrTSyLgbO6Fhlc | suggested |
 | Milly | Cherry Twinkle XJ2fW4ybq7HouelYYGcL | suggested |
-| Little Milo | Teddy Twinkle XjGYkUkzth8BPs29fmcV | suggested |
+| Little Milo (4) | Teddy Twinkle | recorded |
 | Little Jaz | Little Dude II fBD19tfE58bkETeiwUoC | suggested |
 
 ElevenLabs blocks designing children's voices (safety rule). Don't reword to get round it: use the library's ready-made cartoon voices.
