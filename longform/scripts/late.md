@@ -4,12 +4,25 @@ The narrator is YOU. The same voice says what you say out loud, in "quotes". Eve
 
 ## 1. 8:57
 
-*Alarm clock. One eye opens.*
-**YOU:** It's 8:57. School starts at nine. And you're still in bed.
-**YOU:** In any other town, that's a telling off. In this town, it's a crime.
+*Night. You're in bed, face lit up by your phone.*
+**YOU:** You live in a town where being late is against the law. So every night, before you go to sleep, you do the most important thing you'll do all day. You set your alarm.
+**MUM:** Have you set your alarm?
+**YOU:** "Yes, Mum!"
+**DAD:** Have you checked it?
+**YOU:** "Yes, Dad!"
+**YOU:** You're half asleep. You've got one eye open. You type it in. Seven. Zero. Zero. Done. You put the phone on your chest, and you sleep like a baby.
+*Black. Snoring. Then birds. Lots of sunshine.*
+**YOU:** You have the best sleep of your life. You wake up all on your own. The sun's out. The birds are singing. You feel amazing.
+**YOU:** You should not feel amazing.
+**YOU:** You look at your phone. It's 8:57. School starts at nine. And the alarm never went off.
+**YOU:** So you open it up, to see what went wrong. And there it is, in great big numbers. Seven hundred.
+*The screen: 700. And a plus sign, a minus sign, an equals sign.*
+**YOU:** That's not the alarm. That's the calculator.
+**YOU:** You didn't set an alarm. You did some maths.
 **MUM:** Are you up?
 **YOU:** "Yes!"
 **YOU:** You're not up. You're wearing one sock, and it isn't yours.
+**YOU:** In any other town, this is a telling off. In this town, it's a crime.
 **YOU:** Here's how it works. One minute late is a ten pound fine. Five minutes, and they take your bike. Nobody talks about ten minutes.
 **YOU:** Your Uncle Ray was ten minutes late once. You don't have an Uncle Ray any more.
 **MUM:** He moved to Spain.
@@ -87,7 +100,7 @@ The narrator is YOU. The same voice says what you say out loud, in "quotes". Eve
 ## 4. The plan
 
 *Your bedroom, night. A huge drawing of a plan on the wall.*
-**YOU:** So tonight, you're not taking any chances. You've got fourteen alarm clocks. You're going to bed in your uniform. You're wearing your shoes. You've already brushed tomorrow's teeth.
+**YOU:** So tonight, you're not taking any chances. You've got fourteen alarm clocks. You've checked every one, and none of them's a calculator. You're going to bed in your uniform. You're wearing your shoes. You've already brushed tomorrow's teeth.
 **YOU:** You've even made tomorrow's cereal. It's been in the milk for six hours. It's not cereal any more. It's a drink.
 **MUM:** Why don't you just get up when I call you?
 **YOU:** You both laugh for quite a long time.
@@ -330,7 +343,7 @@ The narrator is YOU. The same voice says what you say out loud, in "quotes". Eve
 ## 12. 8:57
 
 *Monday. Your bedroom. One eye opens.*
-**YOU:** It's Monday. It's 8:57. School starts at nine. And you're still in bed.
+**YOU:** It's Monday. You didn't set an alarm. You didn't even set a calculator. It's 8:57. School starts at nine. And you're still in bed.
 **YOU:** And it's completely fine.
 **MUM:** Are you up?
 **YOU:** "No!"
