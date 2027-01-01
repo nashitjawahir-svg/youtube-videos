@@ -108,4 +108,5 @@ Owner: cartoony 3D, not too much, NOT like the Blender horror video. Reference: 
 - Jokes about things that do not exist (the microwave) go in a thought bubble, never in the room.
 - Check with a contact sheet of one still per shot (about 45 stills a minute) BEFORE rendering. Read the script line beside every still.
 - Render 4 workers in the background, `node render.cjs <out> <part> 4 <from>-<to>`; about 380 frames a minute, so a 17 minute film takes a bit over an hour. It skips frames already made, so delete only the changed seconds and run again.
-
+- Anyone on a chair, bench, sofa or step MUST use the sitting pose: `who(key,char,x,floorY,z,{sit:seatHeight,...})`, with z just in front of the seat's front edge. It draws bent knees and puts the feet on the floor. The owner noticed straight away when people stood through their chairs.
+- Nothing floats: cakes, mugs and phones need a table or a hand under them.

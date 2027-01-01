@@ -72,10 +72,11 @@ function body(k,o={}){const c=typeof k=='string'?C[k]:k,sit=o.sit,lg=o.legs||[[[
  const leg=q=>limb(lg[q],c.dress?26:42,c.dress?c.skin:c.leg,0)+G(P('M-24,-20 H14 Q44,-14 44,8 Q44,16 34,16 H-24 Q-30,0 -24,-20z',c.shoe)+r(-24,8,64,8,'#00000022'),`translate(${lg[q][2][0]},${lg[q][2][1]}) scale(${(o.feet||[-1,1])[q]},1) rotate(${(o.frot||[0,0])[q]})`);
  const arm=q=>limb(ar[q],34,c.top,c.st,1,c.skin,{point:(o.point||[])[q]});
  let s='';if(o.back)for(const q of o.back)s+=arm(q);
- if(!o.noLegs)s+=leg(0)+leg(1);
+ if(!o.noLegs&&o.lap==null)s+=leg(0)+leg(1);
  if(c.dress)s+=P('M-56,-240 Q0,-256 56,-240 L96,-76 Q0,-52 -96,-76z',c.top)+F('M30,-246 Q50,-160 52,-66 L96,-76 L56,-240z','#000',{opacity:.13})+[-190,-150].map(y=>e(0,y,7,7,'#e2352f')).join('');
  else{s+=`<clipPath id="${i}"><path d="${TD}"/></clipPath>`+P(TD,c.top)+`<g clip-path="url(#${i})">`+(c.st?[-236,-204,-172,-140].map(y=>r(-90,y,180,16,c.st)).join(''):'')+(c.vest?F('M-80,-262 H-22 L0,-180 L22,-262 H80 V-100 H-80z',c.vest):'')+F('M22,-262 Q58,-180 30,-100 H90 V-262z','#000',{opacity:.15})+'</g>'+P(TD,'none')
  +(c.hood?P('M-46,-250 Q0,-214 46,-250 Q30,-230 0,-224 Q-30,-230 -46,-250z','#b8231f')+P('M-40,-156 h80 l8,38 h-96z','#c92a25',{'stroke-width':5})+P('M-12,-230 v34 M12,-230 v34','none',{stroke:'#fff','stroke-width':5}):'')+(c.apron?P('M-40,-214 H40 L48,-108 H-48z','#fff3dc',{'stroke-width':5}):'')+(c.tie?P('M-10,-252 h20 l-4,14 l12,66 l-18,20 l-18,-20 l12,-66z',c.tie,{'stroke-width':5}):'')}
+ if(o.lap!=null)for(const q of[0,1]){const m=q?1:-1,f=o.lap;s+=limb([[m*36,-100],[m*41,(f-100)/2],[m*41,f]],42,c.leg,0)+G(P('M-24,-20 H14 Q44,-14 44,8 Q44,16 34,16 H-24 Q-30,0 -24,-20z',c.shoe)+r(-24,8,64,8,'#00000022'),`translate(${m*41},${f}) scale(${m},1)`)+P(`M${m*35-29},-118 q0,-22 29,-22 q29,0 29,22 v12 q0,24 -29,24 q-29,0 -29,-24z`,c.leg)+F(`M${m*35+4},-136 q21,2 21,20 v8 q0,20 -21,21z`,'#000',{opacity:.13})}
  const hd=G(head(c,o),`translate(${(o.hx||0)},${-322+(o.hy||0)}) rotate(${o.hr||0}) scale(${o.hs||1})`);
  if(!o.armsTop)for(const q of[0,1])if(!(o.back||[]).includes(q))s+=arm(q);s+=hd;if(o.armsTop)for(const q of[0,1])if(!(o.back||[]).includes(q))s+=arm(q);return s}
 const man=(k,x,y,z,o={})=>G((o.noShadow?'':e(0,12,96,16,'#140c28',{opacity:.3}))+G(body(k,o),`rotate(${o.rot||0} 0 -180)`),`translate(${x},${y}) scale(${(o.flip?-1:1)*z},${z})`,o.op?{opacity:o.op}:{});
