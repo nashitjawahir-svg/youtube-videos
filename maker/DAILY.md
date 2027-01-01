@@ -28,6 +28,8 @@ The owner wants 4 public horror Shorts a week (Tue, Thu, Sat, Sun), with no appr
 7. Metricool `createScheduledPost`: today 18:00 Europe/London (if that has passed, 10 minutes from now), youtube, type short, privacy public, category ENTERTAINMENT, madeForKids false, isAiGeneratedContent false (stylised cartoon), title, description as `text`, tags, media link, videoThumbnailUrl link. Confirm the response's media URL is on static.metricool.com.
 8. If anything fails, post nothing broken: say plainly what failed. Never post twice in a day.
 
+**If the owner says stop:** stop work at once, turn off the scheduled task, and do not create or change any post. Tell them which posts are already booked, and ask whether those should still go out. Start again only when they say so.
+
 ## Story format
 See existing stories. Scene: `say` (lines), `before/after/min` seconds, `sfx` [{name, at (negative = from scene end), vol}], `view`.
 Sfx: slam knock creak sting heartbeat beep steps static whoosh ring drip bell engine.
