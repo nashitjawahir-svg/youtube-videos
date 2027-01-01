@@ -2,6 +2,7 @@
 import sys,json,os
 O='out/snip/';json.dump(dict(scenes=[]),open(O+'s.json','w'));sys.argv=['x',O+'s.json',O]
 src=open('../maker/audio.py').read();exec(src[:src.index('hits=[];marks=[]')])
+for c in CAST.values():c['speed']=c.get('speed',.96)*.93  # owner, 1 Jan 2027: everyone a little slower
 L=[('hero','My little sister asked for a pet.',.12),('mum',"Fine. But only a small one!",.16),('girl','He is small.',.16),('hero',"That's probably normal.",None)]
 T=12.;n=int(T*SR);v=np.zeros(n);e=np.zeros(n);mu=np.zeros(n);t=np.arange(n)/SR
 def add(b,at,a):

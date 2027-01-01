@@ -8,9 +8,11 @@ Everything is in `blocky/`. Read `blocky/GUIDE.md` first for story shapes, editi
 
 **Ideas:** relatable first, silly or scary second. This applies to long videos too.
 
+**Talking speed:** the owner found the first clip a little too fast. Everyone now speaks 7% slower (the `*.93` line in `snip_sound.py`); keep that line in every copy. Pauses stay tight. Count about 17 words per 10 seconds.
+
 ## Steps
 1. New machine: `bash horror5/setup.sh` (3D), `bash maker/setup.sh` (voices), ffmpeg.
-2. **Story.** Start from a feeling everyone knows, blown out of proportion (GUIDE 4b: finish "you know when you..." in one line or drop it). Hook in the first line, something to see in every line, a payoff, one small button at the end. About 18 words fills 10 seconds with its pauses.
+2. **Story.** Start from a feeling everyone knows, blown out of proportion (GUIDE 4b: finish "you know when you..." in one line or drop it). Hook in the first line, something to see in every line, a payoff, one small button at the end. About 17 words fills 10 seconds with its pauses.
 3. **Sound first**, because the picture is timed to it. Copy `snip_sound.py`; change the lines `L`, the effects and the silences. Run with `/opt/ytmaker/venv/bin/python`. It writes `out/snip/audio.wav` and `t.json` (word times, beats, loudness for the mouths). Transcribe it to check every word.
 4. **Scene.** Copy `snip.py`. Keep the helpers (`rot`, `pop` = wind-up and settle, `ss` = ease, `face_` = talking and blinking, `put` = camera). Change the set, `pose(f)` and the camera per shot. Characters come from `cast.py` and face -y. New expressions go in `faces.py` as `<who>_<letter>`.
 5. **Test frames** before the full render: `FORCE=1 W=360 TH=1 /opt/b3d/v/bin/python snip.py 20,62,118`, three groups at once. Look at them with `sheet.py`. Then delete `out/snip/f`.
