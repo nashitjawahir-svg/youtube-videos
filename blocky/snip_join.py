@@ -1,7 +1,7 @@
 """Captions + sound -> out/snip/clip.mp4 (1080x1920)"""
 import json,subprocess,glob,re
 from PIL import Image,ImageDraw,ImageFont
-J=json.load(open('out/snip/t.json'));N=int(J['end']*24);F=ImageFont.truetype('/tmp/claude-0/s/919141991373/scratchpad/pop.ttf',86)
+J=json.load(open('out/snip/t.json'));N=int(J['end']*24);F=ImageFont.truetype('poppins-800.ttf',86)
 COL=dict(hero='#ffffff',mum='#a8f0b4',girl='#ffd84a');G=[];g=[]
 for w in J['words']:
     if g and (g[-1][3]!=w[3] or len(g)==3 or g[-1][0][-1] in '.?!'):G.append(g);g=[]
