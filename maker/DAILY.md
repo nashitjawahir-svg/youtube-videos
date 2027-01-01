@@ -1,5 +1,7 @@
 # How to make and post a Short
-The owner wants 4 public horror Shorts a week (Tue, Thu, Sat, Sun), with no approval step.
+The owner wants 4 public horror Shorts a week (Tue, Thu, Sat, Sun).
+
+**Approval first (owner's rule, 1 January 2027; replaces the old "post without asking"):** show the finished video and thumbnail in the chat and wait. Book or publish it only after the owner says yes to that exact version. If they ask for changes, make them, show it again and wait again. No answer means no post, even if the 18:00 slot passes. A yes covers one video only.
 
 **The main character never changes**: the boy with dark hair and a blue striped top. Always draw him with `"hero":1` on `person` (no other shirt/hair), and always narrate in the boy's own voice (the default, no `[name]`), first person. The owner picked this voice and the `[girl]` voice: never change them. Only the stories change. Side characters may appear but must look clearly different.
 
@@ -26,7 +28,7 @@ The owner wants 4 public horror Shorts a week (Tue, Thu, Sat, Sun), with no appr
 4. `bash maker/make.sh stories/X.json --sheet`, then LOOK at `build/sheet.jpg` and `build/thumbnail.jpg`. Fix cut-off text, overlaps, props floating or hidden, scenes not matching the words. Repeat until good.
 5. `bash maker/make.sh stories/X.json` for `build/video.mp4`. Check it is 40-175 s with audio.
 6. `python3 maker/srt.py build/timeline.json transcripts/X.srt`, then commit the story and transcript to `main`. Then `bash maker/publish.sh` puts the video and thumbnail on the throwaway `media` branch and prints two links.
-7. Metricool `createScheduledPost`: today 18:00 Europe/London (if that has passed, 10 minutes from now), youtube, type short, privacy public, category ENTERTAINMENT, madeForKids false, isAiGeneratedContent false (stylised cartoon), title, description as `text`, tags, media link, videoThumbnailUrl link. Confirm the response's media URL is on static.metricool.com.
+7. **Send the video and thumbnail with SendUserFile (status proactive), give the title, and ask if it can go out. Stop here until the owner says yes.** Then run `bash maker/publish.sh` again if its links are old, and use Metricool `createScheduledPost`: today 18:00 Europe/London (if that has passed, 10 minutes from now), youtube, type short, privacy public, category ENTERTAINMENT, madeForKids false, isAiGeneratedContent false (stylised cartoon), title, description as `text`, tags, media link, videoThumbnailUrl link. Confirm the response's media URL is on static.metricool.com.
 8. If anything fails, post nothing broken: say plainly what failed. Never post twice in a day.
 
 **If the owner says stop:** stop work at once, turn off the scheduled task, and do not create or change any post. Tell them which posts are already booked, and ask whether those should still go out. Start again only when they say so.
