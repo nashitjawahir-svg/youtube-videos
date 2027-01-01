@@ -60,7 +60,7 @@ if want('k_empty','k_man','k_after'):
 if want('k_mum'):
     cabin(1);mum((-.38,1.0,.02),0,{**DRV,'head':(-3,0,8)},face={},hair=('long',BRN));man((.02,2.0,.02),0,{**SIT,'neck01':(4,0,0),'head':(10,0,-6)},skirt=None,stretch={'jaw':1.15},face=dict(smile=1.8));take('k_mum')
 if want('a14','a19'):
-    s=start();room(-2,2,-2,2,2.5,tex('plastered_wall_02',2),tex('laminate_floor_02',2));model('WoodenTable_01',(0,.6,0));model('classic_laptop',(0,.55,.8),0);model('desk_lamp_arm_01',(-.6,.8,.8),.5);light('AREA',(-2,-.3,1.9),45,(.6,.75,1),to=(0,.6,.8),size=1.2);light('AREA',(.02,.42,1.02),3,(.6,.8,1),to=(0,-.6,1.1),size=.3)
+    s=start();room(-2,2,-2,2,2.5,tex('plastered_wall_02',2),tex('laminate_floor_02',2));model('WoodenTable_01',(0,.6,0)).scale=(1,1,1.455);model('classic_laptop',(0,.55,.8),0);model('desk_lamp_arm_01',(-.6,.8,.8),.5);light('AREA',(-2,-.3,1.9),45,(.6,.75,1),to=(0,.6,.8),size=1.2);light('AREA',(.02,.42,1.02),3,(.6,.8,1),to=(0,-.6,1.1),size=.3)
     boy((.05,-.35,-.02),math.pi,{'head':(12,0,0),'neck01':(8,0,0)});cam((.95,-1.5,1.75),(-.05,.5,1.05),35,f=2.8);take('a14')
 if want('a20','a13h'):
     s=start();world((.35,.45,.6),.5);box((-9,4,0),(9,4.3,5),tex('red_brick_plaster_patch_02',2.5));box((-9,-9,-.1),(9,4,0),tex('asphalt_03',3));d=mat((.02,.08,.05),.25);box((1.6,3.93,0),(2.55,4.02,2.1),d);box((1.5,3.9,0),(1.6,4.05,2.2),mat((.7,.7,.68)));box((2.55,3.9,0),(2.65,4.05,2.2),mat((.7,.7,.68)));box((-2.2,3.96,1),(.2,4.02,2.2),mat((.02,.025,.03),.05))
