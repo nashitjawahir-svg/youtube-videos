@@ -12,7 +12,7 @@ Everything is in `blocky/`. Read `blocky/GUIDE.md` first for story shapes, editi
 
 **Storyteller style** (GUIDE 4c, measured): "you", present tense, short sentences, dry facts, a new shot about every 1.5-2 s, pauses about 0.38 s. Narrator voice, see below.
 
-**Narrator: the owner records it in ElevenLabs** (decided 1 Jan 2027: our free voices sounded raspy and like AI). Write the script in short numbered blocks in `blocky/scripts/`, give the blocks to paste, and time the animation to the files they send back. One narrator reads everything. The method below is only a fallback.
+**Who does the voices** (owner, 1 Jan 2027): Shorts are made entirely here with our own free voices. ElevenLabs is for the LONG videos only (10, 15 or 20 minutes, "what if you..." and "in this town..." stories), with a clearly different voice for each character. For long videos: Write the script in short numbered blocks in `blocky/scripts/`, give the blocks to paste, and time the animation to the files they send back. Label every line with who says it. For Shorts, use the method below.
 
 **Old narrator method** (owner, 1 Jan 2027: every sentence went up, peaked and fell, so they all sounded the same and viewers would get bored). Measured "same tune" score: the creator about 0.2, our old voice 0.84. Aim for under 0.25, with about 60% of sentences falling at the end.
 1. New machine: `bash blocky/setup_voice.sh`.
