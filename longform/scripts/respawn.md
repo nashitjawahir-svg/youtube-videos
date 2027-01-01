@@ -56,7 +56,7 @@
 
 **KEITH:** I only came in for eggs.
 
-**NARRATOR:** At six, you sneeze in the class photo. Jaz sees it coming and sneezes harder. In that photo, there are twenty-eight nice smiles, one blur, and a boy who's fallen off the bench.
+**NARRATOR:** At six, you sneeze in the class photo. Jaz sees it coming and sneezes harder. In that photo, there are twenty-eight nice smiles, one blur, and a boy who's fallen off the bench. Behind them, there's a kid called Dennis, with his head stuck in the railings. Nobody noticed till it was printed.
 
 **NARRATOR:** And in the nativity, you're a tree. You've got one job. Don't move. Then you see your mum, and you wave.
 
@@ -116,7 +116,7 @@
 
 **MUSEUM GUIDE:** Not the hamster. Leave the hamster.
 
-**NARRATOR:** Every night, there's a new room. So you start being careful. You stop putting your hand up. You stop dancing. You used to sing in the kitchen, and your mum used to turn the radio off so she could hear you. And one day she notices that the radio's been on for weeks.
+**NARRATOR:** Every night, there's a new room. So you start being careful. You stop putting your hand up. You stop dancing. You used to sing in the kitchen, and your mum used to turn the radio off so she could hear you. And one day she notices that the radio's been on for weeks. She doesn't say anything. She just turns it down a bit, in case.
 
 **NARRATOR:** By the time you're twelve, the safest thing you can be is quiet.
 
@@ -133,6 +133,12 @@
 *The heat in your ears. Then... click.*
 
 **NARRATOR:** And the present's in your hands again. Still wrapped.
+
+*Simple drawings on a wall, like a school poster. One, two, three.*
+
+**NARRATOR:** It takes you a week to work out the rules. One. You do something embarrassing, and your ears go red. Two. Click. You're back, just before you did it. Three. You remember, and nobody else does.
+
+**NARRATOR:** One of those rules is wrong. You'll find out at a bus stop.
 
 **NARRATOR:** You don't panic. In your family, odd things happen at thirteen. Your dad grew a moustache in one weekend. You think, right. This one's mine.
 
@@ -278,7 +284,7 @@
 
 **MUSEUM GUIDE:** We're back, everybody! Get the marble!
 
-**NARRATOR:** And then on Wednesday, a boy called Dennis gets his head stuck in a chair, and nobody ever mentions it again.
+**NARRATOR:** And then on Wednesday, Dennis gets his head stuck in a chair, and nobody ever mentions it again.
 
 **NARRATOR:** You should have noticed that bit. You don't. You're too busy being scared.
 
@@ -489,6 +495,12 @@
 **MUSEUM GUIDE:** Well. That's me out of a job.
 
 **NARRATOR:** It's the most embarrassing thing that has ever happened to anyone. You watch the video every year.
+
+*The next morning. The kitchen. The radio's on.*
+
+**NARRATOR:** The next morning, you're making toast. And you're singing. You don't even notice. It's not very good.
+
+*Your mum stands in the doorway. She reaches over, and turns the radio off.*
 
 ## 13. The loft
 
