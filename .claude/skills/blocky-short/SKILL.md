@@ -10,7 +10,7 @@ Everything is in `blocky/`. Read `blocky/GUIDE.md` first for story shapes, editi
 
 **Jokes:** the owner wants jokes dropped in here and there, in the way the characters talk as well as in what happens (a throwaway aside, a deadpan reply), about one every 10 seconds. Never a joke in the last few seconds before a scare. Reference for delivery: the "secretly training you" videos; measure one once the owner sends a recording.
 
-**Storyteller style** (GUIDE 4c, measured): "you", present tense, short sentences, dry facts, a new shot about every 1.5-2 s, pauses about 0.38 s. `narr2.py` makes a livelier narrator; the owner has not picked one yet.
+**Storyteller style** (GUIDE 4c, measured): "you", present tense, short sentences, dry facts, a new shot about every 1.5-2 s, pauses about 0.38 s. Use `narr3.py` for the narrator (clean voice, one steady volume per sentence, pitch changed gently with PSOLA, soft edges, faint room tone). The owner heard a buzz in `narr2.py`, so never use that vocoder or heavy squashing. Voice not picked yet.
 
 **Talking speed:** the owner found the first clip a little too fast. Everyone now speaks 7% slower (the `*.93` line in `snip_sound.py`); keep that line in every copy. Pauses stay tight. Count about 17 words per 10 seconds.
 
