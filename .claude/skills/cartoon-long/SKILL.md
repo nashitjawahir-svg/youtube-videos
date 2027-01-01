@@ -40,3 +40,10 @@ description: Make the long (10-20 minute) "What if you..." cartoon videos in our
 - From a second story of theirs: set the rule in the first seconds, then show funny loopholes. A nobody in the background keeps turning up. Somebody makes a small promise early, and the last scene keeps it. Clues to the answer sit in plain sight. The big moment is a quiet line between two people, not the action.
 - Tone (owner, 1 Jan 2027): funny and kid-friendly like the reference creator, not heavy. Silly picture jokes all the way through, and only one or two soft moments, each followed by a joke. No grief, no crying scenes dragging on.
 - Starter plan is on (1 Jan 2027, 30,000 credits a month). Library voices and voice design now work. Use `timed.py` for final lines: it puts a real 0.38 s gap after every sentence (Alex runs them together without it).
+
+## Recording a whole script (worked 1 Jan 2027: 264 lines in about 5 minutes)
+1. `record.py script.md <work>`: one clip per line, with the cast and acting notes at the top of the file. Finished lines are kept.
+2. `check.py <work> <lines json>` compares every line with the script. Very short lines often fail only because the checker is bad at them: listen again inside the joined track before paying for a retake.
+3. `join.py <work> script.md` evens the volume and makes `master.wav` and `times.json` (use these times to animate).
+4. `listen.py <full path to work> out.mp4` makes a simple listening copy. Get a yes before animating.
+Backups of the clips are in `longform/voices/respawn/` (sound plus letter timings).

@@ -6,12 +6,12 @@ Owner (1 Jan 2027): narrator is Ryan. Liked all six popular voices and wants the
 | Narrator | **Ryan Kurk** | owner picked him, 1 Jan 2027; clip sent |
 | Museum Guide | Archer | suggested |
 | Waiter | Todd | suggested, as Ryan is now the narrator |
-| Keith, Gary, TV Man | Mark, Jamal and George | suggested |
+| Keith, Gary, TV Man, Dennis | Mark, Echo, Jamal, Sheldon | recorded |
 | Grown-up Jaz (the yell in the garden) | Young Jamal | suggested |
 | Mr Bell, Head Teacher | George, Alex | suggested |
 | Mum | Alice | suggested |
-| Milo | Timmy mrQhZWGbb2k9qWJb5qeA or Sheldon ujcXHLWtGPYXnqBoMBgg | owner picks |
-| Jaz | James yBXjgyIwt8fF3slvxWZi or Echo Sun6GPdivU7N4kTmYtDw | owner picks |
+| Milo | Timmy mrQhZWGbb2k9qWJb5qeA | recorded |
+| Jaz | James yBXjgyIwt8fF3slvxWZi | recorded |
 | Ruby | Caty 54Cze5LrTSyLgbO6Fhlc | suggested |
 | Milly | Cherry Twinkle XJ2fW4ybq7HouelYYGcL | suggested |
 | Little Milo | Teddy Twinkle XjGYkUkzth8BPs29fmcV | suggested |
