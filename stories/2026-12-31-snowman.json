@@ -1,5 +1,4 @@
 {
- "voice": "am_michael",
  "title": "My Snowman Moved Closer Every Night ⛄",
  "description": "I built it at the bottom of the garden. By Wednesday, it was at my window.\n\nI never gave it a face.\n\nHas your snowman ever moved? 👇\n\n#shorts #horrorstories #scarystories #animatedhorror #snowman",
  "tags": [
@@ -547,5 +546,6 @@
    ],
    "after": 1.6
   }
- ]
+ ],
+ "music": 0.35
 }

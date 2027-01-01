@@ -1,7 +1,7 @@
 # How to make and post a Short
 The owner wants 4 public horror Shorts a week (Tue, Thu, Sat, Sun), with no approval step.
 
-**The main character never changes**: the boy with dark hair and a blue striped top. Always draw him with `"hero":1` on `person` (no other shirt/hair), and always narrate with voice `am_michael`, first person. Only the stories change. Side characters may appear but must look clearly different.
+**The main character never changes**: the boy with dark hair and a blue striped top. Always draw him with `"hero":1` on `person` (no other shirt/hair), and always narrate in the boy's own voice (the default, no `[name]`), first person. The owner picked this voice and the `[girl]` voice: never change them. Only the stories change. Side characters may appear but must look clearly different.
 
 1. **Guard.** Metricool `getScheduledPosts` (brand 9447378, Europe/London) for today. If a YouTube post already exists today, pending or published, stop. Also note whether yesterday's post published; report failures.
 2. `git pull`, then `bash maker/setup.sh`.
@@ -34,6 +34,6 @@ Sfx: slam knock creak sting heartbeat beep steps static whoosh ring drip bell en
 View: `set` (room by default, `outside`, `none`), `wall`, `floor`, `dark` 0-1, `red` 0-1, `cam` {zoom,x,y,shake}, `props`.
 Props are in `maker/draw.js` (`P`): door window bed desk monitor lamp poster wardrobe mirror phone panel text table stairs tree car house shadow hand person. All take x, y (floor = 1150), s, rot, alpha, from/to. Numbers can animate: `[from,to,startFrac,endFrac]`.
 Close-up: person with s 2.5, y 1660. New props for one story: `stories/X.js` with `P.name=o=>{...}`.
-Narrator: am_michael always, default speed (do not set `speed`).
+Narrator: the built-in default (`hero` in `maker/audio.py`). Do not set `voice`, `speed` or `cast` in a story. Set `"music": 0.35` for a quiet bed under the voice. Write speech the way a teenager talks, in full natural sentences; one- or two-word lines sound robotic.
 **Cast (the owner asked for this in every video):** start a `say` line with `[name]` to change voice: `[monster]` deep and ominous, `[creepy]` the narrator slowed and lowered for unsettling lines, `[announcer]`/`[badannouncer]` speaker voice, `[intercom]` through a phone or doorbell, `[device]`, `[dad]`, `[mum]`, `[girl]`. Anything a character or monster says must be in its own voice on its own line, never read out by the narrator ("he said, ..."). Let the monster speak at least once, usually the last line; use `[creepy]` on 1-3 lines only. Natural, short speech with contractions.
 **Pacing matters to the owner:** sentences must be clearly separate. The maker pauses after every . ! ? automatically. Write short full sentences with correct punctuation, one idea each, at most one comma; never end a scene mid-sentence. Before posting, check the pauses the maker prints are 0.35 s or more, except after a comma.

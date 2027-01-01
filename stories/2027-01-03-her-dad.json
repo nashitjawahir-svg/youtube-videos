@@ -1,6 +1,5 @@
 {
  "title": "Don't Look At Her Dad After Midnight 🌙",
- "voice": "am_michael",
  "description": "Maya had one rule for the sleepover. Don't look at her dad after midnight.\n\nI should have asked her why.\n\nDid you see it coming? 👇\n\n#shorts #horrorstories #scarystories #animatedhorror #plottwist",
  "tags": [
   "horror story",
@@ -20,7 +19,7 @@
  "scenes": [
   {
    "say": [
-    "[girl] Don't look at my dad after midnight.",
+    "[girl] Whatever you do, don't look at my dad after midnight.",
     "That's what my friend Maya told me."
    ],
    "sfx": [
@@ -203,7 +202,7 @@
   {
    "say": [
     "Maya leaned over.",
-    "[girl] See? That's not my dad."
+    "[girl] See what I mean? That's not my dad."
    ],
    "sfx": [],
    "view": {
@@ -237,8 +236,7 @@
   },
   {
    "say": [
-    "Midnight.",
-    "I was wide awake."
+    "It was midnight, and I was wide awake."
    ],
    "sfx": [
     {
@@ -743,5 +741,6 @@
    },
    "after": 0.7
   }
- ]
+ ],
+ "music": 0.35
 }

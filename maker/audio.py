@@ -53,16 +53,17 @@ def sfx(name):
     raise SystemExit(f'unknown sfx: {name}')
 # The cast. pitch <1 = deeper, band = small speaker, wet = echo, low = extra octave-down layer
 CAST={
- 'hero':dict(),
- 'creepy':dict(speed=.8,pitch=.93,wet=.16),
+ # hero and girl were chosen by the owner from a voice test (1 January 2027): do not change them
+ 'hero':dict(voice='am_fenrir',speed=1.1,pitch=1.17,comp=2.2,air=.25),
+ 'creepy':dict(voice='am_fenrir',speed=.88,pitch=1.04,comp=2,wet=.16),
  'monster':dict(voice='am_onyx',speed=.78,pitch=.76,wet=.3,low=.4,drive=1.8,rumble=.22,color='#ff4b3e',beat=.45),
  'announcer':dict(voice='bf_emma',speed=.92,band=1,wet=.05,color='#ffb84d',beat=.3),
  'badannouncer':dict(voice='bf_emma',speed=.8,pitch=.8,band=1,wet=.2,low=.25,drive=1.5,color='#ff4b3e',beat=.4),
- 'intercom':dict(speed=.86,band=1,wet=.04,color='#9fd0ff',beat=.35),
+ 'intercom':dict(voice='am_fenrir',speed=.95,pitch=1.1,band=1,wet=.04,color='#9fd0ff',beat=.35),
  'device':dict(voice='af_heart',speed=.95,band=1,color='#9fd0ff',beat=.35),
  'quote':dict(voice='am_onyx',speed=.88,wet=.08,color='#ffd23f',beat=.5),  # a character's line in commentary videos
  'dad':dict(voice='bm_george',speed=.95,color='#c8f0a0',beat=.3),
- 'girl':dict(voice='af_sky',speed=.94,color='#ffc46b',beat=.3),
+ 'girl':dict(voice='af_bella',speed=1.04,pitch=1.1,comp=1.5,wet=.03,color='#ffc46b',beat=.3),
  'mum':dict(voice='bf_isabella',speed=.95,color='#f7b8e0',beat=.3),
 }
 for n,o in story.get('cast',{}).items(): CAST[n]={**CAST.get(n,{}),**o}  # a story can add or change voices
