@@ -80,9 +80,38 @@ About 24 cuts, close to one every 2.4 s. Blogs say 25-45 [C]; a scare needs room
 6. **Two truths.** Two people each say "don't trust the other one". Comments pick a side, next Short answers.
 7. **Backwards clue.** The last line makes the first line mean something else, and it loops.
 
-**Checks before we build:** Would it still be fun with the horror taken out? Can you say the twist in one sentence? Are two clues plainly visible on a second watch? Does the rule read with the sound off? If any answer is no, rewrite.
+**Checks before we build:** Does it pass the feeling test in 4b? Would it still be fun with the horror taken out? Can you say the twist in one sentence? Are two clues plainly visible on a second watch? Does the rule read with the sound off? If any answer is no, rewrite.
 
 **Eight kinds of horror, rotated, never the same twice running:** mind, reality, identity, place, behaviour, time, feelings, sudden reveal. At most one jumpscare in four videos.
+
+## 4b. Idea rule from the owner (1 Jan 2027): start with a feeling people know
+Every idea must be something viewers have **felt, done or daydreamed about**, then pushed out of proportion until only animation could show it. Silly is good.
+
+**Formula:** everyday feeling + one impossible rule + it keeps getting bigger + a price or twist.
+
+Seen on the owner's reference channel (two screenshots, views as shown; videos not watched):
+| Title | Views | The feeling underneath |
+|---|---|---|
+| What If Your GRANDMA Had Been Secretly Training You for 10 YEARS... | 47M, 12 days | secretly being special |
+| What If You Could Choose Your SPEED Every Morning? | 28M, 3 weeks | being late |
+| What If You Were the MAFIA BOSS but PRETENDED to Be a NORMAL STUDENT? | 20M, 6 days | wishing people knew who you really are |
+| Everyone Thinks You're WEAK... But You're the STRONGEST Kid in SCHOOL! | 16M, 7 days | being underestimated |
+| What If You Could Understand EVERY Language? | 15M, 2 weeks | wondering if people are talking about you |
+| What If You Earned $1 for Every STEP You Took? | 9.2M, 4 days | wanting easy money |
+| In This City, It's ILLEGAL to DRINK... | 6.1M, 1 day | being told no to something basic |
+
+Patterns visible: "you" in most titles; one idea you get in a second; ordinary places (school, home, bus); the hero looks calm while something absurd happens; a number on the thumbnail; a winning idea is made again with one thing changed (grandma, grandpa, mum). All 12 run 15-23 minutes, so this works long as well as short.
+Take the thinking, never the white-headed character, drawing style, titles or stories.
+
+**Test before scripting:** (1) finish "you know when you..." in one line; if you can't, drop it. (2) Would someone tag a friend? (3) Is the silly version clear from one picture? (4) Does it grow at least three times?
+
+Ideas bank:
+- **On My Way:** lying "I'm on my way" from bed now teleports you there, exactly as you are.
+- **I'll Do It Later:** everything you put off turns up in your room, and it's getting full.
+- **The Wave:** you wave back at someone who wasn't waving at you. So who were they waving at?
+- **Five More Minutes:** snooze really stops time for everyone else. Each time, something has moved.
+- **Shower Arguments:** the comeback you thought of too late gets one more go, and the other person has been practising too.
+- **Read at 21:04:** you can see what they're really doing when they leave you on read.
 
 ## 5. The cast
 | | Look | Who they are | Voice | How they move |
