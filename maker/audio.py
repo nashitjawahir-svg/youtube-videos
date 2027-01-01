@@ -65,6 +65,9 @@ CAST={
  'girl':dict(voice='af_sky',speed=.94,color='#ffc46b',beat=.3),
  'mum':dict(voice='bf_isabella',speed=.95,color='#f7b8e0',beat=.3),
 }
+for n,o in story.get('cast',{}).items(): CAST[n]={**CAST.get(n,{}),**o}  # a story can add or change voices
+def comp(a,ratio):  # even out loud and quiet words, like a close studio mic
+    e=np.sqrt(np.maximum(1e-9,lp(a*a,14))); g=np.clip(e/max(1e-4,np.percentile(e,90)),.08,2)**(1/ratio-1); return a*np.minimum(g,3)
 def speak(text,mode):
     m=CAST[mode]; p=m.get('pitch',1)
     a,sr=k.create(text,voice=m.get('voice',story.get('voice','am_michael')),speed=m.get('speed',story.get('speed',.96))/p,lang='en-us'); assert sr==SR
@@ -79,6 +82,7 @@ def speak(text,mode):
                 ref=o[i:i+hop]; j+=max(range(0,400,8),key=lambda d:float(np.dot(b[j+d:j+d+hop],ref)))
             o[i:i+win]+=b[j:j+win]*w
         a=a+m['low']*o[:n0]
+    if m.get('comp'): a=comp(a,m['comp']); a=a+m.get('air',0)*(a-lp(a,2600)); a=a/np.abs(a).max()
     if m.get('drive'): a=np.tanh(a*m['drive'])
     if m.get('band'): a=lp(a,3000); a=a-lp(a,420); a=np.tanh(a*2.2)
     d=len(a)
