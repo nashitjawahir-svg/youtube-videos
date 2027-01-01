@@ -1,6 +1,6 @@
 # What If You RESPAWNED Every Time You Embarrassed Yourself?
 
-*About 10 minutes. The words in italics are what you see and hear.*
+*The words in italics are what you see and hear.*
 
 ## 1. Eleven times
 
@@ -22,19 +22,95 @@
 
 **NARRATOR:** Twelve. There it is.
 
-**NARRATOR:** Next to you, your best mate Jaz lets out a breath. Like he's been holding it for twelve goes.
+**NARRATOR:** Next to you, your best mate Jaz lets out a breath, like he's been holding it for twelve goes.
 
-## 2. The birthday
+**NARRATOR:** To understand why that matters, you need to see the first time you ever called a teacher Mum. You're four.
 
-**NARRATOR:** This started when you turned thirteen. Seventeen minutes past four, at your party. You opened a present from your nan, said "I love it", and it was the receipt.
+## 2. Four years old
 
-*Click.*
+*Nursery. Paint everywhere. Everything is huge.*
 
-**NARRATOR:** And you were holding the present again. Still wrapped.
+**NARRATOR:** It's your first day. You don't know anyone. You need the blue paint. So you put your hand up, nice and brave.
 
-**NARRATOR:** You didn't panic. In your family, odd things happen at thirteen. Your dad grew a moustache in one weekend. You thought this was yours.
+**LITTLE MILO:** Mummy, can I have the blue?
 
-**NARRATOR:** Jaz turned up that day wearing big gold headphones you'd never seen before. He hugged you for so long that your mum took a photo, and then put the phone away, because he still hadn't stopped.
+**NARRATOR:** The whole room stops. Twenty tiny heads turn round. It's the first time you ever feel it. That hot thing, in your ears.
+
+**NARRATOR:** You decide to live under the table now. That's fine. People live in worse places.
+
+**NARRATOR:** And then, right at the back, a boy you've never met stands on his chair.
+
+**LITTLE JAZ:** MUMMY! CAN I HAVE THE GREEN?
+
+**NARRATOR:** Everyone looks at him instead. He doesn't even like green. He climbs under your table and holds out a hand covered in it.
+
+**LITTLE JAZ:** I'm Jaz. I did it louder.
+
+**NARRATOR:** That's it. That's the whole friendship. For the rest of your life, whenever you do something stupid, Jaz does it louder.
+
+## 3. The summer with a hole in it
+
+**NARRATOR:** Now, you're seven. And there's something funny about being seven. You can't remember the summer.
+
+**NARRATOR:** Everybody else can. Your mum's got a photo of it on the fridge. It's you, in massive gold headphones, hugging Jaz so hard that he's gone purple.
+
+**MILO:** Whose headphones are they?
+
+**MUM:** No idea, love. You turned up in them one morning and you wouldn't take them off. You kept telling me your back hurt.
+
+**MILO:** I was seven.
+
+**MUM:** You asked me for a cup of tea.
+
+**NARRATOR:** You remember one bit. It's the school play. Jaz is a sheep. He's walking to the front of the stage, and from nowhere, you shout:
+
+**LITTLE MILO:** LEFT!
+
+*Jaz steps left. Right behind him, a piece of the stage falls in.*
+
+**NARRATOR:** Nobody ever asked how you knew. You've never asked either. You took the headphones off that night, and Jaz's mum put them in her loft, in a box, with the sheep.
+
+**NARRATOR:** Anyway. It's probably nothing.
+
+## 4. The museum
+
+**NARRATOR:** You're ten. And this is when it gets bad. Because when you turn ten, your brain opens a museum.
+
+*Night. Your bed is in the middle of a huge dark hall. Spotlights switch on, one by one.*
+
+**NARRATOR:** It's only open at three in the morning. Entry is free. You can't leave.
+
+**MUSEUM GUIDE:** Good evening. On your left, we have Waving Back At A Man Who Was Waving At His Dog.
+
+**MILO:** Please. I've got school.
+
+**MUSEUM GUIDE:** In this room, Saying Happy Birthday To The Birthday Cake. And here's a new one. You said "what?" three times, and then you just laughed.
+
+**MILO:** He'd told me his hamster died.
+
+**MUSEUM GUIDE:** He had. We've done it in marble.
+
+**NARRATOR:** Every night, there's a new room. So you start being careful. You stop putting your hand up. You stop dancing. You used to sing in the kitchen, and your mum used to turn the radio off so she could hear you. And one day she notices that the radio's been on for weeks.
+
+**NARRATOR:** By the time you're twelve, the safest thing you can be is quiet.
+
+**NARRATOR:** Jaz still does everything louder. But he can't do it louder if you don't do anything at all.
+
+## 5. Thirteen
+
+**NARRATOR:** Then you turn thirteen. It's your party. It's seventeen minutes past four. You open a present from your nan, you hold it up to the whole room, and you say:
+
+**MILO:** I love it!
+
+**NARRATOR:** It's the receipt.
+
+*The heat in your ears. Then... click.*
+
+**NARRATOR:** And the present's in your hands again. Still wrapped.
+
+**NARRATOR:** You don't panic. In your family, odd things happen at thirteen. Your dad grew a moustache in one weekend. You think, right. This one's mine.
+
+**NARRATOR:** The thing you should be looking at is Jaz. He turned up today in big gold headphones. He hugged you for so long that your mum took a photo, and then put her phone away, because he still hadn't stopped.
 
 **JAZ:** You're so small.
 
@@ -42,9 +118,9 @@
 
 **JAZ:** Yeah. Yeah, you are. Sorry. Is that the cake? I forgot about the cake.
 
-**NARRATOR:** He'd walked past the cake to get to you.
+**NARRATOR:** He'd walked right past the cake to get to you.
 
-## 3. Living with no mistakes
+## 6. Living with no mistakes
 
 **NARRATOR:** So here's your life now.
 
@@ -52,29 +128,41 @@
 
 **NARRATOR:** You push a door that says pull. Click. You pull it, like a gentleman.
 
-**NARRATOR:** The waiter says, enjoy your meal. You say, you too. Click. Enjoy your meal. You too. Click. Enjoy your meal.
+**WAITER:** Enjoy your meal.
+
+**MILO:** You too.
+
+*Click.*
+
+**WAITER:** Enjoy your meal.
+
+**MILO:** You too.
+
+*Click. Click. Click.*
+
+**WAITER:** Enjoy your meal.
 
 **MILO:** I will.
 
-**NARRATOR:** Nineteen goes. Jaz claps. The waiter has no idea why.
+**NARRATOR:** Nineteen goes. Jaz stands up and claps. The waiter has no idea why, but he takes a bow.
 
-**NARRATOR:** By March you're the coolest kid in school. You've never tripped. You've never said the wrong thing. People think you're naturally smooth. You once took forty-four goes to say hi to Ruby Okafor.
+**NARRATOR:** That night, at three in the morning, the museum's gone quiet. Half the rooms are empty. The guide's sitting on a bucket.
 
-**MILO:** Hi.
+**MUSEUM GUIDE:** We've had to let people go.
 
-**RUBY:** Hi.
+**NARRATOR:** You sleep all the way through. You haven't done that since you were nine.
 
-**NARRATOR:** Forty-four.
+**NARRATOR:** By March you're the coolest kid in school. You've never tripped. You've never said the wrong thing. You put your hand up. You sing in the corridor. Somebody from the local paper comes, and they put you on page five. Britain's Smoothest Boy.
 
-**NARRATOR:** And Jaz is always there. Which is nice, because Jaz has got a bit strange.
+**NARRATOR:** And Jaz is always there. Which is nice. Because Jaz has got a bit strange.
 
 **NARRATOR:** He groans when he stands up. He's thirteen.
 
-**NARRATOR:** He picked up a chocolate bar in the shop, looked at the price, and had to have a moment.
+**NARRATOR:** He picks up a chocolate bar in the shop, looks at the price, and has to have a moment.
 
 **JAZ:** Sixty pence. Look at that. Beautiful.
 
-**NARRATOR:** He falls asleep at nine. He told a Year Seven to enjoy his knees while he's got them. And every morning he writes the same name on his hand, in blue pen. Milly.
+**NARRATOR:** He falls asleep at nine. He tells a Year Seven to enjoy his knees while he's got them. And every morning he writes the same name on his hand, in blue pen. Milly.
 
 **MILO:** Who's Milly?
 
@@ -86,11 +174,49 @@
 
 **NARRATOR:** He fancies her.
 
-## 4. The day it broke
+## 7. Ruby
 
-**NARRATOR:** Then one Tuesday, it stops working.
+**NARRATOR:** It takes you forty-four goes to say hi to Ruby Okafor.
 
-**NARRATOR:** You walk out of the head teacher's office. And for no reason at all, your mouth says:
+**MILO:** Hi.
+
+**RUBY:** Hi.
+
+**NARRATOR:** Forty-four.
+
+**NARRATOR:** So you take her to the cinema. Jaz comes too. He sits six rows back, in a hat. And it's perfect. You catch the popcorn. You laugh in the right places. Every time it goes wrong, click, it didn't. That film is two hours long. You've been in there for nine.
+
+**NARRATOR:** And at the end, she looks at you for a while.
+
+**RUBY:** Do you ever mess up?
+
+**MILO:** No.
+
+**RUBY:** I snorted cola out of my nose in the first five minutes. You just passed me a tissue.
+
+**MILO:** Was that wrong?
+
+**RUBY:** No. It was really polite.
+
+**NARRATOR:** She's nice about it. She says you're lovely. She says it's like going out with a hotel.
+
+**NARRATOR:** You wait for the click. But your face isn't red. You didn't get anything wrong. There's nothing to go back and fix.
+
+**NARRATOR:** On the way home, Jaz is quiet. Then he stops, in the middle of the pavement.
+
+**JAZ:** Milo. Which way's my house?
+
+**MILO:** You've lived there since you were born.
+
+**JAZ:** Yeah. I know. I'm joking.
+
+**NARRATOR:** He isn't joking. You point left. He says thanks, and he writes that on his hand too.
+
+## 8. The day it broke
+
+**NARRATOR:** Then, one Tuesday, it stops working.
+
+**NARRATOR:** You're walking out of the head teacher's office. And for no reason at all, your mouth says:
 
 **MILO:** Bye. Love you.
 
@@ -104,17 +230,19 @@
 
 **NARRATOR:** Nothing comes. It happened. It's just a thing that happened now. By break, everyone knows. By lunch, somebody's made a song. It's quite good.
 
-**NARRATOR:** And by Wednesday, a boy called Dennis gets his head stuck in a chair, and nobody ever mentions it again.
+**MUSEUM GUIDE:** We're back, everybody! Get the marble!
+
+**NARRATOR:** And then on Wednesday, a boy called Dennis gets his head stuck in a chair, and nobody ever mentions it again.
 
 **NARRATOR:** You should have noticed that bit. You don't. You're too busy being scared.
 
-**NARRATOR:** Jaz is back on Wednesday. He'd been off sick. You drop your tray in front of the whole canteen.
+**NARRATOR:** Jaz comes back on Wednesday. He'd been off sick. You drop your tray in front of the whole canteen.
 
 *Click.*
 
 **NARRATOR:** Oh, thank goodness. It's working again.
 
-## 5. The soup
+## 9. The soup
 
 **NARRATOR:** That afternoon, the big one goes up on the wall. The talent show. Six hundred people. You're going to sing. Why not? You can't lose.
 
@@ -146,15 +274,15 @@
 
 **NARRATOR:** And that's all he says this time.
 
-**NARRATOR:** You weren't embarrassed. Your face wasn't red. You didn't do anything wrong.
+**NARRATOR:** Your face wasn't red. You weren't embarrassed. You didn't do anything wrong.
 
 **NARRATOR:** That one wasn't yours.
 
 **NARRATOR:** None of them were yours.
 
-## 6. Forty-one
+## 10. Forty-one
 
-*Rain. The bus shelter. Two boys, one bench.*
+*Rain. A bus shelter, at night. Two boys, one bench.*
 
 **MILO:** Take them off.
 
@@ -176,7 +304,7 @@
 
 **NARRATOR:** And all at once it makes sense. The knees. The chocolate. The cake he forgot about.
 
-**JAZ:** I found them in a box in my mum's loft. I put them on, and I thought about the worst thing I ever did. And they clicked. And I was at your party.
+**JAZ:** I found them in my mum's loft, in a box with a sheep costume. I put them on, and I thought about the worst thing I ever did. And they clicked. And I was at your party.
 
 **MILO:** What was the worst thing you ever did?
 
@@ -184,9 +312,11 @@
 
 **MILO:** That's it?
 
-**JAZ:** I filmed it. I thought it was funny, so I posted it. Everyone saw it. You changed schools. You never sang again. And you never talked to me again either. Twenty-eight years, Milo.
+**JAZ:** I always do it louder. That's my job. That night, I didn't get up. I filmed it. I thought it was funny, so I posted it. And everyone saw.
 
 *Rain.*
+
+**JAZ:** You stopped coming out. Then you changed schools. And you never talked to me again. Twenty-eight years, Milo.
 
 **JAZ:** So now, every time your face goes red, I fix it. I can't watch it happen again.
 
@@ -200,7 +330,7 @@
 
 **JAZ:** They take something. Every time I click, I lose a bit of what I remember. First it was phone numbers. Then my house. I can't tell you what my job was. I think there were boats.
 
-**JAZ:** Milly's my daughter. She's seven. I've got the name, and I've got her laugh. That's what's left.
+**JAZ:** Milly's my daughter. She's seven. I've got her name, and I've got her laugh. That's what's left.
 
 **MILO:** Milly.
 
@@ -210,19 +340,57 @@
 
 **NARRATOR:** You think about forty-four goes, to say hi.
 
-## 7. Eleven seconds
+**MILO:** What does it sound like? Her laugh.
+
+**NARRATOR:** And he tries to do it for you. And it's the worst impression you've ever heard. And he's so happy.
+
+## 11. The quiet way
+
+**NARRATOR:** So you make a plan. If you're never embarrassed, he never has to click.
+
+**NARRATOR:** You stop singing in the corridor. You stop putting your hand up. At lunch, you sit in the library, facing the wall. But it turns out you can be embarrassed in a library. You sneeze, and something comes out.
+
+*Click.*
+
+**MILO:** Jaz! I said don't!
+
+**JAZ:** Sorry. Sorry. It's a habit.
+
+**MILO:** Do the laugh.
+
+**JAZ:** What laugh?
+
+*Silence.*
+
+**NARRATOR:** You don't go to school the next day. Or the day after that. Jaz rings the bell, and you don't answer. You're keeping him safe. He texts. You don't text back. You close the curtains.
+
+**NARRATOR:** On the sixth night, the museum opens. But there's nothing new in it. There's only one thing, in the middle of the floor, under a sheet.
+
+**MUSEUM GUIDE:** This is our last piece. It's called The Boy Who Never Messed Up Again.
+
+*He pulls off the sheet. It's your bedroom. Curtains closed. Phone buzzing.*
+
+**NARRATOR:** You stopped coming out. You stopped talking to him.
+
+**NARRATOR:** It's exactly what happened the first time. He's spent everything he had to stop this. And you've just done it anyway, by being careful.
+
+**NARRATOR:** You look at the clock. It's Friday. The talent show's in forty minutes.
+
+**MUSEUM GUIDE:** Off you go, then. We're closed.
+
+## 12. Eleven seconds
 
 *The stage. Lights. Six hundred faces.*
 
-**NARRATOR:** You made him promise not to come. So obviously he's in the third row.
+**NARRATOR:** You text him one thing. Don't come. So obviously, he's in the third row.
 
-**NARRATOR:** You sing. And for a minute, it's actually good.
+**NARRATOR:** You sing. You haven't done it out loud, for real, with no second go, since you were nine. And for a minute, it's actually good.
 
 **NARRATOR:** Then your voice cracks.
 
 *A horrible squeak. Then nothing at all.*
 
-**NARRATOR:** One second. Two seconds. Somebody giggles. Your face goes red. You can feel it in your ears.
+**NARRATOR:** One second. Two seconds. Somebody giggles. There's that hot thing, in your ears.
 
 **NARRATOR:** Three. Four. In the third row, Jaz is crying. And his hand is going up.
 
@@ -242,13 +410,15 @@
 
 **NARRATOR:** Eight. And again, but longer. With a little spin.
 
-**NARRATOR:** Nine. Somebody laughs. And it's funny, it sounds just like the laugh you've been running away from all year. But nobody's throwing it at you. You're the one handing it out.
+**NARRATOR:** Nine. Somebody laughs. And it sounds just like the laugh you've been running away from your whole life. But nobody's throwing it at you. You're the one handing it out.
 
 **NARRATOR:** Ten.
 
-**NARRATOR:** And in the third row, everybody's got their phone up, except one boy. He puts his phone on the floor. He takes off his headphones. And he climbs over two rows of parents, onto the stage, and he dances.
+**NARRATOR:** And all across that hall, everybody's got their phone up, except one boy. He puts his phone on the floor. He takes off his headphones. He climbs over two rows of parents, and up onto the stage.
 
-**NARRATOR:** He dances like somebody's dad.
+**JAZ:** I'M JAZ! I DO IT LOUDER!
+
+**NARRATOR:** And he dances like somebody's dad.
 
 **NARRATOR:** Eleven.
 
@@ -256,15 +426,17 @@
 
 **NARRATOR:** It's the most embarrassing thing that has ever happened to anyone. You watch the video every year.
 
-## 8. The loft
+## 13. The loft
 
 *Sunshine. A garden. Balloons. A paddling pool.*
 
-**NARRATOR:** You're forty-one now. So is Jaz. Again. The other time went the day he took the headphones off. He's got a house, and bad knees, and he works with boats.
+**NARRATOR:** You're forty-one now. So is Jaz. Again. The other time went the moment he took the headphones off. He's got a house, and bad knees, and he works with boats.
 
-**NARRATOR:** It's a birthday party. She's seven. You're getting the spare chairs out of the loft, and she's helping, which means she's opening every box.
+**NARRATOR:** It's a birthday party. She's seven. She laughs exactly like his terrible impression. You're getting the spare chairs out of the loft, and she's helping, which means she's opening every box.
 
-**MILLY:** Uncle Milo? What are these?
+**MILLY:** Uncle Milo? Why is there a sheep?
+
+**NARRATOR:** And under the sheep, they're still there.
 
 *Gold headphones. Dusty. One little light, still on.*
 
@@ -280,7 +452,9 @@
 
 *The music stops.*
 
-**NARRATOR:** He wasn't the first one to go back. You've done this for him. And he's done it for you. Over and over. And every time, whoever went back forgot they ever did.
+**NARRATOR:** The photo on the fridge. The summer you can't remember. The night you shouted left.
+
+**NARRATOR:** He wasn't the first one to go back. You've done this for him, and he's done it for you. Over and over. And every time, whoever went back forgot they ever did.
 
 **NARRATOR:** The last name is yours. There's a little space after it.
 
@@ -296,8 +470,20 @@
 
 **MILLY:** Uncle Milo? What do they do?
 
-*Your hand goes up.*
+*Your hand goes up. Click. Black.*
 
-*Click.*
+*A long silence. Then birds. A school bell. Everything is huge again.*
 
-**END**
+**NARRATOR:** You're standing in a playground. Your shoes do up with Velcro. And there's a small boy in front of you, with green paint on his hands.
+
+**NARRATOR:** And you hug him so hard that he goes purple.
+
+**LITTLE JAZ:** Milo? Why are you crying?
+
+**LITTLE MILO:** No reason, mate.
+
+**NARRATOR:** Your back really hurts.
+
+*A camera flash. The photo from the fridge.*
+
+**END OF PART ONE**

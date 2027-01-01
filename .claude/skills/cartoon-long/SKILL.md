@@ -1,0 +1,18 @@
+---
+name: cartoon-long
+description: Make the long (10-20 minute) "What if you..." cartoon videos in our own 2D style. Use for long story videos, their scripts, frames and characters.
+---
+# Long cartoon videos
+1. Idea: something everyone has felt or daydreamed, blown out of proportion. See `blocky/GUIDE.md` 4b.
+2. Script: `longform/scripts/`. Lines are `**NAME:** words`; what we see is in *italics*. About 2,400 words is 16-17 minutes with pauses. Open mid-action, then go back to childhood. Plant clues early and pay them off late. "You", present tense, short sentences, dry jokes. No "he finds out he has a power" scene. The story must work alone; a part 2 is only an open door.
+3. Frames first: draw about 10 frames, show them, and wait for a yes before voices or animation.
+4. Voices: ElevenLabs, one clearly different voice each. Keys only through the secure form, never in chat.
+5. Nothing is posted until the user has seen that exact video and said yes.
+
+## Drawing
+- `longform/art/lib.js`: cast (`C`), `man(who,x,y,size,options)`, `bubble`, `glow`, `beam`, `vig`. Options: `eye` open/wide/tear/happy/shut/squeeze/half, `mouth`, `brow`, `look`, `arms`, `legs`, `phones`, `red`.
+- `longform/art/scenes.js`: one function per frame. `node draw.cjs 2 f01` draws to `out/`.
+- Look: thick dark outlines, big square heads, big eyes, bright tops, one strong light per scene, dark edges.
+- Ghosted copies of Milo mean a repeated go. The red light on the headphones means a click.
+- Look at every frame: bubbles must not cover faces or words, and headphones go over the hair.
+- Characters are ours. Never copy another channel's.
