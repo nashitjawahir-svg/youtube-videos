@@ -256,6 +256,7 @@ def music(m,n,pos=0):
 ML=dict(fight=.075,fight2=.08,drums=.062,train=.07,sad=.046,warm=.046,funny=.04,magic=.042,rise=.072,dark=.046,hit=.08,hold=.022)
 mu=np.zeros((2,N+R*5))
 for j,(a,b,m) in enumerate(sections('m')):
+    if m=='none':continue
     x=music(m,int((b-a)*R),j);z=x[:,:int((b-a)*R)];x*=ML[m]/(np.sqrt((z**2).mean())+1e-6);p=int(a*R);k=min(x.shape[1],mu.shape[1]-p);mu[:,p:p+k]+=x[:,:k]
 mu=mu[:,:N]
 dm,df,da=duckenv(act,.3),duckenv(act,.17,.03,.2),duckenv(act,.5)
