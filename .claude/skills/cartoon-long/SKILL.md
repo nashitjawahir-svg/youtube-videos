@@ -170,3 +170,5 @@ Lessons:
 - Always run `film/flicker.py` (finds single pictures out of order) and compare about 20 saved pictures with fresh ones, then `film/join.sh`.
 - Redraw hidden cuts with the running wolf after any shift; its legs follow the overall clock.
 - Thumbnail words must never cover a face.
+- **Redrawing after an edit:** keep a copy of the old film folder and its timeline.json, then `node remap.cjs <old film> <old timeline.json> <old pictures> <new pictures>` links every unchanged picture at its new number; `film.cjs shots` draws only the gaps. `join.sh` works out the length itself.
+- **Clear storytelling (owner, 2 Jan 2027):** show learning in steps with DAY 1 / DAY 30 / DAY 365 in the top left corner (never over a face), AGE captions at every jump in time, a narrator line whenever the place or plan changes, big title cards for big moments (THE WOLF KING), and if someone is hurt, have a character say they're okay.
