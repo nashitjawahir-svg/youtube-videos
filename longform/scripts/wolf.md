@@ -1,16 +1,16 @@
 # Your Parents Threw You Away, So WOLVES Made You Their KING
 
-*About 10 minutes. Words in italics are what you see. DAY = Anime look. NIGHT = Movie Night look.*
+*About 20 minutes. Words in italics are what you see. DAY = Anime look. NIGHT = Movie Night look.*
 
 ## 1. Same face (night)
 
-*Straight in. A fist flies at the camera. You slide under it. An arena, packed, ten thousand people, a huge moon. White line down your left eye, glowing.*
+*No intro. A glowing gold fist flies straight at the camera. You slide under it on your knees. The pillar behind you explodes. An arena, ten thousand people, a huge moon. One white line, down through your left eye.*
 
-**YOU:** The boy trying to knock your head off is the strongest fighter in the country.
+**YOU:** In sixty seconds, you're going to be face down on this floor. And the man in the best seat is going to smile about it. That man is your dad.
 
-*He kicks. You block it. The floor cracks in a circle around you.*
+*A kick. You block it. The floor cracks in a circle around you. The camera spins with you.*
 
-**YOU:** He's got the best teachers. He's got the best shoes. He's never lost a fight in his life.
+**YOU:** The boy hitting you is called Ace Vale. Eleven masters. Two hundred fights. He's never lost one.
 
 *You grab his hood. He grabs yours. Both hoods rip off at the same time. Freeze: black-and-white drawing.*
 
@@ -18,21 +18,27 @@
 
 **YOU:** And he's got your face.
 
-*In the best seats, a woman drops her glass.*
+*Glass smashes. In the best seats, a woman's on her feet.*
 
 **MOTHER:** That's not possible. We left him in the *woods*.
 
+*It un-freezes. VALE STRIKE. White flash. You hit the floor. The line on your face flickers, and goes out. Far above, your father smiles.*
+
+**GUARD:** Ten! Nine! Eight!
+
+**YOU:** You've got eight seconds to get up. It took you sixteen years to learn how.
+
 ## 2. The line (night)
 
-*Smash cut. Storm. A mansion on a hill. Two cribs. Gold letters on the wall: VALE.*
+*Smash cut. Storm. The camera dives through the rain, through a window, into a mansion. Two cribs. Gold letters: VALE.*
 
-**YOU:** Sixteen years ago, the richest fighting family in the country had twins. Everybody was very happy for about nine seconds.
+**YOU:** The Vales were the greatest fighting family in the country. They had money, they had trophies, and one night, they had twins. Everybody was very happy for about nine seconds.
 
-*Two babies. The first one's perfect. The second one turns his head. Lightning. A white line, straight down through his left eye.*
+*The first baby's perfect. The second one turns his head. Lightning. A white line, straight down through his left eye.*
 
 **MOTHER:** What's that on his face?
 
-**FATHER:** A mark. My grandfather warned us about it. "The child with the line will bring down the House of Vale."
+**FATHER:** A mark. My grandfather wrote about it. "The child with the line will bring down the House of Vale."
 
 **MOTHER:** He's a baby, Victor.
 
@@ -40,13 +46,13 @@
 
 **YOU:** You'd been alive for nine seconds. You hadn't even done anything yet.
 
-*A black car. Rain. Headlights on trees. Your father puts a basket on the ground. Your mother doesn't get out of the car.*
+*A black car. Headlights on trees. Your father puts a basket in the mud. Your mother's still in the car. Her hand's on the door handle. She doesn't pull it.*
 
 **FATHER:** We had one son. Say it.
 
 **MOTHER:** ...We had one son.
 
-*The car drives off. The red lights get smaller. You stop crying. It's completely quiet.*
+*The red lights get smaller. Then they're gone. You stop crying. It's completely quiet.*
 
 *Then, in the dark: two white eyes. Then ten. Then eighty.*
 
@@ -56,13 +62,11 @@
 
 **DEREK:** *Small* dinner.
 
-*A huge grey wolf steps over the basket. She has a scar. It goes straight down through her left eye.*
+*A huge grey wolf steps over the basket. She's got a scar. It goes straight down through her left eye.*
 
 *She looks at your line. You look at hers. You grab her nose.*
 
 **MUM:** He's mine. Anyone got a problem?
-
-**YOU:** Nobody had a problem.
 
 **DEREK:** What does it *do*?
 
@@ -72,25 +76,39 @@
 
 **COLIN:** Hey.
 
-*Split screen. Left: Ace, in a gold crib, a servant holding a tiny pair of boxing gloves. Right: you, asleep on a wolf, with a beetle on your head.*
+**DEREK:** It won't last the winter.
 
-**YOU:** So one of you got a mansion. And one of you got Derek.
+*Snow starts to fall. Your mum curls round you until you can't see any of you at all.*
 
-## 3. Training (day)
+**MUM:** Watch him.
 
-*Sunrise explodes over the forest. Drums. Fast cuts.*
+## 3. The weakest (day)
 
-**YOU:** Growing up with wolves is lovely, if you like being chased.
+*Sunrise explodes over the forest. Drums. The pack thunders past the camera. Forty wolves. And then, a long way behind, you.*
 
-**MUM:** You've got no claws. You've got no teeth. You've got no fur. So you'd better be *fast*.
+**YOU:** You lasted the winter. You lasted six of them. And in all that time, you never once won a race.
 
-*Age six. You run. A boulder's rolling after you. Derek's pushing it.*
+**YOU:** Here's the problem with being raised by wolves. They've got claws. They've got teeth. They've got four legs and a nose that can smell Thursday. You've got a runny one.
 
-**YOU:** "Derek! That's too big!"
+*Age six. You jump over a river. You don't jump over a river. Splash.*
 
-**DEREK:** It's the small one!
+**PUP:** Why's he so *slow*?
 
-*Split screen. Ace, age six, in a white training room, punching a target. A perfect hit. An old master writes down a number.*
+**DEREK:** He's broken. We don't say it in front of his mum.
+
+**YOU:** You heard that. Your ears weren't great, but they weren't *that* bad.
+
+*Dinner. The pack eats in order of strength. Derek first. You're last. There's one bone left. Colin slides half of his over without looking at you.*
+
+**COLIN:** I'm full.
+
+**YOU:** Colin's never been full in his life.
+
+*Split screen. Left: you, chewing a bone in the snow. Right: a gold dining table, forty chairs, one small boy on his own. Ace.*
+
+**YOU:** A hundred miles away, there was a boy with your face who'd never been hungry. And he'd never had anyone slide him half of anything.
+
+*A white room. Ace punches a target. Perfect. A tall old man writes down a number.*
 
 **MASTER:** Again.
 
@@ -98,147 +116,351 @@
 
 **MASTER:** *Again*.
 
-*Age nine. Blindfolded on a log over a waterfall. Three wolves jump at once. You dodge one. You dodge two. Colin hits you in the face.*
-
-**COLIN:** Sorry! I closed my eyes!
-
-**YOU:** You fell in that river four hundred times. On the four hundred and first, you didn't.
-
-**YOU:** Every wolf taught you one thing.
-
-*Nan, tiny and ancient, walks across dry leaves. No sound at all.*
-
-**NAN:** Silent Step. If they can hear you, you're late.
-
-*She's behind you.*
-
-**NAN:** You're late.
-
-*Derek slams both paws down. The ground ripples. Trees bend.*
-
-**DEREK:** Earth Breaker. Hit the floor like it owes you rabbits.
-
-*You hit the floor. Nothing happens. A leaf falls over.*
-
-**DEREK:** Well, that leaf's finished.
-
-*Colin sits down in front of you, very serious.*
-
-**COLIN:** I'm going to teach you Stick.
-
-**YOU:** "What does it do?"
-
-**COLIN:** You *have* one.
-
-*Your mum on a cliff. She breathes in. The clouds move.*
-
-**MUM:** And the Moon Howl. It's not a noise. It's everyone you love, coming out of your mouth at once. You only get it when you need it.
-
-*You try. It sounds exactly like a kettle.*
-
-**DEREK:** Is he making tea?
-
-*Age twelve. You look into a pool of water. You cover the line with your hand.*
+*Back in the forest. Night's coming. You look into a pool of water. You cover the line with your hand.*
 
 **YOU:** "Why did they leave me?"
 
 **MUM:** I don't know, pup.
 
-**YOU:** "Is it because of this?"
+**YOU:** "Was it because of this?"
 
-*She puts her head next to yours. In the water, two lines. Side by side.*
+*She puts her head next to yours. In the water: two lines, side by side.*
 
-**MUM:** When I got mine, I thought nobody would follow me. Then I noticed something. In the dark, it's the only bit they can see.
+**MUM:** When I got mine, I thought nobody would follow me again. Then I noticed something. In the dark, it's the only bit of me they can see.
 
-## 4. King (night)
+**YOU:** "How did you get it?"
 
-*Winter. Snow in the air. The whole forest goes silent.*
+*The whole forest goes quiet. She looks up at the mountain.*
 
-**YOU:** When you were fifteen, something came down from the mountain.
+**MUM:** Bed.
 
-*A bear. Not a normal one. As big as a house. Trees snap against its legs.*
+## 4. Silent Step (day)
 
-**DEREK:** Nobody move.
+**YOU:** When you were eight, you decided you were done being last. So you went to see the scariest wolf in the pack.
 
-**COLIN:** I've moved a bit.
+*A dark cave. Drums. A shadow with huge ears. It walks into the light. It's NAN. She's tiny. She's about a thousand years old.*
 
-*It swings. Derek goes through a tree. Your mum jumps at it, and it swats her out of the air. She doesn't get up. It lifts its paw over her.*
+**NAN:** Took you long enough.
 
-*Everything slows down. Snow stops in mid-air. Your line starts to glow.*
+**YOU:** "I want to be strong."
 
-**YOU:** You've never been the strongest. You've never been the fastest. But that's your *mum*.
+**NAN:** No, you don't. You want to be *big*. You're never going to be big. Look at you. I've coughed up bigger.
 
-*Silent Step. You're gone. The bear turns. You're on its back. It throws you. You land on your feet, sliding, and your fist comes down.*
+*She walks across a floor of dry leaves. No sound. Nothing. You blink. She's gone.*
+
+**NAN:** Silent Step.
+
+*She's behind you.*
+
+**NAN:** If they can hear you, you're late.
+
+*You try. CRUNCH. A bird laughs at you.*
+
+*Seasons spin. Leaves. Snow. Flowers. CRUNCH. CRUNCH. CRUNCH. Every time, a pine cone hits you on the head.*
+
+**YOU:** You did it every day for a year. You got hit by nine hundred pine cones. You counted them. That's how you learned to count.
+
+*You sit down. You're crying, and trying not to.*
+
+**YOU:** "I can't do it. I'm too heavy. I'm the wrong *shape*."
+
+**NAN:** You're putting your foot down like you're scared the ground won't catch you.
+
+*She sits next to you.*
+
+**NAN:** Somebody dropped you once. I know. But the ground never did. Stop fighting it.
+
+*You shut your eyes. You breathe out. You take a step.*
+
+*Nothing. Not a sound. Another. Another. You start running, over leaves, over branches, over a sleeping Derek. Silence. The whole world's holding its breath.*
+
+*You stop behind Nan.*
+
+**YOU:** "You're late."
+
+*Long pause. Nan doesn't turn round.*
+
+**NAN:** ...I let you have that.
+
+*She's smiling.*
+
+## 5. Earth Breaker (day)
+
+**YOU:** So now nobody could hear you coming. Which was great. But when you got there, you still hit like a moth.
+
+*Age eleven. Derek on a rock. He's enormous. He slams both paws down. The ground ripples like water. Trees bend.*
+
+**DEREK:** Earth Breaker. It's not for you. Go home.
+
+**YOU:** "Teach me."
+
+**DEREK:** You've got *hands*. They're basically wet leaves.
+
+*You don't move. It gets dark. It rains. Morning. You're still standing there.*
+
+**DEREK:** Are you going to be there every day?
+
+**YOU:** "Yes."
+
+**DEREK:** ...Push that.
+
+*A boulder, the size of a car. Derek kicks it. It starts rolling. At you.*
+
+**YOU:** "THAT'S TOO BIG!"
+
+**DEREK:** IT'S THE SMALL ONE!
+
+*Training, two seconds a shot. You carry logs up a hill. You carry Colin up a hill. You punch a tree. You say sorry to the tree. You hit the ground. Nothing. A leaf falls over.*
+
+**DEREK:** Well, that leaf's finished.
+
+**YOU:** Two years. Your hands hurt so much you couldn't hold a bone. And every single morning, when you got there, Derek was already waiting.
+
+*Night. A fire-coloured sunset. Derek's sitting by a small pile of stones. He doesn't know you're there. Silent Step.*
+
+**DEREK:** I know you're there. You breathe like a pig.
+
+*You sit down.*
+
+**YOU:** "Who is it?"
+
+**DEREK:** My brother. He was small, like you. And I told him he'd be fine. I told him I'd always be there.
+
+*He looks up at the mountain.*
+
+**DEREK:** I was late.
+
+**YOU:** And that's when you understood Derek. He'd never thought you were useless. He thought you were *next*.
+
+**DEREK:** It's not about being angry. Anyone can hit when they're angry. Think about who's standing behind you. Then hit the floor so hard that nothing ever gets past you.
+
+*You stand up. You look back. In the valley, the whole pack, asleep in a heap. Your mum. Nan. Colin, holding a stick.*
+
+*You breathe in. Your fist comes down.*
+
+*BOOM. The hill jumps. Every tree loses every leaf. Forty wolves wake up in the air.*
+
+*Silence. Leaves falling, everywhere.*
+
+**DEREK:** ...Bit early in the morning for that.
+
+*He turns away, so you can't see his face.*
+
+## 6. The window (night)
+
+**YOU:** There was one thing left to learn. And you couldn't do it.
+
+*Your mum on a cliff. She breathes in. The clouds move. She howls, and the moon gets brighter.*
+
+**MUM:** The Moon Howl. It's not a noise. It's everyone you love, coming out of your mouth at once.
+
+*You try. It sounds exactly like a kettle.*
+
+**DEREK:** Is he making *tea*?
+
+**MUM:** You're holding something back, pup.
+
+**YOU:** "I'm not."
+
+**YOU:** You were.
+
+*Age fourteen. You, running through the dark. Down the hill. Past the last tree. Lights.*
+
+**YOU:** That night, you did the one thing she'd told you never to do. You went to look at the people.
+
+*A street. A warm window. A mum, a dad, a boy your age. They're having dinner. The dad says something. The boy laughs so much that he drops his fork.*
+
+*You put your hand on the glass.*
+
+**YOU:** You weren't jealous of the food. You just wanted to know what he'd said.
+
+*On the TV behind them: lights, a crowd. A fighter with his hood up. ACE VALE, UNDEFEATED. The camera pushes in on his mouth. It smiles. Same as yours. You don't notice.*
+
+*Wind. You turn round. Your mum's at the end of the street. She's followed you, all the way into the place she's most scared of.*
+
+**MUM:** Do you want to go in?
+
+**YOU:** "...I don't know."
+
+**MUM:** If you ever do, I'll walk you to the door.
+
+**YOU:** You'd wanted her to be angry. That would've been easier.
+
+*And from the mountain behind you: a ROAR. Every window in the street cracks.*
+
+*Your mum's ears go flat. You've never seen her scared before.*
+
+**MUM:** RUN.
+
+## 7. Old Hollow (night)
+
+*Forest. Snow going sideways. Trees snapping like pencils. A BEAR, as big as a house. One eye. Claws like swords.*
+
+**YOU:** His name's Old Hollow. He's the one who gave your mum her scar. He's the one who made Derek late.
+
+*He swings. Three wolves go flying. Derek charges. He goes straight through a tree.*
+
+**DEREK:** KID! NOW! EARTH BREAKER!
+
+*Everybody looks at you. You lift your fist.*
+
+*Close-up: your hand. It's shaking.*
+
+**YOU:** You'd done it a thousand times. You knew exactly how. And you couldn't move.
+
+*The bear sees you. It charges. Your feet don't work. Its paw comes down.*
+
+*Your mum hits you from the side. You roll out of the way. She doesn't.*
+
+*Silence. Snow.*
+
+*The bear sniffs the air. It turns round. It goes back up the mountain. It's in no hurry.*
+
+**YOU:** "Mum? MUM!"
+
+*She's breathing. Just. The pack makes a circle round her. Nobody looks at you. That's worse.*
+
+*You back away. One step. Two. You turn, and you run.*
+
+**YOU:** Your father said you'd bring down your family. He just got the wrong family.
+
+## 8. The bottom (night, then day)
+
+*The old tree. The exact place where the basket was. You're sitting in the same spot, in the rain.*
+
+**YOU:** You sat there for two days. You thought maybe if you waited, somebody would come and take you back.
+
+*Pawsteps. It's Colin. He's soaked. He's got his stick. He puts it down in front of you.*
+
+**COLIN:** You can have it.
+
+**YOU:** "Colin, it's your stick."
+
+**COLIN:** I know.
+
+*He sits down next to you. Rain.*
+
+**COLIN:** I froze too. First time. I've frozen *every* time. You know what your mum said to me? She said, brave isn't not being scared. It's being scared, and facing the right *way*.
+
+**YOU:** "She's hurt because of me."
+
+**COLIN:** She's *awake* because of you. She won't eat till you come home. She's being really annoying about it.
+
+*You look at the stick. You look at the mountain. You stand up.*
+
+*Drums. Slow.*
+
+**YOU:** You weren't going to wait for anybody to come back for you. Ever again.
+
+*TRAINING. The biggest sequence yet. The drums get faster with every cut.*
+
+*You run up a waterfall. You fall. You run up it again.*
+
+*Blindfolded, on a log. Three wolves jump. You dodge one. You dodge two. Colin hits you in the face.*
+
+**COLIN:** Sorry! I closed my eyes!
+
+*Silent Step across a frozen lake. Not one crack. Earth Breaker, and the whole lake jumps into the air. You run through the falling ice.*
+
+**NAN:** AGAIN!
+
+*Derek's big boulder. Not the small one. It rolls at you. You don't move. You stop it with one hand.*
+
+**DEREK:** *That's* the big one.
+
+*Your mum, bandaged, watching from a rock. You run past. For the first time in your life, you're in front of the whole pack. All forty. You look back, and laugh.*
+
+**YOU:** You weren't trying to be a wolf any more. You were too slow for that, and too tall. You'd taken everything they had, and made it *yours*.
+
+## 9. King (night)
+
+*One year later. Winter. The forest goes silent. Trees snap.*
+
+**DEREK:** He's back.
+
+*Old Hollow comes out of the snow. The pack lines up. You walk out in front of them, alone.*
+
+**MUM:** Pup...
+
+**YOU:** "I'm facing the right way."
+
+*Your hand's shaking. You look at it. You make a fist anyway.*
+
+*The bear charges. Silent Step. You're gone. It spins. You're on its back. It throws you into the sky. Above the trees. The moon behind you. Everything slows down. Snow stops in mid-air.*
+
+*Your line starts to glow.*
+
+**YOU:** You thought about who was standing behind you.
 
 **YOU:** "EARTH BREAKER!"
 
-*Black-and-white flash. The whole hillside jumps. The bear's lifted off the ground, lands on its bum, and looks at you. It thinks about its life. It leaves.*
+*Black-and-white flash. The whole hillside jumps. The bear leaves the ground. It lands on its bum. It looks at you. It looks at its paws. It thinks about its life.*
 
-*Silence. Forty wolves staring.*
+*You walk up to it. You put your hand on its nose.*
 
-**COLIN:** That was the *big* one.
+**YOU:** "Go home."
 
-*Your mum gets up. Slowly. She walks over and lies down at your feet. Then Nan. Then all of them. Derek's last.*
+*It goes.*
+
+*Silence. Forty wolves staring. Derek walks over to the little pile of stones, and puts one more on top.*
+
+**DEREK:** There you go, little man. Done.
+
+*Your mum limps over. She lies down at your feet. Then Nan. Then all of them. Derek's last.*
 
 **DEREK:** I want it written down that I loosened it.
 
-*Derek bows. It clearly hurts him.*
-
-**DEREK:** I said you'd never be one of us. I said it a lot. I said it at your *birthday*.
-
-**YOU:** "I remember."
-
-**DEREK:** I was wrong. I'm not saying it twice.
-
 *Somebody puts a crown of bone on your head.*
+
+**DEREK:** I said you wouldn't last the winter. I was wrong. I'm not saying it twice.
 
 **MUM:** Long live the king.
 
-**YOU:** For the first time in your life, you didn't cover the line.
+*Forty howls. You join in. It's still a kettle. Nobody cares.*
 
-**YOU:** And being king was brilliant. You had forty best friends, and the whole forest was yours. It lasted eleven days.
+**YOU:** You were fifteen. You had forty best friends and a whole forest. And for the first time in your life, you didn't cover the line.
 
-## 5. The poster (day)
+**YOU:** It lasted eleven days.
 
-*Chainsaws. A tree smashes down right in front of the camera. Yellow machines, a wall of them. On every door, gold letters: VALE.*
+## 10. The poster (day)
+
+*A tree smashes down right in front of the camera. Chainsaws. Yellow machines, a wall of them. On every door, gold letters: VALE.*
 
 **MUM:** RUN!
 
-*Chase. The camera flies between the wheels. Colin runs back for his stick. You grab him with one hand and the stick with the other.*
+*Chase. The camera flies between the wheels. A digger's claw grabs the ground where you were standing. Colin stops. He's gone back for his stick. You grab him with one hand, and the stick with the other, and slide out under the falling tree.*
 
 **COLIN:** You got the *stick*!
 
-*Everyone's safe, on the ridge. Half the forest's already flat. A piece of paper blows into Derek's face.*
+*The ridge. Everyone's safe. Half the forest's flat. The old tree's still standing, just. A piece of paper blows into Derek's face.*
 
-**DEREK:** "Champions Night. Fight our son, Ace Vale. Beat him, and the Vale family will give you anything you ask for."
+**DEREK:** "Champions Night. Fight our son, Ace Vale. Beat him, and the Vale family will give you *anything you ask for*."
 
 **NAN:** You can *read*?
 
 **DEREK:** I had a phase.
 
-**YOU:** "Anything you ask for."
+**YOU:** You couldn't Earth Breaker a hundred diggers. You couldn't bite a company. But you could win a fight.
 
-*You look at the forest. You look at your pack.*
-
-**YOU:** "So I'll ask for this."
-
-**DEREK:** He's the best fighter in the country. He's got masters.
+**DEREK:** He's got eleven masters.
 
 **YOU:** "I've got you lot."
 
 **DEREK:** That's what I'm *worried* about.
 
-*On the poster, the champion's got his hood up. You can only see his mouth. He's smiling exactly like you do.*
-
-*Your mum sees it. She looks at you. She looks at the poster.*
+*Your mum's looking at the poster. At that mouth. At that smile. She looks at you. She's worked it out.*
 
 **MUM:** Keep your hood up, pup. Please.
 
-**YOU:** She didn't tell you why. Wolves are brilliant at hunting. They're terrible at lying.
+**YOU:** "Why?"
 
-## 6. Nobody (day)
+**MUM:** It's... cold. In cities.
 
-*The city. Glass towers. You, barefoot, hood up, in a queue of giant fighters.*
+**YOU:** Wolves are brilliant at hunting. They're terrible at lying.
+
+## 11. Nobody (day)
+
+*The city. Glass towers. You, barefoot, hood up, in a queue of giants.*
 
 **GUARD:** Name?
 
@@ -250,7 +472,7 @@
 
 **GUARD:** ...I'll put "Nobody."
 
-*A girl behind you's laughing. Pink ponytails, orange jacket, both fists bandaged.*
+*Someone's laughing behind you. Pink ponytails, orange jacket, both fists bandaged.*
 
 **ROXY:** Nobody! I like it. I'm Roxy. I'm going to win this.
 
@@ -258,15 +480,15 @@
 
 **ROXY:** Ooh. I'm going to enjoy you.
 
-*Round one. A man the size of a van charges. You sniff.*
+*Round one. A man the size of a van. He charges. You sniff.*
 
 **YOU:** He had eggs for breakfast. His left knee hurts. And he's scared.
 
 *You step left. He runs out of the arena, through a wall, and into a car park.*
 
-*Round two. A fighter with two sticks. You catch both. You're sad for a second. Colin would love these.*
+*Round two. A woman with two swords. Silent Step. She looks round. You're sitting behind her. She screams, and gives you the swords.*
 
-*Round three. Roxy. Fast, loud, brilliant. Fists everywhere. You end up nose to nose, both out of breath. She slips off the edge. You catch her hand.*
+*Round three. Roxy. Fast, loud, brilliant. Fists everywhere. She's the first one who's hit you all day. You both love it. She slips off the edge. You catch her hand.*
 
 **ROXY:** You could've just let go.
 
@@ -278,41 +500,41 @@
 
 *You don't answer. She doesn't push it. She gives you half her sandwich.*
 
-**ROXY:** You'd better win this, Nobody. I'm not losing to someone who comes *second*.
+**YOU:** Half. Just like Colin.
 
-*Crowd goes mad. High up, behind glass, your father puts his drink down.*
+*High up, behind glass, your father puts his drink down.*
 
 **FATHER:** Who *is* that?
 
-*On the other side of the arena, a door opens. Smoke. Gold light. ACE VALE walks out. The whole place shakes.*
+*The far door opens. Smoke. Gold light. ACE VALE walks out. The whole place shakes.*
 
-**ROXY:** That's Ace. He broke a man's helmet by *looking* at it.
+**ROXY:** That's Ace. He once broke a man's helmet by *looking* at it.
 
-*He points at you.*
+*He walks up to you. Nose to nose. Two hoods.*
 
-**ACE:** Tonight. Try to make it interesting.
+**ACE:** Tonight. Try to make it interesting. It never is.
+
+**YOU:** He didn't say it like he was showing off. He said it like he was lonely.
 
 *The wind changes. You smell him. And your stomach drops.*
 
 **YOU:** He smells like you.
 
-## 7. The truth (night)
+## 12. The truth (night)
 
-*Under the arena. Dark corridor. Huge gold painting: Mother, Father, one son. You stop. You take your hood down. You put your hand next to the painted face.*
+*Under the arena. A long dark corridor. A huge gold painting. Mother, father, one son. You take your hood down. You put your hand next to the painted face.*
 
 **FATHER:** You shouldn't be down here.
 
-*He's behind you. You turn round. The light lands on your line.*
-
-*He goes completely still. A long, long silence.*
+*You turn round. The light lands on your line. He goes completely still.*
 
 **FATHER:** You *died*.
 
 **YOU:** "You didn't check?"
 
-**FATHER:** You don't understand. That mark was going to destroy this family. I had to choose.
+**FATHER:** That mark was going to destroy this family. I had to choose.
 
-**YOU:** Sixteen years. You'd made up a hundred reasons. Maybe they got lost. Maybe there was a fire. Maybe they were still looking for you.
+**YOU:** Sixteen years. You'd made up a hundred reasons. Maybe they got lost. Maybe there was a fire. Maybe they were still out there, looking for you.
 
 **YOU:** It was a *line*.
 
@@ -320,73 +542,109 @@
 
 **FATHER:** He knows he's an only child.
 
-**YOU:** "Did you ever tell him you had a favourite?"
+*Your father's hand's shaking. He puts it in his pocket.*
 
-*Your father's hand's shaking.*
-
-**FATHER:** Name a price. Take the money and go back to wherever you've been.
+**FATHER:** Name a price. Take it, and go back to wherever you've been.
 
 **YOU:** "I've been in the woods. You know where it is. You dropped me off."
 
-*You put your hood back up. You walk past him.*
+*You put your hood up. You walk past him.*
 
-**YOU:** "I'll ask for my prize tonight."
+**FATHER:** You can't beat him. I built him to be *perfect*.
 
-*Corner of the corridor. ACE. He's heard something. Not all of it.*
+**YOU:** "My mum didn't build me. She *stayed*."
+
+*Round the corner. Ace. He's heard something. Not all of it.*
 
 **ACE:** Dad? Who was that?
 
 **FATHER:** Nobody. Finish him *quickly*.
 
-## 8. Brothers (night)
+## 13. Brothers (night)
 
-*Back to the freeze from the start. Two hoods in the air. It un-freezes.*
+*The arena. Full. You on one side. Ace on the other. Roxy in the front row. A bell.*
+
+*ROUND ONE. He's gone before the bell's finished. Punch, block, punch. You go through a pillar. He goes through two. We're back where we started: the fist, the slide, the hoods. Rip.*
 
 *Ten thousand people stop breathing.*
 
-**ACE:** What... is this? Who are you?
+**ACE:** What... is this? Who *are* you?
 
 **YOU:** "Ask them."
 
-*He looks up at his parents. His mother's crying. His father won't look at him.*
+*He looks up. His mother's crying. His father won't look at him.*
 
-**FATHER:** It's a TRICK! FIGHT HIM!
+**FATHER:** It's a TRICK! FINISH HIM!
 
-*Ace's face shuts like a door. He comes at you. Faster than anything you've ever seen.*
-
-*Big sequence. Punch, block, punch. You go through a pillar. He goes through two.*
-
-**ACE:** I trained ten hours a day! I had eleven masters!
-
-**YOU:** "I had Derek!"
-
-*Silent Step. You're gone. Ace spins. Nothing. He shuts his eyes, listens, and catches your fist behind his own head.*
-
-**ACE:** Is that it?
-
-*Close-up: your face. He's actually good. You're grinning. So is he. For one second, it's fun.*
-
-*Then he throws his big one. Gold light down both arms.*
+*Ace's face shuts like a door. Both arms go gold.*
 
 **ACE:** VALE STRIKE!
 
-*Black-and-white flash. You fly the whole length of the arena. Dust. You don't get up. Your line flickers, and goes out.*
+*White flash. You fly the whole length of the arena. Dust. Your line goes out.*
 
 **GUARD:** Ten! Nine! Eight!
 
-**YOU:** He's got everything. Eleven masters. Two parents. What have you got?
+**YOU:** So. Here we are again.
 
-*Flash: your mum's head next to yours in the water. Flash: Nan on the leaves. Flash: Derek, pushing a boulder, pretending not to smile.*
+**GUARD:** Seven! Six!
 
-**MUM:** It's everyone you love, coming out of your mouth at once.
+**YOU:** He's got eleven masters, and a mansion, and your mum and dad. What have you got?
 
-*Silence. Then, far away, outside the city. One howl. Then another. Then forty. One of them sounds a bit like a stick's in its mouth.*
+*Silence. Nan, on the leaves.*
 
-**YOU:** Oh, yeah.
+**NAN:** The ground never dropped you.
 
-*Your hand hits the floor. Your line lights up. So bright that it lights the whole arena.*
+*Derek, by the stones.*
 
-**ROXY:** Get UP, Nobody!
+**DEREK:** Think about who's standing behind you.
+
+*Colin, in the rain.*
+
+**COLIN:** Facing the right way.
+
+**GUARD:** Five! Four!
+
+*Your hand closes. Your line lights up.*
+
+**GUARD:** Three! Tw...
+
+*You're not on the floor. You're not anywhere. The guard looks around.*
+
+*ROUND TWO. Silent Step. Ace spins. Nothing. Left. Nothing. You're behind him.*
+
+**YOU:** "You're late."
+
+*You hit him so hard that his shoes stay where they were. The crowd goes mad.*
+
+**ACE:** Who taught you that?
+
+**YOU:** "My nan!"
+
+*Faster. The camera can't keep up. Gold and white, all over the arena. Ace shuts his eyes, listens, and catches your fist behind his own head.*
+
+*Close-up. He's grinning. So are you. For one second, it's the best game either of you's ever played.*
+
+**ACE:** Nobody's ever got back *up* before.
+
+**YOU:** "You should try it. It's all I do."
+
+*ROUND THREE. He jumps, higher than the lights. Gold pours down off him like a sun.*
+
+**ACE:** VALE STRIKE: FINAL!
+
+*You hit the floor. EARTH BREAKER. The whole arena lifts. The two blasts meet. It's too strong. You're sliding back. One step. Two. Your heels are on the edge.*
+
+**YOU:** It's not enough. Everything they taught you, and it's not enough.
+
+*Then, far away, outside the city. One howl. Then another. Then forty. One of them sounds like it's got a stick in its mouth.*
+
+**YOU:** They'd walked a hundred miles. Into the place they're most scared of. To stand behind you.
+
+**MUM:** You're holding something back, pup.
+
+**YOU:** You were. You'd always been saving a bit. In case your parents came back. In case you'd need it for *them*.
+
+*You look up at the glass. Your mother. Your father. You let it go.*
 
 *You breathe in. The clouds move. The moon comes out.*
 
@@ -396,9 +654,9 @@
 
 **ACE:** ...Okay. That's *cool*.
 
-*He charges, gold. You charge, white. The wolves run with you. Two fists. One light. Total silence. White screen.*
+*You charge, white. He charges, gold. The wolves run with you. Two fists. Silence. White screen.*
 
-*Smoke clears. Ace is on one knee. Your fist's stopped, one inch from his nose.*
+*Smoke. Ace is on one knee. Your fist's stopped, one inch from his nose.*
 
 **ACE:** Why'd you stop?
 
@@ -406,55 +664,55 @@
 
 *You hold out your hand.*
 
-## 9. Sorry (night)
+## 14. Sorry (night)
 
-*Ace looks at your hand. Sweat's running down his face. And so is something else. Make-up. He wipes his right eye.*
+*Ace looks at it. Sweat's running down his face. And so is something else. Make-up. He wipes his right eye.*
 
 *Underneath: a white line. Just like yours. Other side.*
 
 *The crowd gasps. So do you.*
 
-**ACE:** It turned up when I was six. They made me cover it every single morning. They said if anyone saw it, I'd have to *go away*.
+**ACE:** It turned up when I was six. They made me cover it, every single morning. They said if anyone saw it, I'd have to *go away*.
 
-**YOU:** You'd thought he was the lucky one.
+**YOU:** All that time, you thought he was the lucky one.
 
-**YOU:** "They left me in the woods. But at least nobody ever asked me to hide."
+**YOU:** "They left me in the woods. But nobody there ever asked me to hide."
 
-**ACE:** I always thought there was somebody missing. I asked once. Dad moved my bed to a different room.
+**ACE:** I always felt like there was somebody missing. I asked once. Dad moved my bed to a different room.
 
-*You take his hand. You pull him up. Ten thousand people, two brothers, two lines.*
+*He takes your hand. You pull him up. Two brothers. Two lines.*
 
 *Your parents push through the crowd. Your mother gets there first. She falls on her knees.*
 
-**MOTHER:** I think about that car every night. I should've got out. I should have got *out*. I'm so sorry.
+**MOTHER:** I had my hand on the door. That night, in the car. I think about that door every single day. I should've got out. I should have got *out*. I'm so sorry.
 
-*Your father, slower. He looks at two sons. Two lines.*
+*Your father, slower. He looks at two sons. He looks at what's left of his arena. The gold V falls off the wall.*
 
-**FATHER:** The warning said the marked child would bring down our house. So I threw you away. And look at it. I did it *myself*.
+**FATHER:** "The child with the line will bring down the House of Vale." So I threw you away. And look at it. I did it *myself*.
 
-*He takes off the gold Vale ring, and puts it on the floor.*
+*He takes off his gold ring, and puts it on the floor.*
 
-**FATHER:** I was a coward. I don't deserve it, but I'm asking. Forgive us. Come home.
+**FATHER:** I called you a warning. You were a baby. I was a coward. I don't deserve it, but I'm asking. Forgive us. Come home.
 
-*The gates creak. Forty wolves walk into the arena. The crowd moves back very, very fast. Your mum stops beside you. She doesn't growl. She just looks at your mother for a long time.*
-
-**MUM:** You dropped something, sixteen years ago.
+*The gates creak. Forty wolves walk in. The crowd moves back very, very fast. Your mum limps to your side. She looks at your mother for a long time.*
 
 **MOTHER:** Was he cold?
 
 **MUM:** Only the first night.
 
-*Your mother breaks. Your mum thinks about it. Then she leans on her, too, very gently. It nearly knocks her over.*
+*Your mother breaks. Your mum thinks about it. Then she leans on her, very gently. It nearly knocks her over.*
 
-*She looks at you.*
+**YOU:** You'd practised this. In your head, in the dark, for years. All the things you'd shout. And now they're here, and they're just two sad people on a floor.
 
-**MUM:** Thank you.
+**YOU:** "I'm not going to say it's okay. It wasn't. But I don't want to carry it any more. So I'll try. Not today. But I'll try."
 
-**YOU:** You could shout. You could howl the roof off. You've waited your whole life for this. And all you feel is tired, and quite hungry.
+**FATHER:** And... home?
 
-**YOU:** "I'll try to forgive you. It's not going to be today. But I already *am* home."
+*You look at your mum. At Nan. At Derek, who's growling at a hot dog stand.*
 
-**FATHER:** And your prize? Anything you ask.
+**YOU:** "I'm already home."
+
+**FATHER:** Then your prize. Anything you ask.
 
 **YOU:** "The forest. All of it. Forever."
 
@@ -462,7 +720,7 @@
 
 **YOU:** "...And a sofa."
 
-## 10. The pack (day)
+## 15. The pack (day, then night)
 
 *Morning. Gold light. New trees, planted in rows. Your father's digging, in a very expensive suit. Derek's watching him, from a sofa.*
 
@@ -470,7 +728,7 @@
 
 **YOU:** They come every Sunday. Your mother brings food. Your father digs holes. Nobody's said it's all fine. But they keep turning up. And that's the bit they got wrong last time.
 
-*A blindfolded figure on a log over the waterfall. It's Ace. No make-up. Colin hits him in the face.*
+*A blindfolded figure on a log, over the waterfall. It's Ace. No make-up. Colin hits him in the face.*
 
 **COLIN:** Sorry!
 
@@ -478,11 +736,17 @@
 
 *Roxy's arm-wrestling a wolf. She's losing. She's furious.*
 
-**YOU:** Wolves forgive nearly everything. Except people who watch a whole video and don't subscribe. They can smell it. Nan's already behind you.
+*Dinner. The pack eats in order. You're king, so you go first. You take your bone. You walk all the way to the back, to the smallest pup, and slide them half.*
 
-*Night. You and Ace on the cliff. Two lines, glowing. Two sofa cushions.*
+**YOU:** "I'm full."
 
-**ACE:** Dad showed me the old warning. The whole thing. He only ever read the first page.
+**YOU:** You got thrown away by two people. You got picked by forty. Turns out it's not about who you come from. It's about who comes *back*.
+
+**YOU:** Also, wolves can smell if you've watched this far and not subscribed. Nan's already behind you.
+
+*Night. You and Ace on the cliff. Two lines, glowing.*
+
+**ACE:** I found the old warning. The whole thing. Dad only ever read the first page.
 
 *He hands it to you. You turn it round. You turn it round again.*
 
@@ -496,8 +760,8 @@
 
 *And a third one.*
 
-*Cut to: a far-off mountain, covered in snow. Something huge opens its wings. On its back, someone in a hood looks up.*
+*Smash cut. A far-off mountain. On top of it, Old Hollow, lying down, like a pet. Someone in a hood is sitting on his back.*
 
-*One eye. One line. Glowing red.*
+*They look up. One line. Glowing red.*
 
 *Cut to black.*

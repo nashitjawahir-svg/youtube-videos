@@ -125,6 +125,13 @@ def human(KING,HS,MH,MT,MP,pos,sc,yaw,seed):
       return o
   for s in(-1,1):decal(smooth([(s*.022,-.012),(s*.062,.018),(s*.112,.046),(s*.108,.006),(s*.078,-.026),(s*.040,-.030)]))
   decal(smooth([(-.072,-.088),(-.03,-.098),(.02,-.097),(.066,-.078),(.086,-.060),(.072,-.100),(.030,-.130),(-.03,-.128)]),1.03)
+  if KING: # birthmark: a line down through YOUR left eye (Ace has it on the right)
+    def strip(w,l,m):
+        c=[(.060,.125),(.069,.085),(.078,.045),(.088,.005),(.100,-.035),(.112,-.072)];n=len(c)
+        for k in range(n-1):
+            f=lambda q:w*(.25+.75*math.sin(math.pi*(q+.35)/(n-.3)))
+            decal([(c[k][0]-f(k),c[k][1]),(c[k][0]+f(k),c[k][1]),(c[k+1][0]+f(k+1),c[k+1][1]-.001),(c[k+1][0]-f(k+1),c[k+1][1]-.001)],l,m)
+    strip(.0165,1.035,M['skin']);strip(.0068,1.05,EY)
   if HS=='wind':
     L=[]
     for i in range(95):
