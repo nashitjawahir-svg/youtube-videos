@@ -1,7 +1,7 @@
 import json,numpy as np,subprocess
 V='/home/user/youtube-videos/longform/voices/wolf/scenes/';o={}
 def rd(f):return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','12000','-f','f32le','-'],capture_output=True).stdout,'f4')
-for k in range(1,17):
+for k in range(1,20):
     a=rd(V+f'{k}.mp3')
     for i,(s,w,_) in json.load(open(V+f'{k}.cut.json')).items():
         x=a[int(s*12000):int(w*12000)+900]

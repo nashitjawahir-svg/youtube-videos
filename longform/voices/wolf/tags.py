@@ -225,5 +225,12 @@ X='''0 excited, big, daring you to keep watching
 222 out of breath, amazed
 223 serious, heartfelt, clear voice
 224 determined, strong, building
-225 excited, like a fight announcer'''
+225 excited, like a fight announcer
+226 sobbing, heartbroken, crying out loud
+227 kind, steady, reassuring, clear voice
+228 gruff, proud, loud and ceremonial
+229 triumphant, epic, full of pride
+230 angry, outraged, strong
+231 determined, excited, building
+232 stunned, gripping, clear voice'''
 T={int(l.split(' ',1)[0]):'['+l.split(' ',1)[1]+'] ' for l in X.split('\n')}

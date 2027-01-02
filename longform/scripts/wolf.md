@@ -805,3 +805,21 @@
 **YOU:** So you went back, and you started again. Every lesson. Twice as hard.
 
 **YOU:** The rules were simple. Win three fights, and you get Ace.
+
+## 18. Mum knocked out, and the wolf king (owner asked 2 Jan 2027; inside scenes 7 and 9)
+
+**YOU:** "Mum, *please*. I'm sorry. I'm so sorry."
+
+**NAN:** She's breathing. She's only knocked out, pup. She'll wake up.
+
+**DEREK:** Oldest rule in the forest. Whoever beats the bear, leads the pack.
+
+**YOU:** And that's how the boy nobody wanted became the *king* of the wolves.
+
+## 19. Three more clear-up lines (owner said yes, 2 Jan 2027; inside scenes 10 and 15)
+
+**YOU:** Those were your *dad's* machines. He was flattening your home, and he didn't even know you lived there.
+
+**YOU:** Beat Ace, and you could ask for anything. So you'd ask for the *forest*.
+
+**ACE:** There weren't two of us. There were *three*.

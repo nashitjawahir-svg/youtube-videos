@@ -1,6 +1,6 @@
 # peek.sh <out.jpg> <firstshot> <lastshot> [pics per shot=2] [cols=6] : small pictures of each shot
 O=$1;A=$2;B=$3;N=${4:-2};C=${5:-6};cd "$(dirname "$0")";P=/home/user/youtube-videos/build/peek;mkdir -p $P
-F=($(node -e "const fs=require('fs');eval(fs.readFileSync('timing.js','utf8').replace('const TM','var TM'));const n=$N,o=[];for(let i=$A;i<=Math.min($B,TM.shots.length-1);i++){const[a,b]=TM.shots[i];for(let k=0;k<n;k++)o.push(Math.round((a+(b-a)*(n==1?.5:n==2?[.3,.85][k]:(k+.5)/n))*12))}console.log(o.join(' '))"))
+F=($(node -e "const fs=require('fs');eval(fs.readFileSync('timing.js','utf8').replace('const TM','var TM'));const n=$N,o=[];for(let i=$A;i<=Math.min($B,TM.shots.length-1);i++){const[a,b]=TM.shots[i];for(let k=0;k<n;k++)o.push(Math.round((a+(b-a)*(n==1?.5:n==2?[.3,.85][k]:(k+.5)/n))*24))}console.log(o.join(' '))"))
 for k in 0 1 2 3;do M=();for((i=k;i<${#F[@]};i+=4));do M+=(${F[i]});done;[ ${#M[@]} -gt 0 ]&&timeout 115 node film.cjs list $P 640 ${M[@]}& done;wait
 /opt/b3d/v/bin/python - "$O" $C $A $N ${F[@]} <<'Q'
 import sys
