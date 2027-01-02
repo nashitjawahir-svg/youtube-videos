@@ -156,7 +156,7 @@ Everything is in `longform/wolf/film/`. Black figurines with white eyes, anime l
 1. Script with `**NAME:** line` -> record with `full.py` -> `cut.py` -> `mouth.py` (mouths) -> write the shots -> `node times.cjs` (works out all the timing).
 2. Shots: one file a part (`s01.js`...). `S_([2.1,'158',.3],{l:look,s:[[time,sound,volume]],m:music mood,a:background},(t,u)=>{...})`. Numbers are seconds of silence, text is a line number; `'158:0-.5'` is half a line, so one long line can have two or three cameras.
 3. `bash peek.sh out.jpg first last` draws small pictures of every shot on one sheet. Look at every shot before the big run.
-4. Big run: four copies of `node film.cjs shots <folder> 1920 k 4 0 <frames>` in the background, about 75 minutes for 19 minutes of film. Stopping and restarting keeps finished pictures; changes near the end don't touch what comes before.
+4. Big run: four copies of `node film.cjs shots <folder> 1920 k 4 0 <frames>` in the background, 24 pictures a second, about 2.5 hours for 19 minutes of film. Stopping and restarting keeps finished pictures; changes near the end don't touch what comes before.
 5. `sound.py` makes the whole sound: voices, effects, backgrounds, music by mood; everything drops when somebody talks. Real-sounding effects come from `voices/wolf/wolfsfx.py` (ElevenLabs, about 10 credits a second, so very cheap). Animals, crowds, thunder and big hits must be real ones, never made-up tones.
 6. Thumbnail: a scene in `test.js`, then `thumb.py` for the words.
 Lessons:

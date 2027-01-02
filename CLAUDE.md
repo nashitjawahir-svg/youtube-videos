@@ -8,6 +8,7 @@ The owner isn't technical: plain words, short messages, no code talk. London tim
 - Search YouTube for an idea before writing it, and say what's already out there.
 - Long videos: ElevenLabs voices (the key is saved in the environment; never ask for keys in chat). Shorts: free voices only.
 - **Voice style for EVERY long video from now on (owner, 2 Jan 2027): like the wolf king recording.** Narrator = Don, lots of energy, clear full voices even in sad lines, whispering only when the story truly needs it. Animal sounds, crowds and big hits: real-sounding ones from ElevenLabs (`longform/voices/wolf/wolfsfx.py`, about 10 credits a second; owner loved the howls). How: notes in `longform/voices/wolf/tags.py`, recorded with `full.py`, checked with `whisper.py`.
+- Long videos play at 24 pictures a second (owner found 12 "laggy", 2 Jan 2027). Any big story moment must be shown slowly and clearly enough that nobody has to guess what happened.
 - Scene changes use smart hidden cuts (something passes the camera), see `cartoon-long`.
 - Videos are for teens and up: "not made for kids". Keep them funny and family-friendly.
 - Learn the method from other channels; never copy their characters, scripts, titles, jokes or pictures.
