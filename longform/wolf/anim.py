@@ -304,15 +304,15 @@ LS={l[0].name for l in legs}
 mix=lambda a,b,t:V(a)+(V(b)-V(a))*t
 ease=lambda t:1-(1-t)**3
 sm=lambda t:t*t*(3-2*t)
-SH={'anime':[24,16],'cinema':[20,20]}[STY]
+SH={'anime':[24,16],'cinema':[16,18]}[STY]
 def cam_at(f):
     if STY=='anime':
         if f<24:
             t=f/23;u=ease(min(1,t*1.5));p=mix((.10,-2.05,2.30),(.55,-5.3,.42),u);return p,mix((0,-1,2.36),(-.05,0,1.80),u),mix((30,0,0),(25,0,0),u).x,-9*(1-u)-4
         t=(f-24)/15;return mix((5.0,-2.9,.55),(4.0,-3.9,.9),t),mix((.3,-.4,1.35),(-.2,-.5,1.6),t),24,7-4*t
-    if f<20:
-        t=f/19;u=sm(max(0,min(1,(t-.45)/.4)));p=mix((-1.55,-3.0+.35*t,.62),(-.55,-3.7,.75),u);return p,mix((-1.62,-1.2,1.42),(-.1,-.6,2.15),u),30-5*u,-8+12*u
-    t=(f-20)/19;u=sm(t);return mix((.55,-3.3,1.55),(.16,-2.0,2.12),u),mix((-.1,-.9,2.35),(0,-1.0,2.42),u),mix((28,0,0),(38,0,0),u).x,-7+5*u
+    if f<16:
+        t=f/15;u=sm(t);return mix((-1.15,-4.5,.38),(-.35,-3.5,.8),u),mix((-.15,-.5,1.55),(-.05,-.7,1.95),u),24,-9+10*u
+    t=(f-16)/17;u=sm(t);return mix((.55,-3.3,1.55),(.16,-2.0,2.12),u),mix((-.1,-.9,2.35),(0,-1.0,2.42),u),mix((28,0,0),(38,0,0),u).x,-7+5*u
 base={o.name:o.matrix_world.copy() for o,*_ in OBS}
 import mathutils
 N=sum(SH);S.render.image_settings.file_format='PNG'

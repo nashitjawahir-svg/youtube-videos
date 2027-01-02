@@ -40,6 +40,30 @@
 
 **YOU:** Nobody had a problem. That's your mum. She's a wolf. She's never been wrong, and she's never been quiet about it.
 
+**DEREK:** What does it do?
+
+**MUM:** It cries and it falls over.
+
+**DEREK:** So it's Colin.
+
+**COLIN:** Hey.
+
+**YOU:** Lesson one: run. You had two legs. Everyone else had four. Do the maths. Actually don't, you couldn't count.
+
+**YOU:** Lesson two: hide. You were really good at hiding. They forgot you for a whole weekend.
+
+**YOU:** Lesson three: never, ever go near the lights at the bottom of the hill.
+
+**YOU:** "What's down there?"
+
+**MUM:** People.
+
+**YOU:** "What are people?"
+
+*Every wolf looks at you. Then at the floor. Then at a tree.*
+
+**MUM:** ...Ask your nan.
+
 *Fast montage, two seconds each. You, age five, running with the pack, and falling in a river. Age nine, sniffing the air, and walking into a tree. Age twelve, on a cliff under the moon, head back.*
 
 **YOU:** You grew up strong, fast and brave. For a human. For a wolf, you were rubbish. You couldn't smell. You couldn't bite. And then there was your howl.
@@ -51,6 +75,14 @@
 **MUM:** He's trying his best.
 
 **DEREK:** I thought he was making tea.
+
+**YOU:** Derek never liked you. Derek was in charge until there was a real king, and Derek thought the real king was going to be Derek.
+
+*Derek leans right into your face. His teeth are as long as your fingers.*
+
+**DEREK:** One day, pup, this pack's going to need you for something. And you're going to stand there. With your flat little face. And do nothing.
+
+**YOU:** You thought about that every night. Because you were pretty sure he was right.
 
 ## 3. Thumbs (day, then night)
 
@@ -64,9 +96,29 @@
 
 **DEREK:** Seventeen years. He said he'd be ten minutes.
 
+**NAN:** He had lovely shoulders.
+
+**DEREK:** We don't talk about his shoulders, Nan.
+
+*Your mum gives you the last bit of rabbit. You see her ribs. You see her pretend she's already eaten.*
+
+**MUM:** I had loads. Big one. You should've seen it.
+
+**YOU:** Wolves are brilliant at hunting. They're terrible at lying.
+
 *Night. A campsite. One tent, one fire, one big blue box. You and the pack, crawling through the snow.*
 
 **YOU:** So you went to the one place wolves never go. Campers.
+
+**DEREK:** In that box is enough food for the whole pack.
+
+**COLIN:** How do we get in?
+
+**DEREK:** We bite it.
+
+**COLIN:** And if that doesn't work?
+
+**DEREK:** We bite it *again*.
 
 *Derek bites the box. Nothing. Big Susan sits on it. Nothing. Then the trees shake, and a BEAR walks into the firelight.*
 
@@ -94,6 +146,10 @@
 
 **YOU:** You're fifteen. You can open a lid. And that's all it took.
 
+*You look at your mum. She's got a sausage in her mouth and she's crying.*
+
+**MUM:** It's smoke.
+
 ## 4. Being king (day)
 
 *Music kicks in. Cuts get faster.*
@@ -120,15 +176,31 @@
 
 **YOU:** Four hours. On a stick.
 
+**YOU:** Then Nan wanted a door.
+
+**YOU:** "Nan, you live in a cave."
+
+**NAN:** And I'd like to *close* it.
+
+**YOU:** Then Big Susan asked if she could marry a log. You said you'd think about it. She'd already sent the invitations.
+
 *Your mum licks your whole face in front of everyone.*
 
 **YOU:** "Mum. I'm the king."
 
 **MUM:** You're the king of having mud on your face.
 
+*Night falls. The pack's asleep in a heap, with you in the middle. Derek sits down next to you. He doesn't look at you.*
+
+**DEREK:** I was wrong about you.
+
+**YOU:** "What?"
+
+**DEREK:** I'm not saying it twice.
+
 **YOU:** Still, you wouldn't swap it. You had the best family in the world, and the whole forest was yours.
 
-*The ground shakes. Birds explode out of the trees.*
+*Morning. The ground shakes. Birds explode out of the trees.*
 
 **YOU:** And that's when the forest started falling over.
 
@@ -154,6 +226,8 @@
 
 *The driver runs for it. He's dropped a poster. You can't read. Nan can't read. Everyone looks at Derek.*
 
+**NAN:** Is it a menu?
+
 **DEREK:** What? I had a phase. "Forest to be cleared. Wednesday, eight o'clock. By order of Mayor Hunt."
 
 **YOU:** Five days. There are forty of you and a whole town of them. Somebody has to get inside and stop that mayor.
@@ -162,11 +236,29 @@
 
 **YOU:** Oh, no.
 
+**MUM:** You'll need to walk like them. Talk like them. Smell like them.
+
+**DEREK:** What do they smell like?
+
+**NAN:** Worry.
+
+**MUM:** And whatever happens, whatever they give you... don't eat anything from a *bag*.
+
 ## 6. School (day)
 
 *Smash cut. School gates. Bell screaming. Six hundred kids. You, in a blazer from a lost property box, crown in your bag.*
 
 **YOU:** The plan is simple. Mayor Hunt has a daughter. She's in Year Eleven. Get to her, get to him. Just act normal.
+
+**MR PRICE:** Name?
+
+**YOU:** You don't have a name. You've got a growl. You can't read, either. So you point at a sign on the wall.
+
+**MR PRICE:** Fire... Exit? Is that French?
+
+**YOU:** "Yes."
+
+**MR PRICE:** Welcome to Hillside, Fire.
 
 *Dinner hall. A dinner lady reaches for your plate.*
 
@@ -182,6 +274,12 @@
 
 **YOU:** "Deer, mostly."
 
+*Maths. The teacher asks what you get if you've got forty and you take away one.*
+
+**YOU:** "Who did we lose?"
+
+*Nobody laughs. It gets a bit deep.*
+
 *Corridor. A huge lad, TYLER, steps in front of you. Crowd goes quiet.*
 
 **TYLER:** You're in my seat, weirdo.
@@ -196,6 +294,14 @@
 
 **YOU:** Found her.
 
+**ROXY:** Why've you got leaves in your hair?
+
+**YOU:** "Why haven't you?"
+
+*She thinks about that. She picks up a leaf and puts it in her hair.*
+
+**ROXY:** Are you coming to lunch or what, Fire?
+
 ## 7. Chips (day, then night)
 
 **YOU:** You only needed to be friends with her until Wednesday. That was the whole plan.
@@ -206,11 +312,19 @@
 
 *You eat one. The world goes slow. Your pupils would get bigger, if you had any.*
 
+**YOU:** Your mum only had one rule. They were in a bag.
+
 **YOU:** Sixteen years. Sixteen years of cold rabbit. And *these* were just down the road.
 
 *Roxy's sofa. A blanket. Warm light. You fall asleep sitting up.*
 
 **YOU:** You'd never slept without one eye open before. It turns out it's really good.
+
+**ROXY:** My dad never sleeps. He just stands at the window. He says it's work.
+
+**YOU:** "What's he looking at?"
+
+**ROXY:** Nothing. Trees.
 
 *Pull back through the window, across the garden, into the dark. Two white eyes. Derek. He's seen everything.*
 
@@ -223,6 +337,12 @@
 **DEREK:** He's got one of their blankets. He's got one of their friends. He's forgotten whose side he's on.
 
 **YOU:** "I haven't."
+
+**DEREK:** What day is it?
+
+**YOU:** "It's... Monday."
+
+**DEREK:** It's *Tuesday*. They come tomorrow. And you were asleep. On a *cushion*.
 
 **DEREK:** Then howl.
 
@@ -256,11 +376,17 @@
 
 *Push in on your face. Push in on his. He opens a drawer. Inside: a crown. Made of bone. Just like yours.*
 
+**YOU:** Seventeen years ago, the greatest wolf king who ever lived walked down a hill to find some food.
+
 **YOU:** The greatest wolf king who ever lived... was a bloke.
 
 **MAYOR HUNT:** I was left out there too. Same tree, I think. I'd been king for twelve years. Then one night I came down here to find them some food. And somebody gave me chips.
 
 **YOU:** "You left them for *chips*?"
+
+**MAYOR HUNT:** I was only going to have one.
+
+**YOU:** You want to shout at him. But there's ketchup on your sleeve.
 
 **MAYOR HUNT:** They had *vinegar* on.
 
@@ -288,11 +414,31 @@
 
 **YOU:** You're not charging at the town. You're trying to get in front before anyone gets hurt.
 
+**YOU:** "Derek! STOP!"
+
+**DEREK:** Is that an order, or a *cushion* talking?
+
+**YOU:** "The old king's alive! He's in there! He's the mayor!"
+
+*Derek stops so fast that eleven wolves crash into the back of him.*
+
+**DEREK:** ...Does he still have the shoulders?
+
+*Behind him, nine engines roar. The diggers aren't stopping.*
+
+**YOU:** "Shoulders later! DIGGERS!"
+
 *Big sequence. Ten seconds of pure action. You jump digger to digger. Key. Key. Key. Roxy, on a bike, throws you a torch. Mr Price gets licked by Big Susan. Colin has a new stick. It's a traffic cone.*
 
 **ROXY:** You didn't tell me you were a KING!
 
 **YOU:** "You didn't ask!"
+
+**ROXY:** Is that your MUM?
+
+**MUM:** Is that your *friend*? She's very thin. Does she want a rabbit?
+
+**YOU:** "MUM. NOT NOW."
 
 *Last digger. Brakes gone. It's rolling straight at your mum. You're on the roof. No key left to pull. Derek's too far. You're too far.*
 
@@ -310,6 +456,12 @@
 
 **MAYOR HUNT:** ...There was a queue.
 
+**DEREK:** I kept your spot warm.
+
+**MAYOR HUNT:** For seventeen years?
+
+**DEREK:** I got up *twice*.
+
 *Long, long pause. Derek's chin wobbles. Derek leans on him so hard that they both fall over.*
 
 ## 10. The new rules (day)
@@ -325,6 +477,8 @@
 **MR PRICE:** He's... doing very well. He did bite a printer.
 
 **MUM:** Was it looking at him?
+
+**MR PRICE:** And he's captain of cross country. We do have to ask him to use his legs. Just the two.
 
 **YOU:** The pack forgave everybody. Wolves are like that. They only hate two things: diggers, and people who watch a whole video without subscribing. They can smell it. Derek's already on his way.
 

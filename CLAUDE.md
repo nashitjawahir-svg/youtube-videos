@@ -22,5 +22,5 @@ The owner isn't technical: plain words, short messages, no code talk. London tim
 ## Where things are (2 Jan 2027)
 - LIVE: "What If You Were the Only Person on Earth With ZERO Lies?" https://www.youtube.com/watch?v=5ZlFdfusoIk (17 min). First night: 699 impressions, 2.0% click-through, 32 views, 2:57 average watch.
 - Live thumbnail is the owner's own: smug boy in a courtroom, everyone else with long lying noses. Great idea, readable in half a second. Aim for that: one visual joke, few words.
-- NEXT long video: owner is choosing between: faked being sick and couldn't stop (recommended), laughing is illegal, the scam email was real, kids in charge. Suggested about 10 minutes, not 17.
+- NEXT long video: "What If You Were Raised by WOLVES and Became Their KING?" Script draft in longform/scripts/wolf.md, waiting for the owner's yes before recording. Art style chosen by the owner 2 Jan 2027: day scenes = Anime look, night scenes = Movie Night look (longform/wolf/scene.py styles anime and cinema).
 - Paused: respawn story (script and voices made), being late is illegal (script made).
