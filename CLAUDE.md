@@ -1,0 +1,26 @@
+# How we work on this channel (read first)
+The owner isn't technical: plain words, short messages, no code talk. London time.
+
+## Rules the owner set
+- **Show the finished video AND thumbnail first. Post or book nothing until the owner has seen that exact version and said yes.**
+- Stop when told to stop.
+- Show the script before recording voices.
+- Search YouTube for an idea before writing it, and say what's already out there.
+- Long videos: ElevenLabs voices (the key is saved in the environment; never ask for keys in chat). Shorts: free voices only.
+- Videos are for teens and up: "not made for kids". Keep them funny and family-friendly.
+- Learn the method from other channels; never copy their characters, scripts, titles, jokes or pictures.
+- This repo is public: no personal details, no photos or footage we don't own.
+- Save new techniques into the skills.
+
+## Which skill
+- `video-ideas`: ideas bank and how the stories go. `cartoon-long`: writing, recording, animating and thumbnails for long videos. `blocky-short`: Shorts. `yt-package`: title and thumbnail check.
+
+## Posting
+- Through the Metricool connector (brand 9447378, Europe/London). Put the video (under 100 MB) and thumbnail on the `media` branch, use the raw.githubusercontent.com links with the commit id, and book at least 20 minutes ahead. Check afterwards that it says PUBLISHED, and never rebook without checking nothing went live.
+- Shorts plan: 4 a week, Tue/Thu/Sat/Sun 6pm. Paused by the owner on 1 Jan 2027, apart from the snowman Short already booked for Sat 2 Jan 6pm.
+
+## Where things are (2 Jan 2027)
+- LIVE: "What If You Were the Only Person on Earth With ZERO Lies?" https://www.youtube.com/watch?v=5ZlFdfusoIk (17 min). First night: 699 impressions, 2.0% click-through, 32 views, 2:57 average watch.
+- Live thumbnail is the owner's own: smug boy in a courtroom, everyone else with long lying noses. Great idea, readable in half a second. Aim for that: one visual joke, few words.
+- NEXT long video: owner is choosing between: faked being sick and couldn't stop (recommended), laughing is illegal, the scam email was real, kids in charge. Suggested about 10 minutes, not 17.
+- Paused: respawn story (script and voices made), being late is illegal (script made).

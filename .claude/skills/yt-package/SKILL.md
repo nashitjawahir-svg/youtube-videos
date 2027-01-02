@@ -11,4 +11,4 @@ Adapted from github.com/Jakeschincariol/youtube-agent-skill (MIT, see LICENSE).
 3. Ignore "no-number". It suits tutorials, not horror stories. Never invent a number.
 4. The title must be true to the video and must not give away the ending.
 
-Do not ask the owner to approve the choice; they asked for posting without approval.
+Show the owner the title and thumbnail, and wait for a yes before posting.
