@@ -7,6 +7,8 @@ The owner isn't technical: plain words, short messages, no code talk. London tim
 - Show the script before recording voices.
 - Search YouTube for an idea before writing it, and say what's already out there.
 - Long videos: ElevenLabs voices (the key is saved in the environment; never ask for keys in chat). Shorts: free voices only.
+- **Voice style for EVERY long video from now on (owner, 2 Jan 2027): like the wolf king recording.** Narrator = Don, lots of energy, clear full voices even in sad lines, whispering only when the story truly needs it. How: notes in `longform/voices/wolf/tags.py`, recorded with `full.py`, checked with `whisper.py`.
+- Scene changes use smart hidden cuts (something passes the camera), see `cartoon-long`.
 - Videos are for teens and up: "not made for kids". Keep them funny and family-friendly.
 - Learn the method from other channels; never copy their characters, scripts, titles, jokes or pictures.
 - This repo is public: no personal details, no photos or footage we don't own.
@@ -22,5 +24,5 @@ The owner isn't technical: plain words, short messages, no code talk. London tim
 ## Where things are (2 Jan 2027)
 - LIVE: "What If You Were the Only Person on Earth With ZERO Lies?" https://www.youtube.com/watch?v=5ZlFdfusoIk (17 min). First night: 699 impressions, 2.0% click-through, 32 views, 2:57 average watch.
 - Live thumbnail is the owner's own: smug boy in a courtroom, everyone else with long lying noses. Great idea, readable in half a second. Aim for that: one visual joke, few words.
-- NEXT long video (owner's plot, 2 Jan 2027): twins; parents throw YOU away over a birthmark line through your left eye; wolves raise you, you become their king; fight your strong twin Ace; parents ask forgiveness. Script draft in longform/scripts/wolf.md, script approved by the owner 2 Jan 2027; voices in progress, see longform/scripts/wolf-voices.md; the listening copy needs a yes before animating. Art style chosen by the owner 2 Jan 2027: day scenes = Anime look, night scenes = Movie Night look (longform/wolf/scene.py styles anime and cinema).
+- NEXT long video (owner's plot, 2 Jan 2027): twins; parents throw YOU away over a birthmark line through your left eye; wolves raise you, you become their king; fight your strong twin Ace; parents ask forgiveness. Script draft in longform/scripts/wolf.md, script approved by the owner 2 Jan 2027; voices approved by the owner 2 Jan 2027 ("its perfect"); animating in longform/wolf/film. Art style chosen by the owner 2 Jan 2027: day scenes = Anime look, night scenes = Movie Night look (longform/wolf/scene.py styles anime and cinema).
 - Paused: respawn story (script and voices made), being late is illegal (script made).
