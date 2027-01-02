@@ -138,3 +138,8 @@ Everyone is a solid black figurine with plain white glowing eyes and a white mou
 - People run towards -y, so the ground, trees, rocks and sparks must move towards +y. The owner spotted them going backwards once. Always check direction in a side shot.
 - In side shots remove trees between the camera and the hero, and keep big wolves from covering him.
 - Main character has a line down through his left eye; twin Ace has it on the right.
+
+## Smart cuts (owner's request, 2 Jan 2027)
+Whenever we change place, time or age, hide the join. Something passes right across the lens, covers the whole screen for the join, and the new scene is behind it, still moving the same way at the same speed. Both sides must be fully covered at the join. The thing passing must face the way it's moving.
+Ways to do it, don't use the same one twice in a row: tree trunk, running wolf, cloak swish, falling tree, smoke or snow burst, diving into an eye and out of another, moon becoming an arena light, a fist filling the screen, splash of water, jump down and land a year older, door or poster, lightning flash.
+Use them for scene changes and big moments (about 1 or 2 a scene). Inside fights and jokes, keep plain fast cuts so it stays punchy. Working examples: the wolf and trunk in `longform/wolf/mkexport.py` ("hidden cut").

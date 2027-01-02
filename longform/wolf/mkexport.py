@@ -65,6 +65,15 @@ WV=[((-1.85,.05,.02),13,1.14,0),((1.92,-.05,-.02),-15,1.18,1),((2.95,2.1,.05),-1
 R("N=90\nfor j in range(N+1):\n    for i in range(N+1):x=(i/N-.5)*44;y=-9+j/N*46;","N=90;NJ=170\nfor j in range(NJ+1):\n    for i in range(N+1):x=(i/N-.5)*44;y=-48+j/NJ*86;")
 R("noise.noise(V((x*.35,y*.35,0)))*.32+noise.noise(V((x*1.4,y*1.4,3)))*.07","(noise.noise(V((x*.35,y*.35,0)))*.32+noise.noise(V((x*1.4,y*1.4,3)))*.07)*(.3+.7*min(1,abs(x)/4.5))")
 R("for j in range(N):\n    for i in range(N):a=j*(N+1)+i;","for j in range(NJ):\n    for i in range(N):a=j*(N+1)+i;")
+i=s.index("disc(8.0,42,1.0,12.5")
+s=s[:i]+'''# big trunk used only for hidden cuts: it slides past the lens and covers the join
+random.seed(77);v=[];f=[];n=40
+for j in range(13):
+    for i in range(n):a=2*math.pi*i/n;r=1+.10*(i%3==0)+.05*noise.noise(V((i*.9,j*.8,0)))+R(-.02,.02);v.append(V((math.cos(a)*r,math.sin(a)*r,-3+j*.5)))
+for j in range(12):
+    for i in range(n):a=j*n+i;b=j*n+(i+1)%n;f.append((a,b,b+n,a+n))
+mesh('wipe',v,f,mat('bark','#24123c' if STY=='anime' else '#3a6272',.95,bump=.6),smooth=False,inkw=0)
+'''+s[i:]
 i=s.index("S.render.engine='CYCLES'")
 m=open('mkanim.py').read();a=m.index("mix=lambda a,b,t");b=m.index("base={o.name",a)
 s=s[:i]+m[a:b].replace("(5.0,-2.9,.55),(4.0,-3.9,.9)","(4.9,-3.0,1.25),(3.9,-4.1,1.05)").replace("(.3,-.4,1.35),(-.2,-.5,1.6)","(.2,-.5,1.55),(-.1,-.6,1.65)")+"SH={'anime':[24,16],'cinema':[16,18]}[STY]\n"+r"""
@@ -85,7 +94,7 @@ for f in range(sum(SH)):
     T=f/12;L=[];SIDE=STY=='anime' and f>=24
     for o,g,n,k in OBS:
         gi=GI[o.name];q=GEO[gi]
-        if n=='sky':continue
+        if n in('sky','wipe'):continue
         if g[0]=='h':
             hn=int(g[1]);off=(0,3,6)[hn];pk=(f+off)%8
             if n in MOVE and not(n=='h1' and hn==0) and k!=pk:continue
@@ -107,6 +116,17 @@ for f in range(sum(SH)):
         else:L.append([gi,q['m'],fl(I4)])
     p,t,ln,ro=cam_at(f);sh=V((noise.noise(V((T*6,0,1))),noise.noise(V((T*6,5,1))),noise.noise(V((T*6,9,1)))))*.07
     c=p+sh;cm=Matrix.Translation(c)@((t+sh*.5-c).to_track_quat('-Z','Y').to_matrix()@Matrix.Rotation(math.radians(ro),3,'Z')).to_4x4()
+    half=18/ln
+    # hidden cut 1: a black wolf runs right across the lens at the end of day shot 1 and the start of day shot 2
+    if STY=='anime' and 20<=f<28:
+        u=(f-23.5)/4;dp=.95
+        for o,g,n,k in OBS:
+            if g=='W' and k==f%8:q=GEO[GI[o.name]];L.append([GI[o.name],'wolfd' if q['m']=='wolf' else q['m'],fl(cm@Matrix.Translation((u*3.9,-1.72,-dp-.42))@Matrix.Rotation(math.radians(90),4,'Y')@Matrix.Rotation(math.radians(-90),4,'X')@Matrix.Scale(2.05,4))])
+    # hidden cut 2: a tree trunk passes the lens, day on one side, night on the other
+    w=(f-39.5) if STY=='anime' else (f+.5)
+    if (STY=='anime' and f>=35) or (STY=='cinema' and f<5):
+        for o,g,n,k in OBS:
+            if n=='wipe':rd=half*1.75;L.append([GI[o.name],'bark',fl(cm@Matrix.Translation((w/4.2*half*3.3,0,-1.0-rd*.55))@Matrix.Rotation(math.radians(-86),4,'X')@Matrix.Rotation(w*.10,4,'Z')@Matrix.Scale(rd,4))])
     FR.append(dict(cam=fl(cm),lens=ln,focus=(t-p).length,o=L))
 open(OUT+'/%s.bin'%STY,'wb').write(BUF)
 json.dump(dict(sty=STY,pal=PAL,mats=MATS,geo=GEO,frames=FR,top=list(top)),open(OUT+'/%s.json'%STY,'w'))
