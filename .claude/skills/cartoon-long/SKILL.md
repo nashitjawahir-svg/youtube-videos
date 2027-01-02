@@ -118,3 +118,16 @@ Owner: cartoony 3D, not too much, NOT like the Blender horror video. Reference: 
 - One yellow sign with 1-2 words. Keep the bottom-right corner free of text for the time stamp. Keep all text inside the frame.
 - Take only the method from reference thumbnails; never copy another creator's character, scene or wording.
 - Look at it at 250 px wide before sending. Show the owner first; never swap a live thumbnail without a yes.
+
+## Pace and camera (owner's feedback, 2 Jan 2027: the lies video started flat, mellowed out, and looked too kiddy)
+Measured from the owner's reference (a "secret lair school trip" video by What If Hours). Use the method, never its story, characters or yellow hoodie:
+- A cut about every 2 seconds in the first 45 seconds. No shot sits still: slow push-in, sideways slide, or a fast fly-through.
+- 0-3 s one huge exciting picture. By 4 s we're with the characters and someone's causing trouble. By 15 s the first hit. By 20 s the big reveal.
+- Hits: freeze for 1-2 frames as a black-and-white drawing with speed lines, then a hard push.
+- Change of place = fast fly-through with motion blur, not a fade.
+- Something close to the camera in most shots (a seat, a shoulder, a tree). Low camera for power. Big crowd shots for scale.
+- Spoken lines also appear in speech bubbles, typed out word by word.
+- Fix the middle: a new problem, place or reveal at least every 45 seconds.
+
+## Characters from 2 Jan 2027
+Everyone is a solid black figurine with plain white glowing eyes and a white mouth. Tell them apart by hair, hat or beard, clothes, colour, height and build. Older, taller proportions, not toddler-sized. Main character: spiky brown hair, blue hoodie, NO yellow hoodie (that's another channel's character). Scene and five test looks: `longform/wolf/scene.py` + `post.py` (Blender, `/opt/b3d/v/bin/python`).
