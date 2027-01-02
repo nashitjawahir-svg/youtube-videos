@@ -39,6 +39,9 @@ def mat(name,c,rough=.6,rim=.0,bump=0,rimc=None):
             g=N('ShaderNodeMath');g.operation='GREATER_THAN';g.inputs[1].default_value=.80;L(k,g.inputs[0]);k=g.outputs[0]
         e=N('ShaderNodeEmission');e.inputs[0].default_value=h2(rimc or PAL['rim'][0]);mu=N('ShaderNodeMath');mu.operation='MULTIPLY';mu.inputs[1].default_value=rim;L(k,mu.inputs[0]);L(mu.outputs[0],e.inputs[1])
         a=N('ShaderNodeAddShader');L(sh,a.inputs[0]);L(e.outputs[0],a.inputs[1]);sh=a.outputs[0]
+    if PAL['fog']:
+        cdn=N('ShaderNodeCameraData');q=N('ShaderNodeMapRange');q.inputs['From Min'].default_value=5;q.inputs['From Max'].default_value=5+.9/PAL['fog']*(1 if STY=='cinema' else .5);q.inputs['To Max'].default_value=.88;q.interpolation_type='SMOOTHSTEP' if STY=='paint' else 'LINEAR';L(cdn.outputs['View Distance'],q.inputs[0])
+        e=N('ShaderNodeEmission');e.inputs[0].default_value=h2(PAL['sky1']);e.inputs[1].default_value=.55;x=N('ShaderNodeMixShader');L(q.outputs[0],x.inputs[0]);L(sh,x.inputs[1]);L(e.outputs[0],x.inputs[2]);sh=x.outputs[0]
     L(sh,o.inputs[0]);return m
 INK=bpy.data.materials.new('ink');n,o=nt(INK);t=n.nodes.new('ShaderNodeBsdfTransparent');e=n.nodes.new('ShaderNodeEmission');e.inputs[0].default_value=(.004,.002,.012,1);g=n.nodes.new('ShaderNodeNewGeometry');x=n.nodes.new('ShaderNodeMixShader');lp=n.nodes.new('ShaderNodeLightPath');mx=n.nodes.new('ShaderNodeMath');mx.operation='MAXIMUM';iv=n.nodes.new('ShaderNodeMath');iv.operation='SUBTRACT';iv.inputs[0].default_value=1
 n.links.new(lp.outputs['Is Camera Ray'],iv.inputs[1]);n.links.new(iv.outputs[0],mx.inputs[1]);n.links.new(g.outputs['Backfacing'],mx.inputs[0]);n.links.new(mx.outputs[0],x.inputs[0]);n.links.new(e.outputs[0],x.inputs[1]);n.links.new(t.outputs[0],x.inputs[2]);n.links.new(x.outputs[0],o.inputs[0])
@@ -282,8 +285,6 @@ def light(t,loc,tgt,c,e,size=1):
 light('SUN',(5,-6,7.5) if STY!='cinema' else (4,7,7),(0,0,1),*PAL['key']);light('AREA',(-4.5,4.5,4.2),(0,0,1.5),*PAL['rim'],3);light('AREA',(5,4.5,3.6),(0,0,1.3),PAL['rim'][0],PAL['rim'][1]*.8,3);light('POINT',top+V((0,-.2,.2)),(0,0,0),*PAL['warm'],.08)
 if not TOON:light('AREA',(1.5,-6.5,3.4),(0,0,1.4),'#9fc4ff' if STY=='cinema' else '#fff0e0',{'cinema':110,'vinyl':330,'paint':170}[STY],4)
 w=bpy.data.worlds.new('w');S.world=w;w.use_nodes=True;bg=w.node_tree.nodes['Background'];bg.inputs[0].default_value=h2(PAL['sky1']);bg.inputs[1].default_value={'cinema':.10,'vinyl':.55,'paint':.28}.get(STY,.25)
-if PAL['fog']:
-    bpy.ops.mesh.primitive_cube_add(size=1,location=(0,12,4));c=bpy.context.object;c.scale=(44,46,11);m=bpy.data.materials.new('fog');n,o=nt(m);p=n.nodes.new('ShaderNodeVolumePrincipled');p.inputs['Density'].default_value=PAL['fog'];p.inputs['Color'].default_value=h2(PAL['sky1']);p.inputs['Anisotropy'].default_value=.35;n.links.new(p.outputs[0],o.inputs['Volume']);c.data.materials.append(m)
 cd=bpy.data.cameras.new('c');cam=bpy.data.objects.new('c',cd);COL.objects.link(cam);S.camera=cam;cam.location=(.24,-4.95,.55);cd.lens=25;cam.rotation_euler=((V((-.06,0,1.80))-cam.location).to_track_quat('-Z','Y').to_matrix()@Matrix.Rotation(math.radians(-5),3,'Z')).to_euler()
 if STY in('cinema','vinyl','paint'):cd.dof.use_dof=True;cd.dof.focus_distance=3.95;cd.dof.aperture_fstop={'cinema':1.6,'vinyl':1.1,'paint':2.8}[STY]
 S.render.engine='CYCLES';S.cycles.device='CPU';S.cycles.samples=SMP;S.cycles.use_denoising=True;S.cycles.max_bounces=4;S.cycles.transparent_max_bounces=16;S.cycles.volume_bounces=0;S.cycles.use_adaptive_sampling=True;S.cycles.adaptive_threshold=.04

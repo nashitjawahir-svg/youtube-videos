@@ -17,10 +17,15 @@ def speed(a,c,al,n=120,r0=.44):
         t=rs.uniform(0,6.283);d=np.array([np.cos(t),np.sin(t)]);p=np.array([-d[1],d[0]]);e=C+d*w*.9;s=C+d*w*(r0+rs.uniform(0,.16));b=rs.uniform(1,7);cv2.fillPoly(m,[np.int32([s,e+p*b,e-p*b])],1,16)
     return a*(1-m[...,None]*al)+np.array(c,np.float32)*m[...,None]*al
 if sty=='anime':a=bloom(sat(a,1.12),.72,.5,16);a=speed(a,(1,1,1),.55)
-elif sty=='cinema':a=bloom(a,.55,.9,22);a=np.clip(a*1.12,0,1)**.94;a=vig(sat(a,1.12),.9);a=np.clip(a+rs.normal(0,.014,(h,w,1)),0,1)
+elif sty=='cinema':a=bloom(a,.55,.9,22);a=np.clip(a*1.25,0,1)**.78;a=vig(sat(a,1.3),.7);a=np.clip(a+rs.normal(0,.014,(h,w,1)),0,1)
 elif sty=='vinyl':a=vig(bloom(sat(a,1.12),.82,.5,14),.3)
 elif sty=='paint':
-    a=kuwahara(a,9);a=kuwahara(a,6);n=cv2.GaussianBlur(rs.normal(0,1,(h,w)).astype(np.float32),(0,0),7,sigmaY=1.1);n/=n.std();a=np.clip(a*(1+.045*n[...,None]),0,1);a=vig(bloom(sat(a,1.18),.6,.6,20),.6)
+    a=np.clip(a*1.5,0,1)**.66;a=np.clip((a-.2)/.8,0,1)**.92;raw=a.copy();u=cv2.resize(a,(w*2,h*2),interpolation=cv2.INTER_CUBIC);H0,W0=h,w;h,w=h*2,w*2
+    u=kuwahara(np.clip(u,0,1),6);u=kuwahara(u,6);h,w=H0,W0;p=cv2.resize(u,(w,h),interpolation=cv2.INTER_AREA)
+    keep=np.clip((cv2.GaussianBlur((raw.min(2)>.9).astype(np.float32),(0,0),2.5))*3,0,1)*(yy<h*.62)*(np.hypot(xx-w*.56,yy-h*.49)>h*.0);p=p*(1-keep[...,None])+raw*keep[...,None]
+    g=cv2.GaussianBlur(L(raw),(0,0),1);e=np.hypot(cv2.Sobel(g,5,1,0),cv2.Sobel(g,5,0,1));ln=cv2.GaussianBlur(np.clip((e-.35)*1.6,0,1),(0,0),.9);p=p*(1-.5*ln*(1-keep))[...,None]
+    n=sum(cv2.GaussianBlur(rs.normal(0,1,(h,w)).astype(np.float32),(0,0),sx,sigmaY=sy)*k for sx,sy,k in((9,1,9),(1,7,7)));n/=n.std();p=np.clip(p*(1+.05*n[...,None]),0,1)
+    a=vig(bloom(sat(p,1.3),.72,.5,18),.35)
 elif sty=='comic':
     a=np.clip(a*1.55+np.array([.05,.0,.03],np.float32)*(a.max(2)>.03)[...,None],0,1)**.9;l=L(a);th=np.deg2rad(38);p=9.0;u=(xx*np.cos(th)+yy*np.sin(th))/p;v=(-xx*np.sin(th)+yy*np.cos(th))/p;d=np.hypot(u-np.round(u),v-np.round(v))
     g=cv2.GaussianBlur(l,(0,0),2);r=np.clip(.62*(1-g/.62),0,.62);dot=np.clip((r-d)*9,0,1)*(g>.045);a=a*(1-.42*dot[...,None])
