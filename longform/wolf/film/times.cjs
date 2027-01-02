@@ -1,7 +1,7 @@
 // works out when every shot and line happens -> timing.js (pictures) and timeline.json (sound). run: node times.cjs
 const fs=require('fs'),H=__dirname,V=H+'/../../voices/wolf/scenes/',md=fs.readFileSync(H+'/../../scripts/wolf.md','utf8');
 const L=[];for(const l of md.split('\n')){const m=l.trim().match(/^\*\*([A-Z ]+):\*\* (.*)/);if(m)L.push({n:m[1],q:m[1]!='YOU'||/^"/.test(m[2])})}
-const D={};for(let k=1;k<16;k++)for(const[i,[s,w]]of Object.entries(JSON.parse(fs.readFileSync(V+k+'.cut.json'))))D[i]=i==52?1.85:w-s+.08;
+const D={};for(let k=1;k<17;k++)for(const[i,[s,w]]of Object.entries(JSON.parse(fs.readFileSync(V+k+'.cut.json'))))D[i]=i==52?1.85:w-s+.08;
 const src=['reg.js',...fs.readdirSync(H).filter(f=>/^s\d\d\.js$/.test(f)).sort()].map(f=>fs.readFileSync(H+'/'+f,'utf8')).join('\n');
 const stub='const PI=Math.PI,rng=()=>()=>0,v3=()=>0,sm=x=>x;';const SH=new Function(stub+src+';return SHOTS')();
 let t=0;const shots=[],lines={},GAP=.24;SH.forEach((s,i)=>{const t0=t;for(const x of s.items){if(typeof x=='number'){t+=x;continue}const[id,r]=x.split(':'),[a,b]=r?r.split('-').map(Number):[0,1];if(!(id in D))throw'no line '+id;if(a==0){if(lines[id])throw'line twice '+id;lines[id]=t}t+=D[id]*(b-a);if(b==1)t+=GAP}t=Math.round(t*12)/12;shots.push([+t0.toFixed(4),+t.toFixed(4)]);});

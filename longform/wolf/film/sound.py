@@ -51,7 +51,7 @@ def knock(f=180,s=.16):return np.sin(2*pi*f*tt(s))*np.exp(-tt(s)*38)+.5*bp(nz(s)
 # crowd: lots of copies of our own voices, sped up and slowed down, so no words can be made out
 def voices():
     L=[]
-    for k in range(1,16):
+    for k in range(1,17):
         r,a=wavfile.read(SC+f'{k}.wav');a=(a.astype(float)/32768);a=a if a.ndim==1 else a.mean(1);L.append(a*(.09/np.sqrt((a[np.abs(a)>.02]**2).mean())))
     return L
 VO=voices()
@@ -117,9 +117,11 @@ def retake(i):
     f=V+'scenes/r%d.mp3'%i
     if not os.path.exists(f):return None
     y=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af','silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse','-ac','1','-ar','44100','-f','f32le','-'],capture_output=True).stdout,'f4').astype(float);return y*(.09/np.sqrt((y[np.abs(y)>.02]**2).mean()))
-for k in range(1,16):
+NEW=set(json.load(open(V+'scenes/16.cut.json')))  # the new ending replaces these
+for k in range(1,17):
     a=VO[k-1]
     for i,(s,w,e) in json.load(open(V+f'scenes/{k}.cut.json')).items():
+        if k<16 and i in NEW:continue
         i=int(i);x=retake(i);x=x if x is not None else a[int(s*R):int(min(e,w+.22)*R)]*(4.3 if WHO[i]=='ROXY' else 1);x=x.copy();act_=np.abs(x)>.02
         rm=np.sqrt((x[act_]**2).mean()) if act_.any() else .09;x*=np.clip(.1/rm,.7,1.9);x=ed(x,.004,.01);p=int(TL['lines'][str(i)]*R);n=min(len(x),N-p);vo[p:p+n]+=x[:n];act[max(0,p-int(.05*R)):p+int(TL['dur'][str(i)]*R)]=True;starts.append((i,p))
 vo=np.tanh(vo*1.15)/1.15

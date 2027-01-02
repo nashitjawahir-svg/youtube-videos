@@ -10,6 +10,7 @@ for l in open('/home/user/youtube-videos/longform/scripts/wolf.md'):
     l=l.strip()
     if l.startswith('## '):k=l[3:].split('.')[0];C[k]=[]
     elif m:=re.match(r'\*\*([A-Z ]+):\*\* (.*)',l):C[k].append(len(L));L.append((m[1],m[2].replace('"','')))
+C['16']=[*range(193,203),206]  # new ending (owner, 2 Jan 2027): these lines replace the ones in 14 and 15
 say=lambda t:re.sub(r'\*(.+?)\*',lambda m:m[1].upper(),t)
 def lines(k):return[(V[L[i][0]],T[i]+say(L[i][1])) for i in C[k]]
 if __name__=='__main__':

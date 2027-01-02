@@ -700,33 +700,35 @@
 
 **MUM:** Only the first night.
 
-*Your mother breaks. Your mum thinks about it. Then she leans on her, very gently. It nearly knocks her over.*
+*Your mother reaches out a hand. Your mum turns her back on her, and walks to you.*
 
-**YOU:** You'd practised this. In your head, in the dark, for years. All the things you'd shout. And now they're here, and they're just two sad people on a floor.
+**YOU:** Sixteen years. They knew exactly where they left you. And they never came back to look. Not once. They came today. When you *won*.
 
-**YOU:** "I'm not going to say it's okay. It wasn't. But I don't want to carry it any more. So I'll try. Not today. But I'll try."
+**YOU:** "No. You had sixteen years to be sorry. You don't get to be sorry *now*."
 
-**FATHER:** And... home?
+**FATHER:** But... we're your *family*!
 
-*You look at your mum. At Nan. At Derek, who's growling at a hot dog stand.*
+*You look back. Forty wolves. One of them's holding a stick.*
 
-**YOU:** "I'm already home."
+**YOU:** "*That's* my family."
 
-**FATHER:** Then your prize. Anything you ask.
+**FATHER:** Ace. Come on. We're going home.
 
-**YOU:** "The forest. All of it. Forever."
+**ACE:** You made me hide my face for ten *years*. I'm not going anywhere with you. ...Got room for one more?
 
-**DEREK:** And a *sofa*.
+**DEREK:** Only if he brings a *sofa*.
 
-**YOU:** "...And a sofa."
+**YOU:** "...He can bring the sofa."
+
+*You all walk out. Your parents stay on the floor of their broken arena. The lights go off, one by one. Bang. Bang. Bang. Dark.*
 
 ## 15. The pack (day, then night)
 
-*Morning. Gold light. New trees, planted in rows. Your father's digging, in a very expensive suit. Derek's watching him, from a sofa.*
+*Morning. Gold light. Ace is carrying a whole sofa up the hill. Derek's sitting on it.*
 
-**DEREK:** Deeper.
+**DEREK:** Left a bit. No. *My* left.
 
-**YOU:** They come every Sunday. Your mother brings food. Your father digs holes. Nobody's said it's all fine. But they keep turning up. And that's the bit they got wrong last time.
+**YOU:** Your parents write to you now. Every single week. Long letters. But you can't read. So Colin *eats* them.
 
 *A blindfolded figure on a log, over the waterfall. It's Ace. No make-up. Colin hits him in the face.*
 
@@ -740,7 +742,7 @@
 
 **YOU:** "I'm full."
 
-**YOU:** You got thrown away by two people. You got picked by forty. Turns out it's not about who you come from. It's about who comes *back*.
+**YOU:** You got thrown away by two people. You got picked by forty. Some people only want you once you've won. Keep the ones who wanted you *before*.
 
 **YOU:** Also, wolves can smell if you've watched this far and not subscribed. Nan's already behind you.
 

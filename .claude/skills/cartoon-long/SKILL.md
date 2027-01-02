@@ -150,3 +150,17 @@ Use them for scene changes and big moments (about 1 or 2 a scene). Inside fights
 - `wolf/cut.py` is the better line cutter (it also uses how long each line should last). Use it instead of the one in `zero/`.
 - Check each voice's loudness. Turn a quiet voice up by one fixed amount for the whole film.
 - Before recording, add up the cost (about 0.3 credits a letter) and remember the ElevenLabs key has its own cap as well as the plan's.
+
+## The film engine (wolf king, 2 Jan 2027) - use this for the next long video
+Everything is in `longform/wolf/film/`. Black figurines with white eyes, anime look by day, Movie Night look by night.
+1. Script with `**NAME:** line` -> record with `full.py` -> `cut.py` -> `mouth.py` (mouths) -> write the shots -> `node times.cjs` (works out all the timing).
+2. Shots: one file a part (`s01.js`...). `S_([2.1,'158',.3],{l:look,s:[[time,sound,volume]],m:music mood,a:background},(t,u)=>{...})`. Numbers are seconds of silence, text is a line number; `'158:0-.5'` is half a line, so one long line can have two or three cameras.
+3. `bash peek.sh out.jpg first last` draws small pictures of every shot on one sheet. Look at every shot before the big run.
+4. Big run: four copies of `node film.cjs shots <folder> 1920 k 4 0 <frames>` in the background, about 75 minutes for 19 minutes of film. Stopping and restarting keeps finished pictures; changes near the end don't touch what comes before.
+5. `sound.py` makes the whole sound: voices, effects, backgrounds, music by mood; everything drops when somebody talks. Real-sounding effects come from `voices/wolf/wolfsfx.py` (ElevenLabs, about 10 credits a second, so very cheap). Animals, crowds, thunder and big hits must be real ones, never made-up tones.
+6. Thumbnail: a scene in `test.js`, then `thumb.py` for the words.
+Lessons:
+- Anything red in a red scene disappears. Put the one important colour in a world of the opposite colour.
+- Nobody may face away or hide their face behind a hand in a close-up. Glows hide faces, keep them small.
+- The owner doesn't like sloppy happy-ever-after endings. Let wrongs stay wrong, keep the friendship, end on a twist.
+- To change a few lines later, record only those as an extra scene (see scene 16 in `full.py`); nothing else is paid for again.

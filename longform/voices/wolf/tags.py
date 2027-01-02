@@ -193,20 +193,20 @@ X='''0 excited, big, daring you to keep watching
 190 ashamed, heartfelt, pleading
 191 tearful
 192 kind, plain
-193 honest, tired, clear voice
-194 honest, strong, steady
-195 hopeful
-196 happy, certain
-197 humbled
-198 bold, certain
+193 outraged, strong, building, laying it all out
+194 powerful, final, angry
+195 desperate, shocked
+196 proud, strong, certain
+197 snapping, commanding
+198 finally standing up to him, angry, then warm and hopeful
 199 gruff, demanding, comic
 200 laughing, giving in
 201 bossy, enjoying this
-202 warm, upbeat
+202 cheeky, comic, deadpan at the end
 203 shouting, cheerful
 204 overjoyed, shouting
 205 warm, smiling
-206 uplifting, heartfelt, strong
+206 uplifting, strong, energetic
 207 cheeky, fast, comic
 208 excited, intrigued
 209 cheerful, unbothered
