@@ -124,6 +124,9 @@ for k in range(1,17):
         if k<16 and i in NEW:continue
         i=int(i);x=retake(i);x=x if x is not None else a[int(s*R):int(min(e,w+.22)*R)]*(4.3 if WHO[i]=='ROXY' else 1);x=x.copy();act_=np.abs(x)>.02
         rm=np.sqrt((x[act_]**2).mean()) if act_.any() else .09;x*=np.clip(.1/rm,.7,1.9);x=ed(x,.004,.01);p=int(TL['lines'][str(i)]*R);n=min(len(x),N-p);vo[p:p+n]+=x[:n];act[max(0,p-int(.05*R)):p+int(TL['dur'][str(i)]*R)]=True;starts.append((i,p))
+EXTRA=[('hood',7,.1,4.3)]  # voice file, shot number, seconds into the shot, length
+for nme,sh,dt,ln in EXTRA:
+    r_,x=wavfile.read(SC+nme+'.wav');x=x[:int(ln*R)].astype(float)/32768;x*=.1/np.sqrt((x[np.abs(x)>.02]**2).mean());x=ed(x,.004,.05);p=int((TL['shots'][sh]['t0']+dt)*R);vo[p:p+len(x)]+=x;act[p:p+int((ln-.05)*R)]=True
 vo=np.tanh(vo*1.15)/1.15
 # 2. effects: full size in the gaps, tucked right down when somebody is talking
 fx=np.zeros((2,N+R*6));over=[]
