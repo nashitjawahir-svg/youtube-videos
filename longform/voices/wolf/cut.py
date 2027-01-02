@@ -34,7 +34,9 @@ def real_cuts(a,R,seg):
 def go(k):
     r=sherpa_onnx.OfflineRecognizer.from_whisper(encoder=d+'/base.en-encoder.int8.onnx',decoder=d+'/base.en-decoder.int8.onnx',tokens=d+'/base.en-tokens.txt',num_threads=1)
     subprocess.run(['ffmpeg','-v','error','-y','-i',W+k+'.mp3','-ac','1','-ar','44100',TMP+k+'.wav'],check=True);a,_=sf.read(TMP+k+'.wav',dtype='float32');S=json.load(open(W+k+'.json'))['voice_segments'];out=[];cut={}
-    for i,(s,w,c) in zip(C[k],real_cuts(a,R,S)):
+    rc=real_cuts(a,R,S)
+    if k=='15':q=C[k].index(205);rc[q]=(rc[q][0],16.82,16.97);rc[q+1]=(16.97,)+tuple(rc[q+1][1:])  # fixed by hand
+    for i,(s,w,c) in zip(C[k],rc):
         cut[i]=(s,w,c);x=a[int(s*R):int(c*R)];st=r.create_stream();st.accept_waveform(16000,np.concatenate([np.zeros(8000,'float32'),resample_poly(x,160,441).astype('float32'),np.zeros(12000,'float32')]));r.decode_stream(st);t=st.result.text.strip();A,B=nm(L[i][1]),nm(t)
         q=difflib.SequenceMatcher(None,A,B).ratio()
         if q<.8 or A[-1:]!=B[-1:] or A[:1]!=B[:1]:out.append(f'{k} {i} {q:.2f} {w-s:.1f}s {L[i][0]}: {L[i][1][:60]} ... {L[i][1][-30:]} => {t[:60]} ... {t[-30:]}')
