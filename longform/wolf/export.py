@@ -1,7 +1,7 @@
 # blender scene: the boy king and his pack, mid-charge. usage: python scene.py <style> <out.png> [w] [samples]
 import bpy,sys,math,random
 from mathutils import Vector as V,Matrix,Euler,noise
-PART,PARTS=int(sys.argv[5]),int(sys.argv[6]);STY,OUT=sys.argv[1],sys.argv[2];W=int(sys.argv[3]) if len(sys.argv)>3 else 1280;SMP=int(sys.argv[4]) if len(sys.argv)>4 else 48
+STY,OUT=sys.argv[1],sys.argv[2]
 random.seed(5);R=random.uniform
 bpy.ops.wm.read_factory_settings(use_empty=True);S=bpy.context.scene;COL=S.collection
 h2=lambda h:tuple(((int(h[i:i+2],16)/255)**2.2) for i in(1,3,5))+(1,)
@@ -12,11 +12,14 @@ PAL={
  'comic':dict(sky0='#1b0f6e',sky1='#ff2fa0',moon='#ffe94a',ground='#27208f',tree='#150c55',far='#6a1fb0',rock='#4a3cc0',key=('#ffffff',4.4),rim=('#3ff0ff',600),warm=('#ff9a1f',80),hood='#1a8cff',cloak='#ff1f4f',fur='#ffe7a8',wolf='#6f7cff',fog=0),
  'paint':dict(sky0='#123a4a',sky1='#f0a860',moon='#fff0c8',ground='#3b4a34',tree='#17382f',far='#4f7f7c',rock='#5f6a5c',key=('#ffdcae',3.8),rim=('#ffb060',700),warm=('#ff7a2a',200),hood='#2c62a8',cloak='#a32430',fur='#d8c8aa',wolf='#77807e',fog=.008)}[STY]
 TOON=STY in('anime','comic');INKW={'anime':.009,'comic':.02,'vinyl':0,'cinema':0,'paint':0}[STY]
+MATS={}
 def nt(m):
     m.use_nodes=True;n=m.node_tree;n.nodes.clear();return n,n.nodes.new('ShaderNodeOutputMaterial')
 def emit(name,c,k=1):
+    MATS[name]=dict(t='emit',c=h2(c)[:3],k=k)
     m=bpy.data.materials.new(name);n,o=nt(m);e=n.nodes.new('ShaderNodeEmission');e.inputs[0].default_value=h2(c);e.inputs[1].default_value=k;n.links.new(e.outputs[0],o.inputs[0]);return m
 def mat(name,c,rough=.6,rim=.0,bump=0,rimc=None):
+    MATS[name]=dict(t='mat',c=h2(c)[:3],rough=rough,rim=rim,bump=bump)
     m=bpy.data.materials.new(name);n,o=nt(m);L=n.links.new;N=n.nodes.new;col=h2(c)
     if TOON:
         t=N('ShaderNodeBsdfToon');t.inputs['Color'].default_value=col;t.inputs['Size'].default_value=.62;t.inputs['Smooth'].default_value=.03
@@ -45,15 +48,22 @@ def mat(name,c,rough=.6,rim=.0,bump=0,rimc=None):
     L(sh,o.inputs[0]);return m
 INK=bpy.data.materials.new('ink');n,o=nt(INK);t=n.nodes.new('ShaderNodeBsdfTransparent');e=n.nodes.new('ShaderNodeEmission');e.inputs[0].default_value=(.004,.002,.012,1);g=n.nodes.new('ShaderNodeNewGeometry');x=n.nodes.new('ShaderNodeMixShader');lp=n.nodes.new('ShaderNodeLightPath');mx=n.nodes.new('ShaderNodeMath');mx.operation='MAXIMUM';iv=n.nodes.new('ShaderNodeMath');iv.operation='SUBTRACT';iv.inputs[0].default_value=1
 n.links.new(lp.outputs['Is Camera Ray'],iv.inputs[1]);n.links.new(iv.outputs[0],mx.inputs[1]);n.links.new(g.outputs['Backfacing'],mx.inputs[0]);n.links.new(mx.outputs[0],x.inputs[0]);n.links.new(e.outputs[0],x.inputs[1]);n.links.new(t.outputs[0],x.inputs[2]);n.links.new(x.outputs[0],o.inputs[0])
-GRP='';OBS=[]
 def ink(ob,w=1):
     if INKW:
         ob.data.materials.append(INK);s=ob.modifiers.new('ink','SOLIDIFY');s.thickness=INKW*w;s.offset=1;s.use_flip_normals=True;s.material_offset=len(ob.data.materials)-1;s.use_rim=False
     return ob
-XF=Matrix.Identity(4)
+XF=Matrix.Identity(4);GRP='';PH=0;PK=0;OBS=[]
+MOVE={'legs','shins','feet','body','h1','h2','wr','fl','cloak'}
+def chain(p,segs,angs,out=(0,0,0)):
+    o=[V(p)]
+    for l,a,x in zip(segs,angs,out):a=math.radians(a);o.append(o[-1]+V((x*l,-math.sin(a)*l,-math.cos(a)*l)))
+    return o
+def leg(ph):
+    a=2*math.pi*ph;r=max(0,-math.sin(a));th=16+44*math.cos(a);k=14+95*r**1.2+16*max(0,math.cos(a));return th,th-k,r
 def mesh(name,v,f,m,smooth=True,sub=0,inkw=1):
+    if GRP[:1]=='h' and PK and name not in MOVE:return bpy.data.objects.new('x',bpy.data.meshes.new('x'))
     v=[XF@V(q) for q in v];d=bpy.data.meshes.new(name);d.from_pydata([tuple(q) for q in v],[],f);d.update()
-    ob=bpy.data.objects.new(name,d);COL.objects.link(ob);OBS.append((ob,GRP,name,XF.copy()));d.materials.append(m)
+    ob=bpy.data.objects.new(name,d);COL.objects.link(ob);OBS.append((ob,GRP,name,PK));d.materials.append(m)
     for p in d.polygons:p.use_smooth=smooth
     if sub:ob.modifiers.new('s','SUBSURF').levels=sub;ob.modifiers['s'].render_levels=sub
     if inkw:ink(ob,inkw)
@@ -96,8 +106,7 @@ EY=M['white']
 # ---------- people (all face -y). Same black figurine, different hair, clothes and build ----------
 top=None
 def human(KING,HS,MH,MT,MP,pos,sc,yaw,seed):
-  global XF,top,hs,GRP
-  GRP='h%d'%seed
+  global XF,top,hs
   random.seed(seed);XF=Matrix.Translation(pos)@Matrix.Rotation(math.radians(yaw),4,'Z')@Matrix.Diagonal((*sc,1))
   Z=.42;HM=Matrix.Translation((0,-.40,1.84+Z))@Euler((math.radians(-4),0,math.radians(-9))).to_matrix().to_4x4()@Matrix.Rotation(math.radians(6),4,'Y')
   T=lambda vf,MM:([MM@V(q) for q in vf[0]],vf[1])
@@ -167,8 +176,11 @@ def human(KING,HS,MH,MT,MP,pos,sc,yaw,seed):
     mesh('crown',*T(join(P),CR),M['bone'])
   # torso + sleeves + hood
   q=lambda x,y,z:(x,y,z+Z)
+  def arm(sd,ph):
+      a=-14+46*math.cos(2*math.pi*ph);o=chain(q(sd*.17,-.20,1.48),(.17,.19,.17,.17),(a,a,a+92,a+98),(sd*.75,sd*.35,-sd*.1,-sd*.45));d=(o[4]-o[3]).normalized();return [o[0],o[1],o[2],o[3]*.25+o[4]*.75],o[4]+d*.05,d
+  AL,HL,DL=arm(1,PH+.5);AR,HR,DR=arm(-1,PH)
   mesh('body',*join([tubev([q(0,.03,.93),q(0,-.05,1.12),q(0,-.17,1.34),q(0,-.25,1.50),q(0,-.29,1.60)],[.165,.17,.205,.195,.10],22,6,.72),
-   tubev([q(-.17,-.24,1.48),q(-.36,-.27,1.60),q(-.50,-.34,1.84),q(-.53,-.40,1.98)] if KING else [q(-.17,-.20,1.48),q(-.34,-.30,1.36),q(-.42,-.48,1.26),q(-.34,-.70,1.34)],[.095,.088,.074,.066]),tubev([q(.17,-.20,1.48),q(.36,-.02,1.36),q(.42,.02,1.20),q(.50,-.24,1.14)],[.095,.088,.078,.066])]),MT)
+   tubev([q(-.17,-.24,1.48),q(-.36,-.27,1.60),q(-.50,-.34,1.84),q(-.53,-.40,1.98)] if KING else AR,[.095,.088,.074,.066]),tubev(AL,[.095,.088,.078,.066])]),MT)
   mesh('hem',*join([tubev([q(0.0+math.cos(a)*.166,.03+math.sin(a)*.12,.92+R(-.01,.01)) for a in[2*math.pi*i/16 for i in range(17)]],[.022]*17,8,2)]),MT)
   mesh('hoodcol',*tubev([q(math.cos(a)*.155,-.23+math.sin(a)*.14,1.585-.05*(-math.sin(a))) for a in[2*math.pi*i/18 for i in range(19)]],[.055]*19,10,2),MT)
   if not KING:
@@ -178,11 +190,18 @@ def human(KING,HS,MH,MT,MP,pos,sc,yaw,seed):
       for i in range(4):
           b=c+u*(.045-.03*i);P.append(tubev([b-s*.03+d*.03,b+d*.078-s*.01,b+d*.07+s*.045,b+d*.02+s*.055],[.019,.020,.019,.017],8,3))
       P.append(tubev([c+s*-.03+u*.03,c+d*.05+u*.07,c+d*.08+s*.03+u*.05],[.021,.02,.016],8,3));return join(P)
-  mesh('h1',*fist(q(-.535,-.43,2.06) if KING else q(-.31,-.79,1.37),(0,-1,.1),(-.12,-.1,1)),M['skin']);mesh('h2',*fist(q(.53,-.33,1.13),(.1,-1,0),(.2,-.1,1)),M['skin'])
-  mesh('wr',*join([tubev([q(-.525,-.385,1.95),q(-.535,-.41,2.01)] if KING else [q(-.345,-.68,1.335),q(-.33,-.73,1.35)],[.071,.066]),tubev([q(.495,-.22,1.145),q(.515,-.28,1.135)],[.071,.066])]),M['wrap'])
-  mesh('legs',*join([tubev([q(.09,.02,.95),q(.13,-.28,.90),q(.145,-.50,.84),q(.14,-.48,.62),q(.14,-.40,.46)],[.125,.118,.10,.085,.078]),tubev([q(-.09,.04,.95),q(-.13,.05,.66),q(-.14,.16,.47),q(-.15,.42,.38),q(-.15,.58,.35)],[.125,.112,.093,.08,.074])]),MP)
-  mesh('shins',*join([tubev([q(.14,-.40,.47),q(.14,-.36,.30)],[.06,.052]),tubev([q(-.15,.57,.35),q(-.15,.74,.30)],[.06,.052])]),M['wrap'])
-  mesh('feet',*join([ball(q(.14,-.43,.235),(.058,.135,.05),14,Matrix.Rotation(.25,3,'X')),ball(q(-.15,.79,.22),(.056,.055,.12),14)]),M['skin'])
+  up=V((0,0,1))
+  if KING:
+      if not PK:mesh('h1',*fist(q(-.535,-.43,2.06),(0,-1,.1),(-.12,-.1,1)),M['skin'])
+  else:mesh('h1',*fist(HR,DR,up-DR*up.dot(DR)),M['skin'])
+  mesh('h2',*fist(HL,DL,up-DL*up.dot(DL)),M['skin'])
+  mesh('wr',*join([tubev([q(-.525,-.385,1.95),q(-.535,-.41,2.01)] if KING else [HR-DR*.11,HR-DR*.05],[.071,.066]),tubev([HL-DL*.11,HL-DL*.05],[.071,.066])]),M['wrap'])
+  A=[ball(q(0,.0,.915),(.205,.20,.15),16)];B=[];C=[]
+  for sd,ph in((1,PH),(-1,PH+.5)):
+      a,b,r=leg(ph);o=chain(q(sd*.095,.02,.97),(.33,.33,.31,.24,.08),(a,a,b,b,b),(sd*.14,sd*.05,0,0,0));kn=o[2]
+      A.append(tubev([o[0],o[1],kn,o[3],o[4]],[.13,.12,.10,.088,.078],14,5));B.append(tubev([o[3]*.25+o[4]*.75,o[5]],[.066,.056]));fa=math.radians(b+(-34*r if r>.2 else 6))
+      C.append(ball(o[5]+V((0,-math.cos(fa)*.07,-.02+math.sin(fa)*.07)),(.06,.145,.052),14,Matrix.Rotation(-fa,3,'X')))
+  mesh('legs',*join(A),MP);mesh('shins',*join(B),M['wrap']);mesh('feet',*join(C),M['skin'])
   if KING:
     # fur mantle
     F=[]
@@ -195,15 +214,15 @@ def human(KING,HS,MH,MT,MP,pos,sc,yaw,seed):
     for j in range(NY+1):
         t=j/NY
         for i in range(NX+1):
-            u=i/NX*2-1;w=.24+.50*t;v.append(V(q(u*w+.05*math.sin(t*6)+.16*t,-.08+1.5*t+.05*math.cos(u*9+t*5)*t,1.50+.10*math.sin(t*5.2+u*1.3)-.28*t*t+.085*math.sin(u*8.5+t*2)*(.3+t)-(.12*(i%3==1)+.16*(i%4==2))*(j==NY)*-1)))
+            u=i/NX*2-1;w=.24+.50*t;v.append(V(q(u*w+.05*math.sin(t*6)+.16*t,-.08+1.5*t+.05*math.cos(u*9+t*5-2*math.pi*PH)*t,1.50+.13*t*math.sin(t*5.2+u*1.3-2*math.pi*PH)-.28*t*t+.085*math.sin(u*8.5+t*2)*(.3+t)-(.12*(i%3==1)+.16*(i%4==2))*(j==NY)*-1)))
     for j in range(NY):
         for i in range(NX):a=j*(NX+1)+i;f.append((a,a+1,a+NX+2,a+NX+1))
     ck=mesh('cloak',v,f,M['cloak'],inkw=0);so=ck.modifiers.new('t','SOLIDIFY');so.thickness=.014;ck.modifiers.new('s','SUBSURF').render_levels=1;ink(ck)
     # torch
-    TD=V((-.12,-.12,1)).normalized();B=V(q(-.535,-.47,2.05));mesh('torch',*tubev([B-TD*.40,B,B+TD*.24],[.02,.024,.034],10,4),M['wood']);mesh('tw',*tubev([B+TD*.16,B+TD*.31],[.052,.06],12,3),M['wrap'])
+    sv=random.getstate();TD=V((-.12,-.12,1)).normalized();B=V(q(-.535,-.47,2.05));mesh('torch',*tubev([B-TD*.40,B,B+TD*.24],[.02,.024,.034],10,4),M['wood']);mesh('tw',*tubev([B+TD*.16,B+TD*.31],[.052,.06],12,3),M['wrap'])
     top=B+TD*.31
     for col,k,sc in(('#ff5a10',3.2,1.0),('#ffb020',5,.68),('#fff0a0',9,.38)):
-        fl=[]
+        fl=[];random.seed(900+PK)
         for i in range(7):
             a=i*.9;r0=.045*sc;c=top+V((math.cos(a)*r0,math.sin(a)*r0-.03*(1-sc),0));h=R(.22,.42)*sc
             fl.append(tubev([c,c+V((R(-.03,.03),.05,h*.4)),c+V((R(-.05,.05)+.02,.15*sc,h*.75)),c+V((R(-.05,.05),.27*sc,h))],[.055*sc,.068*sc,.035*sc,.001],8,4))
@@ -213,17 +232,20 @@ def human(KING,HS,MH,MT,MP,pos,sc,yaw,seed):
 M['pop']=mat('pop',{'cinema':'#c9a227','anime':'#ffe14a','vinyl':'#ffe14a','comic':'#3dff9a','paint':'#d9a830'}[STY],.7,rim=.1)
 M['jk2']=mat('jk2',{'cinema':'#a84a16','anime':'#ff8a1f','vinyl':'#ff8a2a','comic':'#ff7a10','paint':'#b85a24'}[STY],.7,rim=.1,bump=.4);M['jk3']=mat('jk3',{'cinema':'#2f5c38','anime':'#2fbf71','vinyl':'#35c47a','comic':'#12b86a','paint':'#4a6b3e'}[STY],.8,rim=.1,bump=.4)
 M['hr2']=mat('hr2',{'cinema':'#8a2a5e','anime':'#ff5aa8','vinyl':'#ff6ab4','comic':'#ff3fd0','paint':'#a8486a'}[STY],.5,rim=.3);M['hr3']=mat('hr3','#b5561e',.6,rim=.3);M['jean']=mat('jean','#2d4470',.85,rim=.15,bump=.4)
-human(True,'wind',M['hair'],M['hood'],M['pants'],(0,-.55,-.02),(1.1,1.1,1.1),0,5)
-human(False,'pony',M['hr2'],M['jk2'],M['jean'],(1.02,.75,-.10),(.95,.95,.95),-10,21)
-human(False,'beanie',M['hr3'],M['jk3'],M['pants'],(-1.02,1.05,-.12),(1.28,1.18,1.12),12,31)
+HUM=[(True,'wind',M['hair'],M['hood'],M['pants'],(0,-.55,-.02),(1.1,1.1,1.1),0,5),(False,'pony',M['hr2'],M['jk2'],M['jean'],(1.02,.75,-.10),(.95,.95,.95),-10,21),(False,'beanie',M['hr3'],M['jk3'],M['pants'],(-1.02,1.05,-.12),(1.28,1.18,1.12),12,31)]
+for n,h in enumerate(HUM):
+    for PK in range(8):PH=PK/8;GRP='h%d'%n;human(*h)
 T=lambda vf,MM:([MM@V(q) for q in vf[0]],vf[1])
 # ---------- wolves ----------
 def wolf(pos,yaw,sc,ph,dark,seed,tilt=0):
     random.seed(seed);D=Matrix.Translation(pos)@Matrix.Rotation(math.radians(yaw),4,'Z')@Matrix.Rotation(math.radians(tilt),4,'X')@Matrix.Scale(sc,4)
     P=[tubev([(0,.78,.84),(0,.35,.83),(0,-.12,.84),(0,-.45,.92),(0,-.72,1.10),(0,-.95,1.25)],[.14,.185,.235,.245,.20,.15],18,6),ball((0,-.99,1.27),(.155,.19,.15),16),tubev([(0,-1.06,1.265),(0,-1.25,1.225),(0,-1.44,1.195)],[.115,.078,.055],14,5,.85),tubev([(0,-1.04,1.17),(0,-1.2,1.085),(0,-1.35,1.03)],[.08,.055,.034],12,4,.7)]
     for s in(-1,1):P.append(tubev([(s*.095,-.94,1.35),(s*.125,-.915,1.46),(s*.135,-.89,1.57)],[.066,.045,.002],8,4,.5))
-    if ph:lg=[[(.14,-.42,.8),(.16,-.72,.66),(.16,-1.02,.50),(.16,-1.22,.36)],[(-.14,-.42,.8),(-.16,-.58,.50),(-.16,-.50,.27),(-.16,-.66,.10)],[(.13,.7,.82),(.15,.86,.56),(.15,1.13,.46),(.15,1.36,.26)],[(-.13,.7,.82),(-.15,.62,.50),(-.15,.90,.34),(-.15,.86,.08)]]
-    else:lg=[[(.14,-.42,.8),(.16,-.44,.50),(.16,-.24,.30),(.16,-.30,.10)],[(-.14,-.42,.8),(-.16,-.78,.70),(-.16,-1.08,.58),(-.16,-1.28,.44)],[(.13,.7,.82),(.15,.45,.58),(.15,.66,.36),(.15,.48,.12)],[(-.13,.7,.82),(-.15,.95,.60),(-.15,1.20,.52),(-.15,1.42,.34)]]
+    lg=[]
+    for sd,o in((1,0),(-1,.13)):
+        a=2*math.pi*(PH+o);r=max(0,-math.sin(a));th=6+52*math.cos(a);lg.append(chain((sd*.14,-.42,.8),(.38,.27,.14),(th,th-12-80*r,th-20-95*r),(0,0,0)))
+    for sd,o in((1,.45),(-1,.58)):
+        a=2*math.pi*(PH+o);r=max(0,-math.sin(a));th=24+44*math.cos(a);lg.append(chain((sd*.13,.7,.82),(.33,.30,.27),(th,th-58-35*r,th-12-25*r),(0,0,0)))
     for k,l in enumerate(lg):
         P.append(tubev(l,[.13,.085,.052,.046] if k<2 else [.16,.10,.05,.046],12,5));e=V(l[-1]);P.append(ball(e+V((0,-.045,-.02)),(.062,.095,.045),10))
     P.append(tubev([(0,.78,.90),(0,1.08,1.0),(0,1.42,1.02),(0,1.78,.90)],[.06,.105,.10,.004],12,5))
@@ -233,7 +255,7 @@ def wolf(pos,yaw,sc,ph,dark,seed,tilt=0):
         P.append(tubev([c-d*.05,c+d*l*.45,c+d*l],[.04,.03,.001],6,2))
     for s in(-1,1):
         for i in range(16):c=V((s*.13,R(-1.0,-.86),R(1.12,1.32)));d=V((s*.65,.6,R(-.6,.1))).normalized();l=R(.1,.19);P.append(tubev([c,c+d*l*.5,c+d*l],[.035,.028,.001],6,2))
-    XF=Matrix.Identity(4);vf=join(P);mesh('wolf',*T(vf,D),M['wolfd' if dark else 'wolf'],inkw=.7)
+    vf=join(P);mesh('wolf',*T(vf,D),M['wolfd' if dark else 'wolf'],inkw=.7)
     mesh('nose',*T(ball((0,-1.475,1.215),(.042,.035,.032),10),D),M['nose'],inkw=0);mesh('gum',*T(ball((0,-1.17,1.145),(.06,.17,.035),10,Matrix.Rotation(.33,3,'X')),D),M['gum'],inkw=0)
     te=[]
     for s in(-1,1):
@@ -242,14 +264,14 @@ def wolf(pos,yaw,sc,ph,dark,seed,tilt=0):
     mesh('teeth',*T(join(te),D),M['bone'],inkw=0)
     for s in(-1,1):
         e=ball((0,0,0),(.045,.014,.017),10,Euler((0,-s*.5,s*.62)).to_matrix());mesh('we',*T(([V(p)+V((s*.088,-1.145,1.318)) for p in e[0]],e[1]),D),EY,inkw=0)
-for n,(p,y,sc,ph,dk,sd) in enumerate([((-1.85,.05,.02),13,1.14,1,0,1),((1.92,-.05,-.02),-15,1.18,0,1,2),((2.95,2.1,.05),-14,1.12,1,0,3),((-3.0,2.2,.05),14,1.12,0,1,4),((.45,3.9,.1),-4,1.05,1,0,6)]):
-    for q in(0,1):GRP='w%d%d'%(n,q^ph);wolf(p,y,sc,q,dk,sd,2)
-GRP='env'
+for PK in range(8):PH=PK/8;GRP='W';wolf((0,0,0),0,1,0,0,1)
+GRP='env';PK=0
+WV=[((-1.85,.05,.02),13,1.14,0),((1.92,-.05,-.02),-15,1.18,1),((2.95,2.1,.05),-14,1.12,0),((-3.0,2.2,.05),14,1.12,1),((.45,3.9,.1),-4,1.05,0),((-.9,5.0,.1),3,1.05,0),((4.4,4.4,.1),-14,1.1,1),((-4.6,4.7,.1),14,1.1,0)]
 # ---------- forest ----------
-random.seed(11);v=[];f=[];N=90
-for j in range(N+1):
-    for i in range(N+1):x=(i/N-.5)*44;y=-9+j/N*46;v.append(V((x,y,noise.noise(V((x*.35,y*.35,0)))*.32+noise.noise(V((x*1.4,y*1.4,3)))*.07-.06+max(0,abs(x)-4)*.10)))
-for j in range(N):
+random.seed(11);v=[];f=[];N=90;NJ=170
+for j in range(NJ+1):
+    for i in range(N+1):x=(i/N-.5)*44;y=-48+j/NJ*86;v.append(V((x,y,(noise.noise(V((x*.35,y*.35,0)))*.32+noise.noise(V((x*1.4,y*1.4,3)))*.07)*(.3+.7*min(1,abs(x)/4.5))-.06+max(0,abs(x)-4)*.10)))
+for j in range(NJ):
     for i in range(N):a=j*(N+1)+i;f.append((a,a+1,a+N+2,a+N+1))
 mesh('ground',v,f,M['ground'],inkw=0)
 def pine(x,y,h,seed):
@@ -298,16 +320,6 @@ if not TOON:light('AREA',(1.5,-6.5,3.4),(0,0,1.4),'#9fc4ff' if STY=='cinema' els
 w=bpy.data.worlds.new('w');S.world=w;w.use_nodes=True;bg=w.node_tree.nodes['Background'];bg.inputs[0].default_value=h2(PAL['sky1']);bg.inputs[1].default_value={'cinema':.10,'vinyl':.55,'paint':.28}.get(STY,.25)
 cd=bpy.data.cameras.new('c');cam=bpy.data.objects.new('c',cd);COL.objects.link(cam);S.camera=cam;cam.location=(.24,-4.95,.55);cd.lens=25;cam.rotation_euler=((V((-.06,0,1.80))-cam.location).to_track_quat('-Z','Y').to_matrix()@Matrix.Rotation(math.radians(-5),3,'Z')).to_euler()
 if STY in('cinema','vinyl','paint'):cd.dof.use_dof=True;cd.dof.focus_distance=3.95;cd.dof.aperture_fstop={'cinema':1.6,'vinyl':1.1,'paint':2.8}[STY]
-S.render.engine='CYCLES';S.cycles.device='CPU';S.cycles.samples=SMP;S.cycles.use_denoising=True;S.cycles.max_bounces=4;S.cycles.transparent_max_bounces=16;S.cycles.volume_bounces=0;S.cycles.use_adaptive_sampling=True;S.cycles.adaptive_threshold=.04
-S.render.resolution_x=W;S.render.resolution_y=W*9//16;S.render.filepath=OUT;S.view_settings.view_transform='Standard' if TOON or STY=='vinyl' else 'AgX'
-if STY in('cinema','paint'):S.view_settings.look='AgX - Punchy'
-
-S.render.use_persistent_data=True;S.render.threads_mode='FIXED';S.render.threads=2;S.cycles.max_bounces=2
-legs=[]
-for o,g,n,x in list(OBS):
-    if g[0]=='h' and n in('legs','shins','feet'):
-        c=o.copy();COL.objects.link(c);legs.append((o,g,0,Matrix.Identity(4)));legs.append((c,g,1,x@Matrix.Diagonal((-1,1,1,1))@x.inverted()))
-LS={l[0].name for l in legs}
 mix=lambda a,b,t:V(a)+(V(b)-V(a))*t
 ease=lambda t:1-(1-t)**3
 sm=lambda t:t*t*(3-2*t)
@@ -316,28 +328,52 @@ def cam_at(f):
     if STY=='anime':
         if f<24:
             t=f/23;u=ease(min(1,t*1.5));p=mix((.10,-2.05,2.30),(.55,-5.3,.42),u);return p,mix((0,-1,2.36),(-.05,0,1.80),u),mix((30,0,0),(25,0,0),u).x,-9*(1-u)-4
-        t=(f-24)/15;return mix((5.0,-2.9,.55),(4.0,-3.9,.9),t),mix((.3,-.4,1.35),(-.2,-.5,1.6),t),24,7-4*t
+        t=(f-24)/15;return mix((4.9,-3.0,1.25),(3.9,-4.1,1.05),t),mix((.2,-.5,1.55),(-.1,-.6,1.65),t),24,7-4*t
     if f<16:
         t=f/15;u=sm(t);return mix((-1.15,-4.5,.38),(-.35,-3.5,.8),u),mix((-.15,-.5,1.55),(-.05,-.7,1.95),u),24,-9+10*u
     t=(f-16)/17;u=sm(t);return mix((.55,-3.3,1.55),(.16,-2.0,2.12),u),mix((-.1,-.9,2.35),(0,-1.0,2.42),u),mix((28,0,0),(38,0,0),u).x,-7+5*u
-base={o.name:o.matrix_world.copy() for o,*_ in OBS}
-import mathutils
-N=sum(SH);S.render.image_settings.file_format='PNG'
-for f in range(N):
-    if f%PARTS!=PART:continue
-    T=f/12
-    for o,g,n,x in OBS:
-        if g and g[0]=='w':
-            st=(f//2)%2;o.hide_render=(int(g[2])!=st);k=int(g[1]);b=.13*abs(math.sin(math.pi*(T*3+k*.37)));o.matrix_world=Matrix.Translation((0,.12*math.sin(T*3+k*2),b))
-        elif g and g[0]=='h' and o.name not in LS:
-            k=int(g[1:])*.21;b=.10*abs(math.sin(math.pi*(T*3+k)));pv=x.translation+V((0,0,1.0));o.matrix_world=Matrix.Translation(pv+V((0,0,b)))@Matrix.Rotation(.05*math.sin(T*9.4+k),4,'Y')@Matrix.Rotation(.04*math.sin(T*18.8+k),4,'X')@Matrix.Translation(-pv)
-            if n=='cloak':o.matrix_world=o.matrix_world@Matrix.Translation((0,0,.04*math.sin(T*16)))
-        elif n in('pine','rock'):
-            y0=sum((v.co.y for v in o.data.vertices),0)/len(o.data.vertices) if 'y0' not in o else o['y0'];o['y0']=y0;L=24;y=((y0+5-T*8.5)%L)-5;o.matrix_world=Matrix.Translation((0,y-y0,0))
-        elif n=='emb':o.matrix_world=Matrix.Translation((.3*math.sin(T*2),(-T*2)%1.5,.25*math.sin(T*3)))
-    for o,g,q,m in legs:
-        k=int(g[1:])*.21;o.hide_render=((f//2)%2)!=q;o.matrix_world=Matrix.Translation((0,0,.10*abs(math.sin(math.pi*(T*3+k)))))@m
-    p,t,ln,ro=cam_at(f);sh=V((noise.noise(V((T*6,0,1))),noise.noise(V((T*6,5,1))),noise.noise(V((T*6,9,1)))))*.07
-    cam.location=p+sh;cd.lens=ln;cam.rotation_euler=((t+sh*.5-cam.location).to_track_quat('-Z','Y').to_matrix()@Matrix.Rotation(math.radians(ro),3,'Z')).to_euler();cd.dof.focus_distance=(t-p).length
-    S.render.filepath=OUT+'/%s_%03d.png'%(STY,f);bpy.ops.render.render(write_still=True)
+SH={'anime':[24,16],'cinema':[16,18]}[STY]
 
+import numpy as np,json
+BUF=bytearray();GEO=[];GI={}
+def put(a):
+    i=len(BUF);BUF.extend(a.astype('<f4' if a.dtype.kind=='f' else '<u4').tobytes());return [i,int(a.size)]
+for o,g,n,k in OBS:
+    d=o.data;d.calc_loop_triangles();c=len(d.vertices);P=np.empty(c*3,'f4');d.vertices.foreach_get('co',P);NV=np.empty(c*3,'f4');d.vertex_normals.foreach_get('vector',NV);t=np.empty(len(d.loop_triangles)*3,'i4');d.loop_triangles.foreach_get('vertices',t)
+    q=dict(tris=len(t)//3,y=float(P.reshape(-1,3)[:,1].mean()),x=float(P.reshape(-1,3)[:,0].mean()))
+    if not d.polygons[0].use_smooth:
+        P=P.reshape(-1,3)[t];H=NV.reshape(-1,3)[t];w=P.reshape(-1,3,3);fn=np.cross(w[:,1]-w[:,0],w[:,2]-w[:,0]);fn/=np.linalg.norm(fn,axis=1,keepdims=True)+1e-9;q.update(p=put(P.ravel()),n=put(np.repeat(fn,3,0).ravel().astype('f4')),h=put(H.ravel()))
+    else:q.update(p=put(P),n=put(NV),i=put(t.astype('u4')))
+    mk=[m for m in o.modifiers if m.name=='ink'];q['ink']=mk[0].thickness if mk else 0;q['m']=d.materials[0].name.split('.')[0];q['two']=n=='cloak';GI[o.name]=len(GEO);GEO.append(q)
+I4=Matrix.Identity(4);FR=[];DUR=8
+fl=lambda m:[round(x,5) for r in m.transposed() for x in r]
+for f in range(sum(SH)):
+    T=f/12;L=[];SIDE=STY=='anime' and f>=24
+    for o,g,n,k in OBS:
+        gi=GI[o.name];q=GEO[gi]
+        if n=='sky':continue
+        if g[0]=='h':
+            hn=int(g[1]);off=(0,3,6)[hn];pk=(f+off)%8
+            if n in MOVE and not(n=='h1' and hn==0) and k!=pk:continue
+            ph=pk/8;b=.11*math.cos(2*math.pi*ph)**2-.03;c=V(HUM[hn][5])+V((0,0,1.3));L.append([gi,q['m'],fl(Matrix.Translation(c+V((0,0,b)))@Matrix.Rotation(.045*math.sin(2*math.pi*ph),4,'Y')@Matrix.Rotation(.07+.03*math.cos(4*math.pi*ph),4,'X')@Matrix.Translation(-c))])
+        elif g=='W':
+            for w,(p,yw,sc,dk) in enumerate(WV):
+                pk=(f+w*3)%8
+                if k!=pk:continue
+                a=2*math.pi*pk/8;D=Matrix.Translation(V(p)+V((0,1.9 if SIDE and w==1 else 0,0))+V((0,.10*math.sin(a),.03+.09*max(0,math.cos(a+.5)))))@Matrix.Rotation(math.radians(yw),4,'Z')@Matrix.Translation((0,0,.8))@Matrix.Rotation(.10*math.sin(a+.6),4,'X')@Matrix.Translation((0,0,-.8))@Matrix.Scale(sc,4)
+                L.append([gi,'wolfd' if dk and q['m']=='wolf' else q['m'],fl(D)])
+        elif n in('pine','rock'):
+            if SIDE and n=='pine' and 1.5<q['x']<8:continue
+            LL=29;y=((q['y']+9.5+T*8.5)%LL)-9.5;L.append([gi,q['m'],fl(Matrix.Translation((0,y-q['y'],-max(0,y-15.5)*(2.4 if n=='pine' else .2))))])
+        elif n=='grass':
+            for z in range(3):y=((z*9+T*8.5)%27)-5;L.append([gi,q['m'],fl(Matrix.Translation((0,y,0)))])
+        elif n=='ground':L.append([gi,q['m'],fl(Matrix.Translation((0,T*8.5,0)))])
+        elif n=='emb':
+            for z in(0,1):L.append([gi,q['m'],fl(Matrix.Translation((.2*math.sin(T*2),((T*3.2+z*4.5)%9)-4.5,.15*math.sin(T*3)))) ])
+        else:L.append([gi,q['m'],fl(I4)])
+    p,t,ln,ro=cam_at(f);sh=V((noise.noise(V((T*6,0,1))),noise.noise(V((T*6,5,1))),noise.noise(V((T*6,9,1)))))*.07
+    c=p+sh;cm=Matrix.Translation(c)@((t+sh*.5-c).to_track_quat('-Z','Y').to_matrix()@Matrix.Rotation(math.radians(ro),3,'Z')).to_4x4()
+    FR.append(dict(cam=fl(cm),lens=ln,focus=(t-p).length,o=L))
+open(OUT+'/%s.bin'%STY,'wb').write(BUF)
+json.dump(dict(sty=STY,pal=PAL,mats=MATS,geo=GEO,frames=FR,top=list(top)),open(OUT+'/%s.json'%STY,'w'))
+print('tris a frame',sum(GEO[x[0]]['tris'] for x in FR[0]['o']),'things',len(FR[0]['o']))

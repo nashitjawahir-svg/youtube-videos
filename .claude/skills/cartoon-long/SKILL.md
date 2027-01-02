@@ -131,3 +131,10 @@ Measured from the owner's reference (a "secret lair school trip" video by What I
 
 ## Characters from 2 Jan 2027
 Everyone is a solid black figurine with plain white glowing eyes and a white mouth. Tell them apart by hair, hat or beard, clothes, colour, height and build. Older, taller proportions, not toddler-sized. Main character: spiky brown hair, blue hoodie, NO yellow hoodie (that's another channel's character). Scene and five test looks: `longform/wolf/scene.py` + `post.py` (Blender, `/opt/b3d/v/bin/python`).
+
+## Fast 3D method (2 Jan 2027, `longform/wolf/`)
+`python3 mkexport.py` (makes export.py from scene.py) -> `/opt/b3d/v/bin/python export.py <anime|cinema> <dir>` (bakes shapes, an 8-step run cycle and every frame's positions) -> `node fast.cjs <style> <dir> <outdir> 1920 <part> <parts>` (draws them; 4 at once) -> `animpost.py <outdir> <out.mp4>` (cuts, hit flash, sound).
+- Full HD takes about 0.2 s a frame with 4 running, so 20 minutes at 12 pictures a second is about an hour of drawing. The old Blender rendering took several seconds a frame at under half the width.
+- People run towards -y, so the ground, trees, rocks and sparks must move towards +y. The owner spotted them going backwards once. Always check direction in a side shot.
+- In side shots remove trees between the camera and the hero, and keep big wolves from covering him.
+- Main character has a line down through his left eye; twin Ace has it on the right.

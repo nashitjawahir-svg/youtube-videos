@@ -1,4 +1,4 @@
-# grade frames + cut + sound for the moving test. usage: python animpost.py <dir> <out.mp4>
+# cut (frames come finished from fast.cjs) + sound for the moving test. usage: python animpost.py <dir> <out.mp4>
 import sys,os,cv2,subprocess,numpy as np
 from concurrent.futures import ProcessPoolExecutor
 D,OUT=sys.argv[1:3]
@@ -6,15 +6,14 @@ def seq():
     q=[('anime',i) for i in range(24)]+[('anime',24+i) for i in range(16)]+[('hit',39),('hit2',39)]+[('cinema',i) for i in range(34)]
     return q
 def one(a):
-    n,(k,i)=a;s='anime' if k!='cinema' else k;src=f'{D}/{s}_{i:03d}.png';t=f'{D}/g_{n:03d}.jpg';im=cv2.imread(src);im=cv2.resize(im,(1280,720),interpolation=cv2.INTER_CUBIC);cv2.imwrite(f'{D}/u_{n}.png',im)
-    subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/post.py',s,f'{D}/u_{n}.png',t,str(n)],check=True);im=cv2.imread(t)
+    n,(k,i)=a;s='anime' if k!='cinema' else k;t=f'{D}/g_{n:03d}.jpg';im=cv2.imread(f'{D}/{s}_{i:03d}.jpg');z=im.shape[1]/1280
     if k=='hit':
-        g=cv2.GaussianBlur(cv2.cvtColor(im,6),(0,0),1.5);b=(g>112).astype(np.uint8)*255;im=cv2.merge([b,b,b])
+        g=cv2.GaussianBlur(cv2.cvtColor(im,6),(0,0),1.5*z);b=(g>112).astype(np.uint8)*255;im=cv2.merge([b,b,b])
         for _ in range(70):
-            r=np.random.RandomState(_);an=r.uniform(0,6.283);d=np.array([np.cos(an),np.sin(an)]);p=np.array([-d[1],d[0]]);c=np.array([600,330]);e=c+d*900;cv2.fillPoly(im,[np.int32([c+d*r.uniform(230,420),e+p*r.uniform(3,16),e-p*9])],(20,0,10) if _%3 else (255,255,255),16)
+            r=np.random.RandomState(_);an=r.uniform(0,6.283);d=np.array([np.cos(an),np.sin(an)]);p=np.array([-d[1],d[0]]);c=np.array([600,330])*z;e=c+d*900*z;cv2.fillPoly(im,[np.int32([c+d*r.uniform(230,420)*z,e+p*r.uniform(3,16)*z,e-p*9*z])],(20,0,10) if _%3 else (255,255,255),16)
     # whip blur either side of the cuts
     w={23:60,24:60,39:50,42:40,57:45,58:45}.get(n,0)
-    if w and k not in('hit','hit2'):im=cv2.blur(im,(w,1))
+    if w and k not in('hit','hit2'):im=cv2.blur(im,(int(w*z),1))
     cv2.imwrite(t,im,[1,94])
 if __name__=='__main__':
     q=list(enumerate(seq()));h2=[x for x in q if x[1][0]=='hit2']
