@@ -1,0 +1,15 @@
+const TEST={};
+const Y=(o)=>P('YOU',o);
+TEST.forest_day=()=>{begin('morn');floor();forest({seed:3,n:60,kind:'round'});hills();mountain(8,45,16,13);clouds(0);Y({at:[-.6,0,0],pose:'run',ph:.2,yaw:50});Wf('MUM',{at:[1.4,1,0],yaw:50,pose:'run',ph:.4});camSet([0,-6,1.4],[0,0,1.2],28)};
+TEST.forest_sun=()=>{begin('day');floor();forest({seed:5,n:60});hills();moon(6,45,9,5);Y({at:[0,0,0],royal:1,crown:1,pose:'hips',yaw:15});camSet([0,-5,1],[0,0,1.3],28)};
+TEST.snow_day=()=>{begin('snow');floor();forest({seed:5,n:60,snow:1});mountain(-8,45,16,15);Wf('COLIN',{at:[.8,0,0],yaw:-20,stick:1});Y({at:[-.8,0,0],h:.65,kid:1,c:{top:'#8a6a4a'},face:'sad'});camSet([0,-5,1.2],[0,0,.9],28);snowf(1)};
+TEST.night=()=>{begin('night');floor();forest({seed:5,n:60});moon(-5,42,13,6);stars();Wf('DEREK',{at:[1,1,0],yaw:-20});basket(-.6,0);baby(mul(T(-.6,-.1,.62),RX(-.9)),{mark:1,c:'#dfe8ff'});camSet([0,-5,1.2],[0,0,1],28)};
+TEST.arena=()=>{begin('arena',{ex:15});arena(1,{crowd:{sticks:1}});const a=P('ACE',{at:[1.2,0,0],yaw:-70,pose:'punch',u:.9});flameArm(a.hr,a.dr,1);Y({at:[-1.4,0,0],yaw:70,pose:'block'});camSet([0,-9,1.3],[0,0,2.2],22)};
+TEST.arena2=()=>{begin('arena',{ex:15});arena(1);ring(0,0,.05,4,.5,'#9fe0ff');chunks(0,0,0,.4);dust(0,0,0,.4);cracks(0,0,5);Y({pose:'slam',u:1,glow:1,yaw:20});camSet([0,-10,5],[0,2,1],24)};
+TEST.room=()=>{begin('warm');room({});windowF(-2.5,4.8,2.8,1.6,2.4,'#4a6ab0',1);crib(-1.1,1);crib(1.1,1);sign('VALE',2.6,.8,T(1.5,4.7,3.4));P('FATHER',{at:[2.6,1.4,0],yaw:-40});P('MOTHER',{at:[-2.6,1.4,0],yaw:40,face:'sad'});camSet([0,-4.5,1.9],[0,1.5,1.3],24)};
+TEST.car=()=>{begin('storm');floor();forest({n:60,lane:3});car(1.5,3,.2,{head:1});basket(-1,-1);camSet([-1,-6,1.4],[.5,2,1],26);rain(1)};
+TEST.dig=()=>{begin('day');floor();forest({n:30,r0:12});digger(-2,3,.3,0);digger(3,6,-.2,1);Wf('COLIN',{at:[.5,-1,0],yaw:-20,pose:'run',ph:.3,stick:1});camSet([0,-7,1.3],[0,2,1.8],24)};
+TEST.city=()=>{begin('city');floor();city(0);P('GUARD',{at:[1.2,0,0],yaw:-50});Y({at:[-1,0,0],yaw:50,hood:1});P('ROXY',{at:[-2.6,1,0],yaw:30,pose:'hips',face:'laugh'});camSet([0,-6,1.5],[0,0,1.6],26)};
+TEST.falls=()=>{begin('noon');floor();forest({n:40,r0:8,kind:'round',keep:(x,y)=>y<5||abs(x)>6});falls(0,5,4,9,1);water(-2,5,4.5);P('ACE',{at:[0,1,0],mark2:1,pose:'stand'});sofa(-4,1,.5);camSet([0,-7,2],[0,2,2.5],22)};
+TEST.cave=()=>{begin('day');cave();Wf('NAN',{at:[0,-1,0],yaw:-10});bone(T(1.3,-1.5,.1));cairn(-1.5,-1);camSet([0,-5,.9],[0,0,1],24)};
+TEST.wtree=()=>{TEST.forest_day();wipe('tree',.3,0)};TEST.wtree5=()=>{TEST.forest_day();wipe('tree',.5,0)};TEST.wwolf=()=>{TEST.night();wipe('wolf',.28,0)};TEST.wwolf5=()=>{TEST.night();wipe('wolf',.5,0)};

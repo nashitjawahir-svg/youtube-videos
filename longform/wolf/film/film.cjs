@@ -1,0 +1,11 @@
+// node film.cjs test <outdir> <width> name...            pictures from test.js
+// node film.cjs shots <outdir> <width> <part> <parts> <start> <end>   film frames (12 a second)
+const{chromium}=require('playwright'),fs=require('fs');(async()=>{const[mode,out,Wd,...a]=process.argv.slice(2);fs.mkdirSync(out,{recursive:true});
+const br=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await br.newPage({viewport:{width:640,height:360}});let bad=0;p.on('pageerror',x=>{bad++;console.log('ERR',x.stack.slice(0,500))});p.on('console',m=>/error|warn/.test(m.type())&&!/GPU stall/.test(m.text())&&bad++<4&&console.log(m.text().slice(0,900)));
+await p.setContent('<style>@font-face{font-family:Pop;src:url(data:font/woff2;base64,'+fs.readFileSync(__dirname+'/pop.woff2').toString('base64')+')}</style><body></body>');await p.evaluate(()=>document.fonts.load('20px Pop'));
+const js=['/../../toon/three.bundle.js','/core.js','/cast.js'];if(fs.existsSync(__dirname+'/sets.js'))js.push('/sets.js');if(mode=='test')js.push('/test.js');else js.push('/reg.js',...fs.readdirSync(__dirname).filter(f=>/^s\d\d\.js$/.test(f)).sort().map(f=>'/'+f),'/timing.js','/play.js');
+// one script so the consts are shared
+await p.addScriptTag({content:fs.readFileSync(__dirname+js[0],'utf8')});await p.addScriptTag({content:js.slice(1).map(f=>fs.readFileSync(__dirname+f,'utf8')).join('\n')+`\n;window.boot=boot;window.one=(m,i)=>{if(m=='test')TEST[i]();else drawFrame(i);finish(i==+i?i:1);return toPic()};window.nf=()=>typeof NFR=='undefined'?0:NFR;`});
+await p.evaluate(([w,h])=>boot(w,h),[+Wd,Math.round(Wd*9/16)]);let L=a;if(mode=='list')L=a.map(Number);else if(mode!='test'){const[w,n,s,e,st]=a.map(Number);L=[];for(let i=s;i<(e||await p.evaluate(()=>nf()));i+=(st||1))if(Math.floor((i-s)/(st||1))%n==w)L.push(i)}
+const t=Date.now();let miss=0;for(const i of L){const f=`${out}/${mode=='test'?i:String(i).padStart(5,'0')}.jpg`;if(mode=='shots'&&fs.existsSync(f)&&!process.env.REDO)continue;try{const q=await p.evaluate(([m,i])=>one(m,i),[mode,i]);fs.writeFileSync(f,Buffer.from(q.split(',')[1],'base64'))}catch(e){if(miss++<5)console.log('FAIL',i,String(e).slice(0,400))}}
+console.log(L.length,'pictures',((Date.now()-t)/max1(L.length))|0,'ms each',miss?miss+' FAILED':'');await br.close()})();const max1=x=>Math.max(1,x);
