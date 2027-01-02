@@ -164,3 +164,9 @@ Lessons:
 - Nobody may face away or hide their face behind a hand in a close-up. Glows hide faces, keep them small.
 - The owner doesn't like sloppy happy-ever-after endings. Let wrongs stay wrong, keep the friendship, end on a twist.
 - To change a few lines later, record only those as an extra scene (see scene 16 in `full.py`); nothing else is paid for again.
+
+## Before sending a finished film (learned 2 Jan 2027)
+- If the length of any scene changes after pictures are drawn, work out the shift PER SHOT from the old and new `timeline.json`; never assume one number. A wrong guess put 11,000 pictures 1/12 s late and made 60 cuts flash.
+- Always run `film/flicker.py` (finds single pictures out of order) and compare about 20 saved pictures with fresh ones, then `film/join.sh`.
+- Redraw hidden cuts with the running wolf after any shift; its legs follow the overall clock.
+- Thumbnail words must never cover a face.
