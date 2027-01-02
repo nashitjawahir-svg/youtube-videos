@@ -143,3 +143,10 @@ Everyone is a solid black figurine with plain white glowing eyes and a white mou
 Whenever we change place, time or age, hide the join. Something passes right across the lens, covers the whole screen for the join, and the new scene is behind it, still moving the same way at the same speed. Both sides must be fully covered at the join. The thing passing must face the way it's moving.
 Ways to do it, don't use the same one twice in a row: tree trunk, running wolf, cloak swish, falling tree, smoke or snow burst, diving into an eye and out of another, moon becoming an arena light, a fist filling the screen, splash of water, jump down and land a year older, door or poster, lightning flash.
 Use them for scene changes and big moments (about 1 or 2 a scene). Inside fights and jokes, keep plain fast cuts so it stays punchy. Working examples: the wolf and trunk in `longform/wolf/mkexport.py` ("hidden cut").
+
+## Voice energy (owner, 2 Jan 2027: "a little enthusiasm and less of the whispering")
+- Don't use the notes whispering, hushed, quiet, soft or breathy unless the story truly needs it. They leak into the lines around them. For sad lines use "voice cracking", "honest, clear voice" or "holding it together". Give nearly every line some drive.
+- `longform/voices/wolf/whisper.py` scores every line: under about 0.2 is a whisper, 0.7 is normal talking. The zero video had several lines near 0.05.
+- `wolf/cut.py` is the better line cutter (it also uses how long each line should last). Use it instead of the one in `zero/`.
+- Check each voice's loudness. Turn a quiet voice up by one fixed amount for the whole film.
+- Before recording, add up the cost (about 0.3 credits a letter) and remember the ElevenLabs key has its own cap as well as the plan's.

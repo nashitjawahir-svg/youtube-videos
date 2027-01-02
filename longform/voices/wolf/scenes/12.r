@@ -1,0 +1,1 @@
+{"detail":{"type":"invalid_request","code":"quota_exceeded","message":"This request exceeds your API key (Youtube) quota of 20000. You have 160 credits remaining, while 334 credits are required for this request.","status":"quota_exceeded","request_id":"de287a8aeb6ba0c6acf7f78eb0ca6d00"}}
