@@ -1,6 +1,6 @@
 # finishing looks. usage: python post.py <style> <in.png> <out.jpg>
 import sys,cv2,numpy as np
-sty,i,o=sys.argv[1:4];a=cv2.imread(i)[:,:,:3].astype(np.float32)/255;h,w=a.shape[:2];yy,xx=np.mgrid[0:h,0:w].astype(np.float32);rs=np.random.RandomState(2)
+sty,i,o=sys.argv[1:4];a=cv2.imread(i)[:,:,:3].astype(np.float32)/255;h,w=a.shape[:2];yy,xx=np.mgrid[0:h,0:w].astype(np.float32);rs=np.random.RandomState(int(sys.argv[4]) if len(sys.argv)>4 else 2)
 L=lambda x:x@np.array([.114,.587,.299],np.float32)
 def bloom(a,t,k,s):
     b=a*np.clip((a.max(2)-t)/(1-t),0,1)[...,None];return 1-(1-a)*(1-np.clip(cv2.GaussianBlur(b,(0,0),s)*k,0,1))
