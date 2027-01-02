@@ -25,6 +25,8 @@ hit=(1,'A single hard martial arts punch impact, action film, dry and punchy.'),
 boom=(4,'Massive cinematic explosion impact with concrete debris falling.'),
 power=(3,'Anime energy power-up charging, electric crackle rising in intensity.'),
 gallop=(3,'A pack of wolves running fast through a forest, paws galloping on dirt and leaves, close.'),
+dryer=(3,'A very loud public toilet hand dryer suddenly blasting on, roaring air, then stopping. Close recording, tiled echo.'),
+drip=(3,'Slow water drips echoing in a tiled bathroom, plink, plink, plink, quiet and dry.'),
 engine=(3,'An old car driving away fast, engine revving, tyres on wet road.'))
 for n in sys.argv[1:] or P:
     s,t=P[n];f=H+n+'.mp3'

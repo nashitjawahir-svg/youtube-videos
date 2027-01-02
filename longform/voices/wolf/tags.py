@@ -232,5 +232,13 @@ X='''0 excited, big, daring you to keep watching
 229 triumphant, epic, full of pride
 230 angry, outraged, strong
 231 determined, excited, building
-232 stunned, gripping, clear voice'''
+232 stunned, gripping, clear voice
+233 dramatic, then comically urgent
+234 confident, playful, matter of fact
+235 energetic, frustrated, comedic
+236 curious, intrigued
+237 confused, shocked, loud
+238 gripping, building, amazed
+239 stunned, powerful, building
+240 proud, then comically deflated'''
 T={int(l.split(' ',1)[0]):'['+l.split(' ',1)[1]+'] ' for l in X.split('\n')}

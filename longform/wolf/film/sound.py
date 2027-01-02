@@ -51,7 +51,7 @@ def knock(f=180,s=.16):return np.sin(2*pi*f*tt(s))*np.exp(-tt(s)*38)+.5*bp(nz(s)
 # crowd: lots of copies of our own voices, sped up and slowed down, so no words can be made out
 def voices():
     L=[]
-    for k in range(1,20):
+    for k in range(1,21):
         r,a=wavfile.read(SC+f'{k}.wav');a=(a.astype(float)/32768);a=a if a.ndim==1 else a.mean(1);L.append(a*(.09/np.sqrt((a[np.abs(a)>.02]**2).mean())))
     return L
 VO=voices()
@@ -100,7 +100,8 @@ def rec(n,cut=None):
     return y
 def spd(x,k):return np.interp(np.arange(0,len(x)-1,k),np.arange(len(x)),x)
 def bigpack():h,b,p=rec('howl'),rec('howlbig'),rec('howls');return at(8,(0,p),(.25,spd(h,.86)*.7),(.7,spd(b,1.12)*.6),(1.1,spd(h,1.17)*.5))
-for n,f in dict(howl=lambda:rec('howl'),howls=bigpack,howlbig=lambda:at(8,(0,rec('howlbig')),(.05,spd(rec('howlbig'),.75)*.35),(1.3,bigpack()*.35)),howlstick=lambda:lp(spd(rec('howl'),.9),1000),growl=lambda:rec('growl',1.6),yelp=lambda:rec('yelp'),bearroar=lambda:rec('bearroar'),babycry=lambda:rec('babycry'),roar=lambda:rec('cheer'),crowdtv=lambda:bp(rec('cheer',2.5),600,2600),gasp=lambda:rec('gaspc'),gaspq=lambda:rec('gaspc'),laughg=lambda:rec('laughc'),laughp=lambda:rec('laughc',1.8),thunder=lambda:rec('thunder'),glass=lambda:rec('glass'),bighit=lambda:rec('bighit'),hit=lambda:rec('hit'),boom=lambda:rec('boom'),power=lambda:rec('power'),gallop=lambda:rec('gallop'),engine=lambda:rec('engine')).items():SND[n]=(f,SND[n][1] if n in SND else .3)
+SND['dryer']=(None,.5);SND['drip']=(None,.3)
+for n,f in dict(dryer=lambda:rec('dryer',1.3),drip=lambda:rec('drip'),howl=lambda:rec('howl'),howls=bigpack,howlbig=lambda:at(8,(0,rec('howlbig')),(.05,spd(rec('howlbig'),.75)*.35),(1.3,bigpack()*.35)),howlstick=lambda:lp(spd(rec('howl'),.9),1000),growl=lambda:rec('growl',1.6),yelp=lambda:rec('yelp'),bearroar=lambda:rec('bearroar'),babycry=lambda:rec('babycry'),roar=lambda:rec('cheer'),crowdtv=lambda:bp(rec('cheer',2.5),600,2600),gasp=lambda:rec('gaspc'),gaspq=lambda:rec('gaspc'),laughg=lambda:rec('laughc'),laughp=lambda:rec('laughc',1.8),thunder=lambda:rec('thunder'),glass=lambda:rec('glass'),bighit=lambda:rec('bighit'),hit=lambda:rec('hit'),boom=lambda:rec('boom'),power=lambda:rec('power'),gallop=lambda:rec('gallop'),engine=lambda:rec('engine')).items():SND[n]=(f,SND[n][1] if n in SND else .3)
 need={a[1] for s in TL['shots'] for a in(s.get('s') or [])};miss=need-set(SND);assert not miss,miss
 if sys.argv[1]=='try':
     for n in sorted(need):
@@ -118,7 +119,7 @@ def retake(i):
     if not os.path.exists(f):return None
     y=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-af','silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse','-ac','1','-ar','44100','-f','f32le','-'],capture_output=True).stdout,'f4').astype(float);return y*(.09/np.sqrt((y[np.abs(y)>.02]**2).mean()))
 NEW=set(json.load(open(V+'scenes/16.cut.json')))  # the new ending replaces these
-for k in range(1,20):
+for k in range(1,21):
     a=VO[k-1]
     for i,(s,w,e) in json.load(open(V+f'scenes/{k}.cut.json')).items():
         if k<16 and i in NEW:continue

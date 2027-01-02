@@ -14,7 +14,7 @@ C['16']=[*range(193,203),206]  # new ending (owner, 2 Jan 2027): these lines rep
 say=lambda t:re.sub(r'\*(.+?)\*',lambda m:m[1].upper(),t)
 def lines(k):return[(V[L[i][0]],T[i]+say(L[i][1])) for i in C[k]]
 if __name__=='__main__':
-    assert len(L)==233 and set(T)==set(range(233));ks=sys.argv[1:] or list(C);print(sum(len(t) for k in ks for _,t in lines(k)),'letters')
+    assert len(L)==241 and set(T)==set(range(241));ks=sys.argv[1:] or list(C);print(sum(len(t) for k in ks for _,t in lines(k)),'letters')
     with E(2) as p:
         for k,f in [(k,p.submit(act,lines(k),W+k)) for k in ks]:
             try:s=f.result();print(k,len(s),'lines',round(s[-1]['end_time_seconds'],1))
