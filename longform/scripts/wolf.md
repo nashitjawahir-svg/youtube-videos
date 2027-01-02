@@ -767,3 +767,41 @@
 *They look up. One line. Glowing red.*
 
 *Cut to black.*
+
+## 17. Extra lines (owner asked for clearer storytelling, approved 2 Jan 2027; they play inside the scenes named)
+
+*Silent Step training, scene 4.*
+
+**YOU:** Nan's rule was simple. Cross the leaves, and touch her tail. If she hears you, you get a pine cone.
+
+**YOU:** You tried going slow. You tried tiptoes. You even tried it with moss on your feet.
+
+**NAN:** So close! Still rubbish.
+
+**YOU:** So you stopped fighting the ground. And for the first time, it didn't make a sound.
+
+*Waiting for Derek, scene 5. DAY 1, DAY 2, DAY 3 on screen.*
+
+**YOU:** He said no. So you waited.
+
+**YOU:** You waited in the rain. You waited in the dark.
+
+**YOU:** You waited until he had no choice but to *teach* you.
+
+*The Roxy fight, scene 11.*
+
+**YOU:** Roxy was different. She was fast, she was strong, and she was having the time of her *life*.
+
+**ROXY:** Nice trick! Do it again!
+
+**YOU:** One more punch, and she'd have landed in the back row. So you stopped.
+
+**ROXY:** You had me. Why didn't you finish it?
+
+*Mum hurt (scene 7), training (8), tournament rules (11).*
+
+**YOU:** That paw was meant for *you*. She got there first.
+
+**YOU:** So you went back, and you started again. Every lesson. Twice as hard.
+
+**YOU:** The rules were simple. Win three fights, and you get Ace.

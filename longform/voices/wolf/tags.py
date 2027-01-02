@@ -211,5 +211,19 @@ X='''0 excited, big, daring you to keep watching
 208 excited, intrigued
 209 cheerful, unbothered
 210 intrigued, dramatic
-211 curious, tense'''
+211 curious, tense
+212 playful storyteller, energetic
+213 comic, building, determined
+214 shouting, amused, cheeky
+215 warm, amazed, building
+216 stubborn, strong, amused
+217 dramatic, building
+218 triumphant, comic
+219 thrilled, fast, like a fight commentator
+220 shouting, laughing, out of breath
+221 excited, building, then a calm clear finish
+222 out of breath, amazed
+223 serious, heartfelt, clear voice
+224 determined, strong, building
+225 excited, like a fight announcer'''
 T={int(l.split(' ',1)[0]):'['+l.split(' ',1)[1]+'] ' for l in X.split('\n')}
